@@ -1,0 +1,7 @@
+# Density states, not an animation. Preserve the ResourceRenderer mapping.
+fc-slag:
+	idle:
+		Filename: pvphit|art/resources/slag-runtime/slag.png
+		Length: 12
+		Scale: 1
+		Offset: 0,0

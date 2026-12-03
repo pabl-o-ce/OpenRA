@@ -1,0 +1,112 @@
+{
+  "source": "art/source/stations/pressure-meter.blend",
+  "source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+  "approved_manifest_sha256": "bfdd1637a04f2e3293b7ab4cd873d6419a577a244d26acdccf9845d25cda13f3",
+  "packer_sha256": "7b4543255dc55333fefa26ba04e2fc256fb515df43993ef4c7001f78c09365be",
+  "metadata_helper_sha256": "e2cf3b630d3feddc2e8471fbc9c064a7583b13c8bf7f4c42216772500bb8150a",
+  "frames": {
+    "frames/intact/00.png": {
+      "sha256": "e7afc084dd93064de8655f7b42671be7f0b017b9d9aeed6c7f844fb505286401",
+      "rgba_sha256": "2220adf5197b78a50ab299f9dba62f815557acc1774f94302360c56794554dcd",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/intact/01.png": {
+      "sha256": "44c0495d810ef4cd50f80ca4a938bb83104ee2630e46d17b7e2abc89778d7f50",
+      "rgba_sha256": "98e31509ba33bcd711277b819336138a2e4d5d0a71e004e92a9a8c75f3d73828",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/intact/02.png": {
+      "sha256": "9332eea852ad43f1f777d5c15edf82c7e33704d5df8d2bb164778e6ba2744705",
+      "rgba_sha256": "306352aff1426b6b3f2b234cc20122299baeba2a737f40fba6a0662219758d34",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/intact/03.png": {
+      "sha256": "ce8166d08d92edbb0f2f196d51a255bd543a72abea48bc9bebd76578eabc7dce",
+      "rgba_sha256": "612042838f3a302e595cbe82d57ace4c5023d57533d1cd06726ad7006e30dbc4",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/00.png": {
+      "sha256": "45edbec95e0cbeb2a01dc0a5d297579f8d4c6b920231440e16b8be4c485fbce8",
+      "rgba_sha256": "c17293a0c2aa7000a5b3b3340a554ea0d3391bc766fde70be02c7a3430aeb394",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/01.png": {
+      "sha256": "6cbf8a39b662507e0d7cdaee2c6000866e44a41ec6c103d64db2ec03f91f2a63",
+      "rgba_sha256": "85ff3001a94c282e6bee199efa0ecc1795b9f5d166ea44f49f8efe526f3d74df",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/02.png": {
+      "sha256": "bca1bdf459214e08a608be32f719ccb4312d9ef0508ece0715640d4610f19c56",
+      "rgba_sha256": "bee33fadd942d38320feb0637cff0ebe497ff206563b47215f4cf1defe43fbc3",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/03.png": {
+      "sha256": "5abc9cad58ac34ed69a6053b35884c38f0ab9c5d82f828aa0d21639e74ed187e",
+      "rgba_sha256": "3432d4e2a26b524979ef96112f3ea0471ac3275479057c0921fcff5b98685857",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    }
+  },
+  "sheets": {
+    "damaged-idle.png": "919b1725f7945e1719f818edaea4dc3d0e576e4d5b1da46b05e36995d7a8e9d0",
+    "icon.png": "572f82b02011cdde57cec8ee0624440ef7aa4fa548ffdbf7af4e5bc54ce98559",
+    "idle.png": "3bb1fca74c3572ada2349f7ebee20720d0be0053fb53707d9e56931cd94c58dc"
+  },
+  "sequence_sha256": "d7597775aab55e79230f60b9eef7086ae0d7ec9d0305c7bf18e370d4e152dac6",
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "camera_ortho_scale": 9.8,
+    "operating_frames": 4,
+    "frame_ms": 80
+  },
+  "packed_pixels_match_approved_frames": true,
+  "rules_changed": false,
+  "construction": "Preplaced capturable actor has no WithMakeAnimation; no new construction behavior"
+}

@@ -1,0 +1,88 @@
+{
+  "recorded_at_utc": "2026-10-28T21:20:19.147529+00:00",
+  "base_commit": "fed2c328ec6ac21e10ba65b6f27f223d5d7e0668",
+  "run": ".work/station-capture-hold-20261028",
+  "run_checks": {
+    "complete": true,
+    "captures": [
+      {
+        "name": "ownership-intact-damaged",
+        "wall_seconds": 8.846
+      },
+      {
+        "name": "initial-income",
+        "wall_seconds": 12.873
+      },
+      {
+        "name": "red-captured",
+        "wall_seconds": 34.924
+      },
+      {
+        "name": "blue-recaptured",
+        "wall_seconds": 46.963
+      },
+      {
+        "name": "two-owners",
+        "wall_seconds": 64.613
+      },
+      {
+        "name": "captured-damaged",
+        "wall_seconds": 72.252
+      },
+      {
+        "name": "captured-restored",
+        "wall_seconds": 76.282
+      },
+      {
+        "name": "destruction",
+        "wall_seconds": 78.308
+      }
+    ],
+    "scope": "Private Linux Xvfb lab; scripted capture orders, no human acceptance"
+  },
+  "raw_log_sha256": "e97a1350931424da8aa1ad1c5a52a1701184905b2c756f850402e838ebbb376f",
+  "recording_sha256": "858348f6329a5acbb89aafc84947eb251deb99bcd0a87416f840cd319b76f849",
+  "source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+  "runtime_manifest_sha256": "32b8a4f159463a76a5cd9fb54db053bf6d56d68172922e77c2386f58c77134ab",
+  "sequences_sha256": "d7597775aab55e79230f60b9eef7086ae0d7ec9d0305c7bf18e370d4e152dac6",
+  "resolved_rules_unchanged": [
+    "FC.FACILITY",
+    "FC.SCOUT"
+  ],
+  "fixture_sha256": {
+    "fixture/map.bin": "27faff73bfbe07b5e167599788cb9978c12ba88ce277db47ab3ce6ef79357637",
+    "fixture/map.yaml": "57f2bb661b863a4d5b5b3b7d6da30c6d6b76a89f569ed9a4bfa69bbec64e413f",
+    "fixture/station.lua": "38147d19fad79bc3eba5c673c7cf285cee3f447f30ba1c7960b8782f52c37756"
+  },
+  "files": {
+    "FC.FACILITY-after.yaml": "c8807400512d6f5b015f464db238e15801faff72d407c72058910a848989dc2c",
+    "FC.FACILITY-before.yaml": "c8807400512d6f5b015f464db238e15801faff72d407c72058910a848989dc2c",
+    "FC.SCOUT-after.yaml": "1e07eea35f37b94bfdf08e1e695faa0b17094e4174d397092d8873a21cc1d0f8",
+    "FC.SCOUT-before.yaml": "1e07eea35f37b94bfdf08e1e695faa0b17094e4174d397092d8873a21cc1d0f8",
+    "blue-recaptured.png": "ad1a93799bb14171cdcde04f9d9b1fff06961ef71bdde28ede462ae4b9bdc047",
+    "capture-transfer.gif": "9fda60033f14ced460022c1542a03295c833c421a742661ee8522f193540dee8",
+    "captured-damaged.png": "bb3c2e797060e4901a588d7d8c6b5a255c62a3fc8cd36e2333c531f07f68dc18",
+    "captured-restored.png": "7a1874b5c67fbc5046443c1cc8a8eeebba23514fc31653928c501dfec1931cb9",
+    "check_station.py": "591849ea061e377e09c4c6c2e56d74db82ac7f3aa2f794928f60db1cc0d81a43",
+    "damaged-operation.gif": "fe4f246d9782c941522a1425ecb76faef32a7a11d053e1d1de005ed403dced40",
+    "destruction.png": "13fad2fdc128baceffd07cb0a9bb152dda1f5367d2a7788e8fe3e614d9376633",
+    "initial-income.png": "a96a60c800abcd90d0bd513fcb72b8aecd3adf8b296efd75d1a541d321ac02bd",
+    "native-state-review.png": "b171730609e7145d2b13ea2c3acb0d797d0f2798046932aa7e06a4d02816d961",
+    "ownership-intact-damaged.png": "b51e7bd0d188a335c63c8eabb37b09bc854d405b950be22522ec4778405f4276",
+    "pack_station.py": "7b4543255dc55333fefa26ba04e2fc256fb515df43993ef4c7001f78c09365be",
+    "red-captured.png": "411dcf064ab682ec48755a510d31d7b1f1c0c6aebf6d19e073a4d2be5084640d",
+    "sprites.log": "7ed453e935781cfaead417d7169946c76fa80df0d9c94f4aae7e97c4dc44a68d",
+    "station-checks.log": "5cc4f0a30566a002ed1deba58e5f2dd21f93aaa86af9b165016899b547172426",
+    "station_lab.lua": "38147d19fad79bc3eba5c673c7cf285cee3f447f30ba1c7960b8782f52c37756",
+    "systems-checks.log": "f03b57f25da8df0ccf00a3fcf089d0eb7cad98957c4ba7dc9c4bf53d02b4db9a",
+    "two-owners.png": "cb0e901343270b6129f8ede6608701e99069cc6fed97323e53df798c15497524",
+    "yaml.log": "7c72ce62ebe6e2c889461154745a8ae12b0cf158b137feea65188696ac79b4f9"
+  },
+  "limits": [
+    "Linux Xvfb/software rendering with null audio",
+    "Scripted scout capture orders; no human input acceptance or multiplayer/replay run",
+    "Damage and health restoration seeded through Lua",
+    "Only display clones remove CashTrickler; functional actors retain live rules",
+    "Step 7 environment failure and unapplied patch unchanged"
+  ]
+}

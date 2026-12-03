@@ -46,3 +46,8 @@ actor-fc-factory =
         Requires 50 power.
 actor-fc-facility =
     .name = Pressure Metering Station
+actor-fc-gatewatch =
+    .name = Gatewatch Twin Sentry
+    .description = Powered perimeter defense with paired ballistic guns.
+        Strong vs. light vehicles. Weak vs. heavy armor and buildings.
+        Cannot target aircraft. Requires power.

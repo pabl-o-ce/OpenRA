@@ -1,0 +1,28 @@
+{
+  "validated_density_frames": 12,
+  "all_frames_distinct": true,
+  "original_alpha_coverage_equal": true,
+  "coverage_cumulative": true,
+  "byte_identical_reproductions": [
+    "frames/00.png",
+    "frames/01.png",
+    "frames/02.png",
+    "frames/03.png",
+    "frames/04.png",
+    "frames/05.png",
+    "frames/06.png",
+    "frames/07.png",
+    "frames/08.png",
+    "frames/09.png",
+    "frames/10.png",
+    "frames/11.png",
+    "slag.png"
+  ],
+  "embedded_metadata": {
+    "FrameSize": "24,24",
+    "FrameAmount": "12"
+  },
+  "native_boards_inspected": true,
+  "in_game_verified": false,
+  "live_mod_changed": false
+}

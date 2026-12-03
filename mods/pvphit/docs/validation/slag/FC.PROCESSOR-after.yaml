@@ -1,0 +1,147 @@
+AppearsOnRadar:
+CombatDebugOverlay:
+GivesExperience:
+	PlayerExperienceModifier: 1
+ScriptTriggers:
+RenderDebugState:
+WithColoredOverlay@IRONCURTAIN:
+	RequiresCondition: invulnerability
+DamageMultiplier@IRONCURTAIN:
+	RequiresCondition: invulnerability
+	Modifier: 0
+TimedConditionBar:
+	Condition: invulnerability
+ExternalCondition@INVULNERABILITY:
+	Condition: invulnerability
+BodyOrientation:
+QuantizeFacingsFromSequence:
+RenderSprites:
+	PlayerPalette: furnace-player
+	Image: fc-processor
+HitShape:
+	UseTargetableCellsOffsets: true
+	Type: Rectangle
+		TopLeft: -1536, -1024
+		BottomRight: 1536, 1024
+GrantConditionOnPrerequisite@GLOBALBOUNTY:
+	Condition: global-bounty
+	Prerequisites: global-bounty
+GivesBounty:
+	RequiresCondition: global-bounty
+Selectable:
+	Priority: 2
+	Bounds: 3072,2800,0,-500
+SelectionDecorations:
+WithSpriteControlGroupDecoration:
+	Margin: -2, 0
+DrawLineToTarget:
+HandicapFirepowerMultiplier:
+HandicapDamageMultiplier:
+HandicapProductionTimeMultiplier:
+Targetable:
+	TargetTypes: GroundActor, C4, DetonateAttack, Structure
+Building:
+	Dimensions: 3,3
+	Footprint: xxx xxx ===
+	TerrainTypes: Clear,Road
+	RequiresBaseProvider: True
+	BuildSounds: pvphit|audio/presentation/construction.wav
+	UndeploySounds: cashturn.aud
+ActorPreviewPlaceBuildingPreview:
+	PreviewAlpha: 0.65
+RequiresBuildableArea:
+	AreaTypes: building
+SoundOnDamageTransition:
+	DamagedSounds: pvphit|audio/presentation-sample/k6-impact-1.wav
+	DestroyedSounds: pvphit|audio/impact.wav
+	SoundsRequireVisibility: true
+WithSpriteBody:
+FireWarheadsOnDeath:
+	Type: Footprint
+	Weapon: FCVehicleDeath
+	EmptyWeapon: FCVehicleDeath
+CaptureNotification:
+	TextNotification: notification-structure-captured
+ShakeOnDeath:
+ProximityCaptor:
+	Types: Building
+Guardable:
+	Range: 3c0
+FrozenUnderFog:
+FrozenUnderFogUpdatedByGps:
+Tooltip:
+	GenericName: meta-basicbuilding-generic-name
+	Name: actor-fc-processor.name
+Demolishable:
+	Condition: being-demolished
+MapEditorData:
+	Categories: Building
+CommandBarBlacklist:
+Huntable:
+OwnerLostAction:
+	Action: Kill
+UpdatesPlayerStatistics:
+GivesBuildableArea:
+	AreaTypes: building, fake
+RepairableBuilding:
+	RepairStep: 700
+	PlayerExperience: 5
+	RepairingNotification: Repairing
+InstantlyRepairable:
+AcceptsDeliveredCash:
+WithMakeAnimation:
+	Condition: build-incomplete
+CaptureManager:
+	BeingCapturedCondition: being-captured
+MustBeDestroyed:
+	RequiredForShortGame: true
+GpsDot:
+	String: Structure
+Sellable:
+	RequiresCondition: !build-incomplete && !being-captured && !being-demolished
+	SellSounds: cashturn.aud
+	Notification: StructureSold
+WithBuildingRepairDecoration:
+	Image: allyrepair
+	Sequence: repair
+	Position: Center
+	Palette: player
+	IsPlayerPalette: True
+WithShadow:
+	Offset: 85,128,0
+	ZOffset: -1024
+Armor:
+	Type: Concrete
+RevealsShroud:
+	Range: 6c0
+Power:
+	Amount: -30
+ProvidesPrerequisite@buildingname:
+Buildable:
+	Queue: Building
+	BuildPaletteOrder: 20
+	Prerequisites: fc.generator, ~fc.hq
+	Description: actor-fc-processor.description
+	IconPalette: furnace-player
+	IconPaletteIsPlayerPalette: true
+Valued:
+	Cost: 1500
+Health:
+	HP: 90000
+Refinery:
+DockHost:
+	Type: Unload
+	DockAngle: 512
+	DockOffset: 0,1c0,0
+StoresPlayerResources:
+	Capacity: 3000
+FreeActor:
+	Actor: fc.hauler
+	SpawnOffset: 1,3
+	Facing: 512
+CustomSellValue:
+	Value: 500
+ResourceActivitySounds:
+	TransferSounds: pvphit|audio/presentation/transfer-1.wav, pvphit|audio/presentation/transfer-2.wav
+	SoundsRequireVisibility: true
+

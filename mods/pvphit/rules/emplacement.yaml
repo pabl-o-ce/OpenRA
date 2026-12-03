@@ -1,0 +1,63 @@
+# Gatewatch is additive and available only with the Directorate HQ prerequisite.
+FC.GATEWATCH:
+	Inherits: ^FCBUILDING
+	Inherits@shape: ^2x2Shape
+	Inherits@selection: ^SelectableCombatBuilding
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	Inherits@IDISABLE: ^DisableOnLowPowerOrPowerDown
+	-MustBeDestroyed:
+	-GivesBuildableArea:
+	-AcceptsDeliveredCash:
+	-CommandBarBlacklist:
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 40
+		Prerequisites: fc.generator, ~fc.hq
+		Description: actor-fc-gatewatch.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 800
+	Tooltip:
+		Name: actor-fc-gatewatch.name
+	Health:
+		HP: 45000
+	Building:
+		Dimensions: 2,2
+		Footprint: xx xx
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, Defense
+	Power:
+		Amount: -30
+	RevealsShroud:
+		Range: 6c0
+	Turreted:
+		TurnSpeed: 32
+		InitialFacing: 512
+		RealignDelay: -1
+		RequiresCondition: !build-incomplete
+	BodyOrientation:
+		CameraPitch: 120
+	WithSpriteTurret:
+		RequiresCondition: !build-incomplete
+		Recoils: false
+	WithTurretAttackAnimation:
+		Sequence: recoil
+		DelayRelativeTo: Attack
+		RequiresCondition: !disabled && !build-incomplete
+	Armament:
+		Weapon: FCGatewatchGun
+		LocalOffset: 970,240,680, 970,-240,680
+		MuzzleSequence: muzzle
+	AttackTurreted:
+		PauseOnCondition: disabled || build-incomplete || being-demolished
+	WithMuzzleOverlay:
+	RenderRangeCircle:
+	RenderSprites:
+		Image: fc-gatewatch
+		PlayerPalette: furnace-player
+	Selectable:
+		Bounds: 2048,2048,0,-350
+		DecorationBounds: 2048,2048,0,-350
+	MapEditorData:
+		Categories: Defense

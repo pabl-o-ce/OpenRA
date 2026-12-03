@@ -1,0 +1,20 @@
+{
+  "baseline_files": 5019,
+  "unchanged_files": 5016,
+  "intentional_changed_files": [
+    "mods/pvphit/README.md",
+    "mods/pvphit/art/stations/pressure-meter/README.md",
+    "mods/pvphit/mod.yaml"
+  ],
+  "missing_files": [],
+  "unexpected_changed_files": [],
+  "approved_blender_source_and_review_frames_unchanged": true,
+  "gatewatch_sources_assets_and_evidence_unchanged": true,
+  "battlefield_and_existing_laboratories_unchanged": true,
+  "step7_failure_and_unapplied_patch_unchanged": true,
+  "resolved_actor_definitions_identical": [
+    "FC.FACILITY",
+    "FC.SCOUT"
+  ],
+  "first_run_evidence_retained": ".work/station-integration-20261028/evidence-initial"
+}

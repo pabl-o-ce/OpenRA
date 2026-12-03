@@ -1,0 +1,103 @@
+{
+  "recorded_at_utc": "2026-10-28T18:03:34.236805+00:00",
+  "base_commit": "fed2c328ec6ac21e10ba65b6f27f223d5d7e0668",
+  "local_run": ".work/gatewatch-damage-records",
+  "run_checks": {
+    "complete": true,
+    "captures": [
+      {
+        "name": "intact-directions",
+        "wall_seconds": 9.879
+      },
+      {
+        "name": "damaged-directions",
+        "wall_seconds": 16.964
+      },
+      {
+        "name": "sidebar-before-build",
+        "wall_seconds": 19.805
+      },
+      {
+        "name": "construction",
+        "wall_seconds": 50.138
+      },
+      {
+        "name": "intact-firing",
+        "wall_seconds": 57.986
+      },
+      {
+        "name": "low-power",
+        "wall_seconds": 78.05
+      },
+      {
+        "name": "damaged-firing",
+        "wall_seconds": 86.103
+      },
+      {
+        "name": "repaired",
+        "wall_seconds": 88.954
+      },
+      {
+        "name": "destruction",
+        "wall_seconds": 96.0
+      }
+    ],
+    "scope": "Private Linux Xvfb lab; no human balance or listening acceptance"
+  },
+  "raw_log_sha256": "7a52447893ae4500e65d61a365692309c9fd32fa9a1473f7bc305f9a19e10a2a",
+  "recording_sha256": "226c243e20913dbf319f4bb94a28c0d9b9b47912afe454ce98e441f1aca1f7b9",
+  "failed_runs_retained": [
+    {
+      "tag": "local",
+      "raw_log_sha256": "7137ce16aae814aa31c557cf505629b5946b0ab182a8ec3068b41a07d72d3d58"
+    },
+    {
+      "tag": "placement",
+      "raw_log_sha256": "129d0fdf61eff040fb8702e1a3757b9671f3c22bd25f28336cfa803b0603f14c"
+    },
+    {
+      "tag": "target-order",
+      "raw_log_sha256": "dbd3314858e5dd62d6b92546a58fd8269aa1ab05d8ea613cb4e5c03c23863110"
+    }
+  ],
+  "source_sha256": "315a76c5686df7315c4f44700fb0c0bd49bfa933050225d4b9a719ef6fdbe905",
+  "export_manifest_sha256": "0b960746b00f7910f56637c21d07c699afc585802490a62bfb381bcf3a8ea670",
+  "source_reproduction_sha256": "ff155561976479b543a47fce5704d19d9f291343970bde3e327e88fbfc32dc43",
+  "runtime_definition_hashes": {
+    "rules/emplacement.yaml": "05469eeb568fce93320ae40fd4e400f3d0d5342a08f9fa9648ea7c78570b5dc8",
+    "weapons/emplacement.yaml": "261ebeb617996bf50d3da0369322a200b05dc47606adb4893f1a240a5bfb92b7",
+    "sequences/emplacement.yaml": "c3699247a57c187790cc286bc741fb56d55f770d826d4a4fdaba90a27927278a"
+  },
+  "harness_hashes": {
+    "tools/check_gatewatch.py": "894d3231f3200a7dd2fd8031e6c1b91ef348503206bb5a7839fdc3c9d6956187",
+    "tools/gatewatch_lab.lua": "44b2cc234aa3bb4d90778c2989b89f16b5b579f7088ff1133a17d61e215e283a"
+  },
+  "captures": {
+    "construction.gif": "e8596c5e4fd0096c8f97758288bdf2d53cbda40cf59535d896c12e1cb57af094",
+    "construction.png": "3e55ee1c76bfb1da2089f4592fce8944a63a37651202c9f14c36d96afd072700",
+    "damaged-directions.png": "4b31d95671b6f2998495e33cf6c9260be563957af6224e825e26227199f06edc",
+    "damaged-firing.gif": "e61fca6bd5e3e09da996b43805d34fac89d6a99b90a8104af2f69bb034e6a053",
+    "damaged-firing.png": "57a555c37dead8bc631dd5698b1da12cbb839a8cb05ab1c9a90c2662ed749d21",
+    "destruction.png": "625253b57fa7481fa11e98b797bd3ae24e295910a93d1df80d0120ae1f8136a6",
+    "failed-local.log": "9a5a99bbf86009b228f34f8ffebf398947747a4b3f7538676c9212a2efb36100",
+    "failed-placement.log": "7ca109fa71eb2e620106f25ec96a57d7248837770ef9bab71f4eb900317500cd",
+    "failed-target-order.log": "b81c9d461a66e80b51ccd789b3e372a2428782db1b61b63696d3a3cfe0f9b669",
+    "gatewatch-checks.log": "f1effc8b620c6d9dd22f2e7bbaff107208b30639113cedf1888f1f2a3a5da87b",
+    "intact-directions.png": "2147c44d159265bfaf4d9de7ba1ed3dc6ce0519d65c39df7571c3b76c60fe598",
+    "intact-firing.gif": "ac4ff7d1d4f9d5b6c118aa16f7ff0c5424db3fc9dfc0b54144bdee350756d2ef",
+    "intact-firing.png": "1851468db3bf8ab8a6374cc18cd6d27b81de9231cdd5ebfa92b834b68fe41927",
+    "low-power.png": "9a96ec11a0b4273c99d7050b5080458549b3555e6970589dccbfe7182dc9dd85",
+    "repaired.png": "936dfd8e3f75ccda69c47b45a334077de1efb105d7291309facc688b9a083d62",
+    "sidebar-before-build.png": "e89b9035b55a97a83fa7cff430301ea6d36708aa7311658c71a6efe170afff2b",
+    "sprites.log": "7ed453e935781cfaead417d7169946c76fa80df0d9c94f4aae7e97c4dc44a68d",
+    "systems-checks.log": "f03b57f25da8df0ccf00a3fcf089d0eb7cad98957c4ba7dc9c4bf53d02b4db9a",
+    "yaml.log": "7c72ce62ebe6e2c889461154745a8ae12b0cf158b137feea65188696ac79b4f9"
+  },
+  "limits": [
+    "Linux Xvfb/llvmpipe with null audio; no listening or hardware acceptance",
+    "No multiplayer/replay or human balance run",
+    "Repair state was restored through Lua; paid repair-button input was not tested",
+    "Air exclusion uses a private AirborneActor-category target",
+    "Step 7 environment failure and unapplied fixture patch unchanged"
+  ]
+}

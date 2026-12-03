@@ -1,0 +1,42 @@
+{
+  "running": false,
+  "done": 24,
+  "total": 24,
+  "error": null,
+  "outputs": [
+    "cinder/intact/00.png",
+    "cinder/intact/04.png",
+    "cinder/intact/08.png",
+    "cinder/intact/12.png",
+    "cinder/intact/16.png",
+    "cinder/intact/20.png",
+    "cinder/intact/24.png",
+    "cinder/intact/28.png",
+    "cinder/hero.png",
+    "lance/intact/00.png",
+    "lance/intact/04.png",
+    "lance/intact/08.png",
+    "lance/intact/12.png",
+    "lance/intact/16.png",
+    "lance/intact/20.png",
+    "lance/intact/24.png",
+    "lance/intact/28.png",
+    "lance/hero.png",
+    "refit/intact/00.png",
+    "refit/damaged/00.png",
+    "refit/hero.png",
+    "laboratory/intact/00.png",
+    "laboratory/damaged/00.png",
+    "laboratory/hero.png"
+  ],
+  "sources": {
+    "cinder": "6ed2dea9c73b6e5dfbcf70b4eb145a1b7c3d8baa8dbf63904f08d3a338bb8fe7",
+    "lance": "f0d818e8aff452b71dc0d2fe3ecc6d5e275f36cedafc3030c90197f4142cd71a",
+    "refit": "85fe1cda06d8869d70c63e3203700a36822adf9c36ed6d2a739fd9932078f764",
+    "laboratory": "feacc203354676c61b5e20aed70ab3a1ae2ff4597132a583cc1bc6a8c652c8f6"
+  },
+  "scripts": {
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "validated_frames": 10,
+  "saved_source_reproduced_samples": [
+    "frames/intact/00.png",
+    "frames/damaged/00.png"
+  ],
+  "reproduction_receipt": {
+    "running": false,
+    "done": 2,
+    "total": 2,
+    "mode": "verify",
+    "error": null,
+    "outputs": [
+      "frames/intact/00.png",
+      "frames/damaged/00.png"
+    ],
+    "source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+    "script_sha256": "81fd7f45e998df17c30f1ec3f9d7c6446784ead8aabdb11645cbe059c7815165"
+  },
+  "source_overwrite_guard_passed": true,
+  "invalid_mode_guard_passed": true,
+  "restored_active_scene": "Scene",
+  "original_scene_objects": [
+    "Cube",
+    "Light",
+    "Camera"
+  ],
+  "render_jobs_remaining": false,
+  "native_size_and_ownership_boards_inspected": true,
+  "runtime_integration": false,
+  "in_game_validation": false
+}

@@ -1,0 +1,13 @@
+{
+  "running": false,
+  "mode": "sprites",
+  "done": 333,
+  "total": 333,
+  "error": null,
+  "source_sha256": "315a76c5686df7315c4f44700fb0c0bd49bfa933050225d4b9a719ef6fdbe905",
+  "scripts": {
+    "emplacement_animation.py": "4b2809fb295431a3b181ae13819b9675fbed0786d4798ddc9263e0459e6e9953",
+    "emplacement_visuals.py": "601a5e45327266e0a2ecf69c2dbd7f17e5ba605a044d23f09a8d9b74323ba946",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  }
+}

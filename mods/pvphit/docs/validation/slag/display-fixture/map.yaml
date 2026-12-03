@@ -1,0 +1,203 @@
+MapFormat: 12
+
+RequiresMod: pvphit
+
+Title: Furnace Covenant — Slag Display Laboratory
+
+Author: PvPHit
+
+Tileset: TEMPERAT
+
+MapSize: 72,72
+
+Bounds: 1,1,70,70
+
+Visibility: MissionSelector
+
+Categories: Campaign
+
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Faction: kiln
+	PlayerReference@Tester:
+		Name: Tester
+		Playable: True
+		Required: True
+		AllowBots: False
+		LockFaction: True
+		Faction: kiln
+		Color: E65036
+	PlayerReference@Blue:
+		Name: Blue
+		NonCombatant: True
+		Faction: kiln
+		Color: 4099EE
+	PlayerReference@Yellow:
+		Name: Yellow
+		NonCombatant: True
+		Faction: kiln
+		Color: EDDD44
+	PlayerReference@Purple:
+		Name: Purple
+		NonCombatant: True
+		Faction: kiln
+		Color: B65BEA
+
+Actors:
+	Sample0_0_0: fc.hauler.display
+		Owner: Tester
+		Location: 12,16
+		Facing: 384
+	Sample0_0_1: fc.hauler.display
+		Owner: Blue
+		Location: 20,16
+		Facing: 384
+	Sample0_0_2: fc.hauler.display
+		Owner: Yellow
+		Location: 28,16
+		Facing: 384
+	Sample0_0_3: fc.hauler.display
+		Owner: Purple
+		Location: 36,16
+		Facing: 384
+	Sample0_1_0: fc.scout
+		Owner: Tester
+		Location: 12,20
+		Facing: 384
+	Sample0_1_1: fc.scout
+		Owner: Blue
+		Location: 20,20
+		Facing: 384
+	Sample0_1_2: fc.scout
+		Owner: Yellow
+		Location: 28,20
+		Facing: 384
+	Sample0_1_3: fc.scout
+		Owner: Purple
+		Location: 36,20
+		Facing: 384
+	Sample0_2_0: fc.tank
+		Owner: Tester
+		Location: 12,24
+		Facing: 384
+	Sample0_2_1: fc.tank
+		Owner: Blue
+		Location: 20,24
+		Facing: 384
+	Sample0_2_2: fc.tank
+		Owner: Yellow
+		Location: 28,24
+		Facing: 384
+	Sample0_2_3: fc.tank
+		Owner: Purple
+		Location: 36,24
+		Facing: 384
+	Sample0_3_0: fc.siege
+		Owner: Tester
+		Location: 12,28
+		Facing: 384
+	Sample0_3_1: fc.siege
+		Owner: Blue
+		Location: 20,28
+		Facing: 384
+	Sample0_3_2: fc.siege
+		Owner: Yellow
+		Location: 28,28
+		Facing: 384
+	Sample0_3_3: fc.siege
+		Owner: Purple
+		Location: 36,28
+		Facing: 384
+	Sample28_0_0: fc.hauler.display
+		Owner: Tester
+		Location: 12,44
+		Facing: 384
+	Sample28_0_1: fc.hauler.display
+		Owner: Blue
+		Location: 20,44
+		Facing: 384
+	Sample28_0_2: fc.hauler.display
+		Owner: Yellow
+		Location: 28,44
+		Facing: 384
+	Sample28_0_3: fc.hauler.display
+		Owner: Purple
+		Location: 36,44
+		Facing: 384
+	Sample28_1_0: fc.scout
+		Owner: Tester
+		Location: 12,48
+		Facing: 384
+	Sample28_1_1: fc.scout
+		Owner: Blue
+		Location: 20,48
+		Facing: 384
+	Sample28_1_2: fc.scout
+		Owner: Yellow
+		Location: 28,48
+		Facing: 384
+	Sample28_1_3: fc.scout
+		Owner: Purple
+		Location: 36,48
+		Facing: 384
+	Sample28_2_0: fc.tank
+		Owner: Tester
+		Location: 12,52
+		Facing: 384
+	Sample28_2_1: fc.tank
+		Owner: Blue
+		Location: 20,52
+		Facing: 384
+	Sample28_2_2: fc.tank
+		Owner: Yellow
+		Location: 28,52
+		Facing: 384
+	Sample28_2_3: fc.tank
+		Owner: Purple
+		Location: 36,52
+		Facing: 384
+	Sample28_3_0: fc.siege
+		Owner: Tester
+		Location: 12,56
+		Facing: 384
+	Sample28_3_1: fc.siege
+		Owner: Blue
+		Location: 20,56
+		Facing: 384
+	Sample28_3_2: fc.siege
+		Owner: Yellow
+		Location: 28,56
+		Facing: 384
+	Sample28_3_3: fc.siege
+		Owner: Purple
+		Location: 36,56
+		Facing: 384
+
+Rules: pvphit|rules/slice.yaml
+	World:
+		-SpawnStartingUnits:
+		-MapStartingLocations:
+		ResourceLayer:
+			RecalculateResourceDensity: false
+		LuaScript:
+			Scripts: slag.lua
+		MissionData:
+			Briefing: Private slag art laboratory. Do not issue orders while checks run.
+	Player:
+		-ConquestVictoryConditions:
+		Shroud:
+			FogCheckboxEnabled: false
+			ExploredMapCheckboxEnabled: true
+			FogCheckboxLocked: true
+			ExploredMapCheckboxLocked: true
+	FC.HAULER.DISPLAY:
+		Inherits: FC.HAULER
+		-Buildable:
+		-Harvester:
+		-WithHarvestAnimation:
+		-DockClientManager:
+		-WithDockingAnimation:
+FluentMessages: pvphit|fluent/slice.ftl

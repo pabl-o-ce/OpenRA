@@ -1,0 +1,20 @@
+{
+  "baseline_files": 8593,
+  "unchanged_preexisting_files": 8590,
+  "changed_preexisting_files": [
+    "mods/pvphit/README.md",
+    "mods/pvphit/VALIDATION.md",
+    "mods/pvphit/mod.yaml"
+  ],
+  "baseline_sha256": "2e6c4d9a3ef1556a8d2656b9cb49bea1430134ba06502cd76adbecc7463395b6",
+  "original_live_sheet_unchanged": true,
+  "review_and_editable_source_unchanged": true,
+  "all_27_preexisting_map_files_unchanged": true,
+  "gatewatch_station_and_step7_evidence_preserved": true,
+  "engine_rules_audio_and_versions_unchanged": true,
+  "branch": "pvphit-release-20250330",
+  "head": "fed2c328ec6ac21e10ba65b6f27f223d5d7e0668",
+  "review_sheet_sha256": "7c84c2b6b97d62dc5bb19eb92aa0a75f64f0e8f49fd6902e286a0d286a56adcd",
+  "runtime_sheet_sha256": "7c84c2b6b97d62dc5bb19eb92aa0a75f64f0e8f49fd6902e286a0d286a56adcd",
+  "checks_json_sha256": "eba4547c6ca3306d3dd37f30f130e673456604e85d25bd28a44f68d1722964c2"
+}

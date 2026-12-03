@@ -1,0 +1,153 @@
+AppearsOnRadar:
+CombatDebugOverlay:
+GivesExperience:
+	PlayerExperienceModifier: 1
+ScriptTriggers:
+RenderDebugState:
+WithColoredOverlay@IRONCURTAIN:
+	RequiresCondition: invulnerability
+DamageMultiplier@IRONCURTAIN:
+	RequiresCondition: invulnerability
+	Modifier: 0
+TimedConditionBar:
+	Condition: invulnerability
+ExternalCondition@INVULNERABILITY:
+	Condition: invulnerability
+QuantizeFacingsFromSequence:
+RenderSprites:
+	Image: fc-scout
+	PlayerPalette: furnace-player
+GrantConditionOnPrerequisite@GLOBALBOUNTY:
+	Condition: global-bounty
+	Prerequisites: global-bounty
+GivesBounty:
+	RequiresCondition: global-bounty
+Selectable:
+	Priority: 10
+	PriorityModifiers: Ctrl
+	Bounds: 1100,1000,0,-200
+	DecorationBounds: 1706, 1536, 0, -256
+SelectionDecorations:
+WithSpriteControlGroupDecoration:
+	Margin: -2, 0
+DrawLineToTarget:
+HandicapFirepowerMultiplier:
+HandicapDamageMultiplier:
+HandicapProductionTimeMultiplier:
+Huntable:
+OwnerLostAction:
+	Action: Kill
+UpdatesPlayerStatistics:
+Mobile:
+	PauseOnCondition: being-captured
+	Locomotor: wheeled
+	TurnSpeed: 20
+	Speed: 125
+Targetable:
+	RequiresCondition: !parachute
+	TargetTypes: GroundActor, Vehicle
+Targetable@REPAIR:
+	RequiresCondition: !parachute && damaged
+	TargetTypes: Repair
+GrantConditionOnDamageState@DAMAGED:
+	Condition: damaged
+	ValidDamageStates: Light, Medium, Heavy, Critical
+Repairable:
+	RepairActors: fix
+Chronoshiftable:
+Passenger:
+	CargoType: Vehicle
+AttackMove:
+	AssaultMoveCondition: assault-move
+HiddenUnderFog:
+ActorLostNotification:
+	TextNotification: notification-unit-lost
+ProximityCaptor:
+	Types: Vehicle
+GpsDot:
+	String: Vehicle
+Guard:
+Guardable:
+Tooltip:
+	GenericName: actor-fc-scout.name
+	Name: actor-fc-scout.name
+CaptureManager:
+	BeingCapturedCondition: being-captured
+CaptureNotification:
+	Notification: UnitStolen
+	TextNotification: notification-unit-stolen
+	LoseNotification: UnitLost
+	LoseTextNotification: notification-unit-lost
+Voiced:
+	VoiceSet: FurnaceScout
+Parachutable:
+	FallRate: 26
+	KilledOnImpassableTerrain: true
+	ParachutingCondition: parachute
+FireWarheadsOnDeath:
+	Weapon: FCScoutDeath
+	EmptyWeapon: FCScoutDeath
+WithFacingSpriteBody:
+WithParachute:
+	ShadowImage: parach-shadow
+	ShadowSequence: idle
+	Image: parach
+	Sequence: idle
+	OpeningSequence: open
+	Offset: 0,0,200
+	RequiresCondition: parachute
+HitShape:
+MapEditorData:
+	Categories: Vehicle
+AutoTarget:
+	AttackAnythingCondition: stance-attackanything
+AutoTargetPriority@DEFAULT:
+	RequiresCondition: !stance-attackanything && !assault-move
+	ValidTargets: Infantry, Vehicle, Ship, Underwater, Defense, Mine
+	InvalidTargets: NoAutoTarget
+AutoTargetPriority@ATTACKANYTHING:
+	RequiresCondition: stance-attackanything || assault-move
+	ValidTargets: Infantry, Vehicle, Ship, Underwater, Structure, Defense, Mine
+	InvalidTargets: NoAutoTarget
+BodyOrientation:
+	CameraPitch: 120
+Buildable:
+	Queue: Vehicle
+	BuildPaletteOrder: 20
+	Prerequisites: ~fc.vehicles
+	Description: actor-fc-scout.description
+	IconPalette: furnace-player
+	IconPaletteIsPlayerPalette: true
+Valued:
+	Cost: 450
+Health:
+	HP: 15333
+Armor:
+	Type: Light
+RevealsShroud:
+	Range: 8c0
+Turreted:
+	TurnSpeed: 20
+Armament:
+	Weapon: FCScoutGun
+	Recoil: 35
+	RecoilRecovery: 20
+	LocalOffset: 460,0,450
+	MuzzleSequence: muzzle
+	SoundsRequireVisibility: true
+AttackTurreted:
+WithMuzzleOverlay:
+WithSpriteTurret:
+WithShadow:
+	Offset: 85,128,0
+	ZOffset: -1024
+SpawnActorOnDeath:
+	Actor: fc.scout.husk
+WithMoveAnimation:
+	ValidMovementTypes: Horizontal, Turn
+Captures:
+	CaptureTypes: furnace-facility
+	CaptureDelay: 125
+	ConsumedByCapture: false
+	SabotageThreshold: 0
+

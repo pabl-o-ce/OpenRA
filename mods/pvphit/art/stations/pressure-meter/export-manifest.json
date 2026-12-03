@@ -1,0 +1,153 @@
+{
+  "asset": "Pressure Meter income station",
+  "status": "offline design review only",
+  "source": "art/source/stations/pressure-meter.blend",
+  "source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+  "original_source": "art/source/roster/facility.blend",
+  "original_source_sha256": "9e0b5d0df2dc44ca4aa21ccf6536b9a16c33afd94e5f99896433bbe255cadf0b",
+  "scripts": {
+    "tools/station_visuals.py": "81fd7f45e998df17c30f1ec3f9d7c6446784ead8aabdb11645cbe059c7815165",
+    "tools/review_station.py": "e985ad34c2bc3a705364ce0f5a81cb8e65c1213aca749f8f18f09a7cedb1da46",
+    "tools/emplacement_visuals.py": "601a5e45327266e0a2ecf69c2dbd7f17e5ba605a044d23f09a8d9b74323ba946",
+    "tools/refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "tools/review_emplacement.py": "2480fa2a8d6252be5a2c1d8cbe59116dc0720834b2d1f4e8ebc3094321121f1b"
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "camera_ortho_scale": 9.8,
+    "operating_frames": 4,
+    "frame_ms": 80
+  },
+  "frames": {
+    "frames/damaged/00.png": {
+      "sha256": "45edbec95e0cbeb2a01dc0a5d297579f8d4c6b920231440e16b8be4c485fbce8",
+      "rgba_sha256": "c17293a0c2aa7000a5b3b3340a554ea0d3391bc766fde70be02c7a3430aeb394",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/01.png": {
+      "sha256": "6cbf8a39b662507e0d7cdaee2c6000866e44a41ec6c103d64db2ec03f91f2a63",
+      "rgba_sha256": "85ff3001a94c282e6bee199efa0ecc1795b9f5d166ea44f49f8efe526f3d74df",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/02.png": {
+      "sha256": "bca1bdf459214e08a608be32f719ccb4312d9ef0508ece0715640d4610f19c56",
+      "rgba_sha256": "bee33fadd942d38320feb0637cff0ebe497ff206563b47215f4cf1defe43fbc3",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/damaged/03.png": {
+      "sha256": "5abc9cad58ac34ed69a6053b35884c38f0ab9c5d82f828aa0d21639e74ed187e",
+      "rgba_sha256": "3432d4e2a26b524979ef96112f3ea0471ac3275479057c0921fcff5b98685857",
+      "alpha_bounds": [
+        82,
+        85,
+        173,
+        184
+      ]
+    },
+    "frames/intact/00.png": {
+      "sha256": "e7afc084dd93064de8655f7b42671be7f0b017b9d9aeed6c7f844fb505286401",
+      "rgba_sha256": "2220adf5197b78a50ab299f9dba62f815557acc1774f94302360c56794554dcd",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/intact/01.png": {
+      "sha256": "44c0495d810ef4cd50f80ca4a938bb83104ee2630e46d17b7e2abc89778d7f50",
+      "rgba_sha256": "98e31509ba33bcd711277b819336138a2e4d5d0a71e004e92a9a8c75f3d73828",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/intact/02.png": {
+      "sha256": "9332eea852ad43f1f777d5c15edf82c7e33704d5df8d2bb164778e6ba2744705",
+      "rgba_sha256": "306352aff1426b6b3f2b234cc20122299baeba2a737f40fba6a0662219758d34",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "frames/intact/03.png": {
+      "sha256": "ce8166d08d92edbb0f2f196d51a255bd543a72abea48bc9bebd76578eabc7dce",
+      "rgba_sha256": "612042838f3a302e595cbe82d57ace4c5023d57533d1cd06726ad7006e30dbc4",
+      "alpha_bounds": [
+        82,
+        79,
+        173,
+        184
+      ]
+    },
+    "heroes/damaged/00.png": {
+      "sha256": "253b454ddeaedde1af6863410f52a1e06ec05554a057c533d4d253aab5535d88",
+      "rgba_sha256": "18940054d35b1893f34109e1bcefade4d0ac5f9eb4fca0806b750fe1f26d6782",
+      "alpha_bounds": [
+        124,
+        197,
+        643,
+        680
+      ]
+    },
+    "heroes/intact/00.png": {
+      "sha256": "5dd974fb08baedf07875f44305971b4fef6a4d5bef5115d7adbd03cf595be3ed",
+      "rgba_sha256": "e478ba620d73bf18253afe79952f6d2dc23064917d6dbfc136e3b9d1b8479d56",
+      "alpha_bounds": [
+        124,
+        167,
+        643,
+        680
+      ]
+    }
+  },
+  "mask_pixels": {
+    "frames/damaged/00.png": 552,
+    "frames/damaged/01.png": 550,
+    "frames/damaged/02.png": 548,
+    "frames/damaged/03.png": 551,
+    "frames/intact/00.png": 549,
+    "frames/intact/01.png": 548,
+    "frames/intact/02.png": 547,
+    "frames/intact/03.png": 548
+  },
+  "reproduced_samples": [
+    "frames/intact/00.png",
+    "frames/damaged/00.png"
+  ],
+  "products": {
+    "design-review.png": "91b6d982360b008ac05296e062bc03bd98ae0a3bfb294697666d239f0bc0945c",
+    "native-ownership.png": "9c2cb1d0c08a07df1a9f1f99046434d4a9a2b19f463ecf9c7ce2a08bde1ed9e7",
+    "native-comparison.png": "b4f46d95e52153232c5ef16b18ce800c21344212c3db73bfc55b05f7cc307b34",
+    "native-operation.gif": "f9084bf2fe68e4c5886334709aad3d99c7f17e7014acaec23784995de1783840"
+  },
+  "runtime_changed": false,
+  "in_game_validation": false
+}

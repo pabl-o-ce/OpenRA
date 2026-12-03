@@ -1,0 +1,110 @@
+MapFormat: 12
+
+RequiresMod: pvphit
+
+Title: Furnace Covenant — Pressure Meter Laboratory
+
+Author: PvPHit
+
+Tileset: TEMPERAT
+
+MapSize: 48,48
+
+Bounds: 1,1,46,46
+
+Visibility: MissionSelector
+
+Categories: Campaign
+
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Faction: kiln
+	PlayerReference@Tester:
+		Name: Tester
+		Playable: True
+		Required: True
+		AllowBots: False
+		LockFaction: True
+		Faction: kiln
+		Color: E65036
+	PlayerReference@Blue:
+		Name: Blue
+		NonCombatant: True
+		Faction: kiln
+		Color: 4099EE
+	PlayerReference@Yellow:
+		Name: Yellow
+		NonCombatant: True
+		Faction: kiln
+		Color: EDDD44
+	PlayerReference@Purple:
+		Name: Purple
+		NonCombatant: True
+		Faction: kiln
+		Color: B65BEA
+
+Actors:
+	Display0_0: fc.facility.display
+		Owner: Neutral
+		Location: 10,11
+	Display0_1: fc.facility.display
+		Owner: Tester
+		Location: 16,11
+	Display0_2: fc.facility.display
+		Owner: Blue
+		Location: 22,11
+	Display0_3: fc.facility.display
+		Owner: Yellow
+		Location: 28,11
+	Display0_4: fc.facility.display
+		Owner: Purple
+		Location: 34,11
+	Display1_0: fc.facility.display
+		Owner: Neutral
+		Location: 10,20
+		Health: 30
+	Display1_1: fc.facility.display
+		Owner: Tester
+		Location: 16,20
+		Health: 30
+	Display1_2: fc.facility.display
+		Owner: Blue
+		Location: 22,20
+		Health: 30
+	Display1_3: fc.facility.display
+		Owner: Yellow
+		Location: 28,20
+		Health: 30
+	Display1_4: fc.facility.display
+		Owner: Purple
+		Location: 34,20
+		Health: 30
+	North: fc.facility
+		Owner: Neutral
+		Location: 18,34
+	South: fc.facility
+		Owner: Neutral
+		Location: 27,34
+
+Rules: pvphit|rules/slice.yaml
+	FC.FACILITY.DISPLAY:
+		Inherits: FC.FACILITY
+		-CashTrickler:
+	World:
+		-SpawnStartingUnits:
+		-MapStartingLocations:
+		LuaScript:
+			Scripts: station.lua
+		MissionData:
+			Briefing: Private station ownership, damage, capture and income checks. Do not issue orders while the checks run.
+	Player:
+		-ConquestVictoryConditions:
+		Shroud:
+			FogCheckboxEnabled: false
+			ExploredMapCheckboxEnabled: true
+			FogCheckboxLocked: true
+			ExploredMapCheckboxLocked: true
+FluentMessages: pvphit|fluent/slice.ftl

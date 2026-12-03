@@ -1,0 +1,42 @@
+# run 1 (congestion-fix-20261110): group, tank 31 and post-group assertion lines
+Lua debug: ENVIRONMENT YARD PASSED: tank 31 reached outbound goal
+Lua debug: ENVIRONMENT YARD PASSED: three twelve-tank groups completed groups-out
+Lua debug: ENVIRONMENT YARD PASSED: tank 31 reached return goal
+Lua debug: ENVIRONMENT YARD PASSED: three twelve-tank groups completed groups-back
+Lua debug: ENVIRONMENT YARD PASSED: candidate siege damage unchanged
+Lua debug: ENVIRONMENT YARD PASSED: scout reached siege position around wall
+Lua debug: ENVIRONMENT YARD PASSED: candidate station capture preserves scout
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 1
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 2
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 3
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 4
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 5
+Lua debug: ENVIRONMENT YARD PASSED: side 1 two haulers completed at least ten aggregate deliveries
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 1
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 2
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 3
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 4
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 5
+Lua debug: ENVIRONMENT YARD PASSED: side 2 two haulers completed at least ten aggregate deliveries
+Lua debug: ENVIRONMENT YARD PASSED: candidate systems suite complete
+# run 2 (congestion-fix-20261110-r2): same filter
+Lua debug: ENVIRONMENT YARD PASSED: tank 31 reached outbound goal
+Lua debug: ENVIRONMENT YARD PASSED: three twelve-tank groups completed groups-out
+Lua debug: ENVIRONMENT YARD PASSED: tank 31 reached return goal
+Lua debug: ENVIRONMENT YARD PASSED: three twelve-tank groups completed groups-back
+Lua debug: ENVIRONMENT YARD PASSED: candidate siege damage unchanged
+Lua debug: ENVIRONMENT YARD PASSED: scout reached siege position around wall
+Lua debug: ENVIRONMENT YARD PASSED: candidate station capture preserves scout
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 1
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 2
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 3
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 4
+Lua debug: ENVIRONMENT YARD PASSED: side 1 production exit 5
+Lua debug: ENVIRONMENT YARD PASSED: side 1 two haulers completed at least ten aggregate deliveries
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 1
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 2
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 3
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 4
+Lua debug: ENVIRONMENT YARD PASSED: side 2 production exit 5
+Lua debug: ENVIRONMENT YARD PASSED: side 2 two haulers completed at least ten aggregate deliveries
+Lua debug: ENVIRONMENT YARD PASSED: candidate systems suite complete

@@ -72,6 +72,15 @@ passing through a goal is not sufficient and a blocked/cancelled move still fail
 36 tanks, waypoints, destinations and the 100-second timeout are unchanged. Review is pending;
 no corrected-fixture pass or completion of the later environment checks is claimed.
 
+**Addendum 2026-11-10:** after review, the patch was applied verbatim, and the environment
+laboratory completed in two runs (`candidate systems suite complete`, 0 FAILED). The
+map UID changed to `0952d317…` because of the Lua edit. Everything above remains the record of the
+2026-10-17 state. See [../environment-congestion/README.md](../environment-congestion/README.md).
+
+**Addendum 2026-12-03:** a comment/dead-code cleanup of the same Lua (no behavior change)
+changed the map UID again, `0952d317…` → `570852aa…`. The lab was rerun twice and
+completed both times with the same pass set (118 PASSED, 0 FAILED).
+
 ## Private raw evidence and artifact locations
 
 - `mods/pvphit/.work/step7-evidence/`: complete scoped build/test logs, failure reproductions,

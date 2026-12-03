@@ -1,0 +1,16 @@
+{
+  "baseline": ".work/directorate-expansion-20261029/baseline.json",
+  "baseline_sha256": "8d259e30430c1adcf10923c07c60df3de0a41105b80d765494bfc69fd48f07e1",
+  "preexisting_files_checked": 4531,
+  "changed": [],
+  "runtime_changed": false,
+  "blender_final_state": {
+    "active_scene": "Scene",
+    "rendering": false,
+    "default_scene_object_count": 3,
+    "all_registered_batches_stopped": true
+  },
+  "review_frames": 24,
+  "saved_source_samples_reproduced": 8,
+  "in_game_verified": false
+}

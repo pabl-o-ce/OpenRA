@@ -1,0 +1,9 @@
+{
+  "baseline_files": 4996,
+  "unchanged_files": 4996,
+  "changed_preexisting_files": [],
+  "original_source_sha256": "9e0b5d0df2dc44ca4aa21ccf6536b9a16c33afd94e5f99896433bbe255cadf0b",
+  "new_source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+  "runtime_files_changed": false,
+  "previous_gatewatch_assets_and_evidence_preserved": true
+}

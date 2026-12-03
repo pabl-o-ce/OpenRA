@@ -1,0 +1,279 @@
+{
+  "asset": "Gatewatch Twin Sentry",
+  "status": "offline artwork review only",
+  "source": "art/source/emplacements/gatewatch-sentry.blend",
+  "source_sha256": "113c32c8d2d08546a0b2bdad9688b8bbb10dd300bf5b58e9c3981a63c8d81259",
+  "scripts": {
+    "tools/review_emplacement.py": "2480fa2a8d6252be5a2c1d8cbe59116dc0720834b2d1f4e8ebc3094321121f1b",
+    "tools/emplacement_visuals.py": "601a5e45327266e0a2ecf69c2dbd7f17e5ba605a044d23f09a8d9b74323ba946",
+    "tools/refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "renderer": {
+    "blender": "5.2.2 LTS",
+    "engine": "Cycles CPU",
+    "samples": 24,
+    "seed": 91
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "ortho_scale": 9.8,
+    "forward": "-Y",
+    "rotation_axis": "+Z",
+    "sample_source_facings": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "foundation": "fixed",
+    "hero_frame_size": [
+      768,
+      768
+    ],
+    "hero_ortho_scale": 6.6,
+    "hero_source_facing": 28,
+    "runtime_sequence": null,
+    "gameplay_footprint": null
+  },
+  "frames": {
+    "frames/damaged/00.png": {
+      "sha256": "025ec07019ae5cb3e01c9097df567fe86fff2639911ec8e81fe94941db225ce8",
+      "rgba_sha256": "124bd23c57a000e1c6ba2dc8c288e774aedfdcc9a4d1540014ae285b809f8178",
+      "alpha_bounds": [
+        80,
+        109,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/04.png": {
+      "sha256": "06c045569a5d001085a37701c97bd63503defa8221145232ee5320c25f4823ec",
+      "rgba_sha256": "fc935c20b209588f6a6e6c57a04d4838e573e7b66d92b9136664180ec69a7d70",
+      "alpha_bounds": [
+        80,
+        106,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/08.png": {
+      "sha256": "4940aaf30b8ba023ca292f996772a562b814334bae5e4011be6dece6e89c9b3b",
+      "rgba_sha256": "355ec42e904492cf132acac86f422384e47b3ac62c13f7033d181b5bc06a7dcf",
+      "alpha_bounds": [
+        80,
+        110,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/12.png": {
+      "sha256": "b2d7b1a7b3b8833456af37f2d91c22bc7db03774fc44316e94cd4281aeda6471",
+      "rgba_sha256": "2fb68f5dcf27d907c5063ce8f6694eee2179b19baedc662585eb2f984e073135",
+      "alpha_bounds": [
+        80,
+        102,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/16.png": {
+      "sha256": "0f2416bcaff4cf35751187e9f310a3a8c0b45e7567a5e838775ccc5a621ef621",
+      "rgba_sha256": "6eb17d0fde4975c5e151207393048238facd04e99b68b5597dc1280e8fcbcf27",
+      "alpha_bounds": [
+        80,
+        99,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/20.png": {
+      "sha256": "965b430bb0d03e2a6f4a9ebfc793622ebc6c2c5f27637be210a4646494b7cc45",
+      "rgba_sha256": "b57d39c57ea105a259978dc79f3af5b70437f91d9f3c7af2d8713101aed72e20",
+      "alpha_bounds": [
+        80,
+        102,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/24.png": {
+      "sha256": "7d02a40f0a40220355b40b41093c79446c3bbe4fb6c660c20ffb30f014d7b1c3",
+      "rgba_sha256": "bcc212ff51d57df313a44278c13ed761b8793e125b9f786fa2c83aa54b4df139",
+      "alpha_bounds": [
+        80,
+        109,
+        175,
+        185
+      ]
+    },
+    "frames/damaged/28.png": {
+      "sha256": "4b2c0e6963d1b70762c201c3add2fde9758f701f407a50bd14a8c822e6cc819d",
+      "rgba_sha256": "33837ffcbabf2048ac9c12a7360bb061f4a11e91923541241f8d41d5812f4bfb",
+      "alpha_bounds": [
+        80,
+        106,
+        175,
+        185
+      ]
+    },
+    "frames/intact/00.png": {
+      "sha256": "998471812114c850e036d8ec82b3bc76c5bceb2ea1619927b4cec111018a18b5",
+      "rgba_sha256": "24580c2f58c0ad846e341365382f09e91442832dfa31bf93b0ecba3075e9169b",
+      "alpha_bounds": [
+        80,
+        109,
+        175,
+        185
+      ]
+    },
+    "frames/intact/04.png": {
+      "sha256": "2939894552e44b4216ed3ef1dd4b321c06e7a1540dc680044bd9631b3ee1263e",
+      "rgba_sha256": "2063e54171c1b45506eb497230c50693fda24e855cb92f2d853f40ae78706a0b",
+      "alpha_bounds": [
+        80,
+        106,
+        175,
+        185
+      ]
+    },
+    "frames/intact/08.png": {
+      "sha256": "27d699b2406bc722c6ecc83e79d019f2fe386953bc4400517c40a6b544c5cd9a",
+      "rgba_sha256": "8c1c2e0a9179de4fe784ff3c63846e5ff8ca59ffd708dcb0f90a34ef0b9f5e0b",
+      "alpha_bounds": [
+        80,
+        109,
+        175,
+        185
+      ]
+    },
+    "frames/intact/12.png": {
+      "sha256": "23a52416fee6dd6332f5e21107a00fff8a2b674418463e228d74b19f78ed593a",
+      "rgba_sha256": "8d733dbdd218c6f0c4a818278641061cfc1fc968fd8b96f056fbfcc60ede4f12",
+      "alpha_bounds": [
+        80,
+        102,
+        175,
+        185
+      ]
+    },
+    "frames/intact/16.png": {
+      "sha256": "ee9a89af5aa8fca95473dae5ccc990484362b36bd744cf60b969584d18d12a17",
+      "rgba_sha256": "7bc93bf169d904e41660b29f6964f193ffa13daa85de5b32d2dd5cebc770fcc7",
+      "alpha_bounds": [
+        80,
+        99,
+        175,
+        185
+      ]
+    },
+    "frames/intact/20.png": {
+      "sha256": "d6611ca0559dbed76b48499b62b784d8f3fc0da498a43065dfd6ef062ae4c951",
+      "rgba_sha256": "9c89844f537c3b754508fe5d635c4129dfbcfdf520ffd5eab0820c2597ecfd0c",
+      "alpha_bounds": [
+        80,
+        102,
+        175,
+        185
+      ]
+    },
+    "frames/intact/24.png": {
+      "sha256": "ecbb07a62caa48f67e163487437848337cbe5b785359688430d60182178810b6",
+      "rgba_sha256": "9722986791a7bda9aa184e8911ffb378e74e85ed1a825bcc85f372411bd4ef1a",
+      "alpha_bounds": [
+        80,
+        109,
+        175,
+        185
+      ]
+    },
+    "frames/intact/28.png": {
+      "sha256": "3e9a92e833e49c757f08ac9d78eefadc7fb4033faa32c6950a1d593493fb158c",
+      "rgba_sha256": "4a391ce091c5de7b468aff38748c79a9faa36564063dddfabd8d7387536e7e48",
+      "alpha_bounds": [
+        80,
+        106,
+        175,
+        185
+      ]
+    },
+    "heroes/damaged/28.png": {
+      "sha256": "b6711ef4f96f783e7febd6dd89ed2990e5920b6dbc1e10fe22af4b104d5f2eca",
+      "rgba_sha256": "06aa848c7532ee6451a6f262628cc96d42262dad1fb6668ed1b65c4982945f19",
+      "alpha_bounds": [
+        177,
+        290,
+        590,
+        638
+      ]
+    },
+    "heroes/intact/28.png": {
+      "sha256": "e7d4e3be0aa368eac0302bfa6f70050cc5f5935ccc94da0df666fe0a6384593f",
+      "rgba_sha256": "a67f20a0ecc8b262ebfd42359b4d74593f3d8df02309a9d9a8f5546b36932d3b",
+      "alpha_bounds": [
+        177,
+        290,
+        590,
+        638
+      ]
+    }
+  },
+  "boards": {
+    "design-review.png": "3a8b42458871220637f81b0930998004629ef0b854a3b745d38e97b687dafe05",
+    "native-directions.png": "5b62e9f0abd7521c029f1ade37275538d36f9c457e9d8e1b223203e8f0714d04",
+    "native-ownership.png": "3e9d651ea24cbb97042499ab05aa251c53fc1d7889dd998de1941aed99fc3c88",
+    "native-roster-comparison.png": "9501027a7ee1a1ef493ad50f50d3bbaa523ac445990d357f547f7b238d761ead"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d",
+    "art/core-buildings/generator/idle.png": "1e1c95ad2ef7751892e7ac6b3130c8e52ff89f686b278fd0e8ff634c9b581d63"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "eight_distinct_aims_per_state": true,
+    "all_damage_states_differ": true,
+    "mask_only_recoloring": true,
+    "mask_pixel_counts": {
+      "frames/damaged/00.png": 461,
+      "frames/damaged/04.png": 400,
+      "frames/damaged/08.png": 427,
+      "frames/damaged/12.png": 477,
+      "frames/damaged/16.png": 463,
+      "frames/damaged/20.png": 500,
+      "frames/damaged/24.png": 423,
+      "frames/damaged/28.png": 429,
+      "frames/intact/00.png": 462,
+      "frames/intact/04.png": 399,
+      "frames/intact/08.png": 426,
+      "frames/intact/12.png": 473,
+      "frames/intact/16.png": 453,
+      "frames/intact/20.png": 464,
+      "frames/intact/24.png": 422,
+      "frames/intact/28.png": 402
+    },
+    "saved_source_rgba_matches": [
+      "frames/intact/00.png",
+      "frames/intact/08.png",
+      "frames/intact/16.png"
+    ]
+  },
+  "limitations": [
+    "No in-game evidence or engine palette acceptance",
+    "Ownership boards use illustrative HSV recoloring, not engine PlayerColorShift",
+    "No construction, firing, or operating animation; no runtime packing",
+    "No gameplay, balance, hardware, human, or release acceptance"
+  ]
+}

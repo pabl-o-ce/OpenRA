@@ -1,0 +1,30 @@
+mods/pvphit/.work/battlefield-review-native-20261029/support/Replays/pvphit/{DEV_VERSION}/pvphit-2026-10-29T064948Z.orarep:
+	Mod: pvphit
+	Version: {DEV_VERSION}
+	MapUid: 0a78b760fb4e174df82a949ab63e23a1bd4a003c
+	MapTitle: Furnace Covenant — Pressure Station Nine — Art Review
+	FinalGameTick: 0
+	StartTimeUtc: 2026-10-29 01-49-48
+	EndTimeUtc: 2026-10-29 01-51-41
+	DisabledSpawnPoints:
+	Players:
+		0:
+			ClientIndex: 0
+			Name: Battlefield-Art-
+			IsHuman: True
+			IsBot: False
+			BotType:
+			FactionName: faction-kiln.name
+			FactionId: kiln
+			Color: C82020
+			DisplayFactionName: faction-kiln.name
+			DisplayFactionId: kiln
+			Team: 0
+			SpawnPoint: 0
+			Handicap: 0
+			IsRandomFaction: False
+			IsRandomSpawnPoint: True
+			Fingerprint:
+			Outcome: Undefined
+			OutcomeTimestampUtc: 0001-01-01 18-41-00
+			DisconnectFrame: 0

@@ -65,6 +65,15 @@ machinery are decorative; ruined walls block one cell, without projectile cover.
 The Step 3 battlefield is archived for comparison. Layout checks do not establish
 competitive balance. See [environment workflow](docs/environment-art-direction.md).
 
+The two capturable income stations now use the refined Pressure Meter model,
+with intact/damaged cooling loops and separate ownership enamel. Their rules,
+income, capture behavior, footprints, and locations are unchanged. See the
+[station asset pipeline and evidence](art/stations/pressure-meter-runtime/README.md).
+
+Harvestable slag now uses the reviewed fractured-face artwork, preserving all
+twelve density states, exact alpha coverage, deposits and harvesting behavior.
+See the [focused slag pipeline and in-game evidence](art/resources/slag-runtime/README.md).
+
 Validation uses ignored, isolated runtime/content/settings under `mods/pvphit/.work/`.
 The repeatable commands and prerequisites are in
 [the motion workflow](docs/movement-art-direction.md). These files are local test
@@ -76,6 +85,7 @@ fixtures, not a replacement for the repository's supported installation process.
 | Pressure Generator | 500 | +100 | Supplies power |
 | Slag Processor | 1,500 | −30 | Unloading dock, 3,000 resource storage, free hauler |
 | Armor Works | 2,000 | −50 | Vehicle production and rally point |
+| Gatewatch Twin Sentry | 800 | −30 | Powered ground defense against light vehicles |
 | Pressure Metering Station | Capture | 0 | 25 credits approximately every 5 seconds |
 
 | Vehicle | Cost | Role |
@@ -91,6 +101,13 @@ extend over two seconds. A move order withdraws them before movement resumes.
 The mortar has a minimum range of two cells; protect it with tanks and scouts.
 Existing low-power and production behavior remains active. Resource storage is
 limited: build additional processors or spend stockpiles when storage fills.
+
+Gatewatch becomes available in the building queue after a Pressure Generator.
+Its paired ballistic guns have a four-cell range and perform poorly against heavy
+armor and buildings; tanks and mortars outrange it. It cannot attack aircraft or
+fire without power, does not extend the build area, and does not delay conquest
+after required base structures are destroyed. These are initial tuning values,
+not human balance acceptance. See the [Gatewatch animation and integration notes](art/emplacements/gatewatch-runtime/README.md).
 
 ## Laboratories
 

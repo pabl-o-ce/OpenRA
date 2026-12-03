@@ -1,0 +1,53 @@
+{
+  "map_sha256": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+  "resource_layer_sha256": "9428f42962916c1b35cbc2af0e613dad8ef5f8454eef13d60261ff899bd24303",
+  "resource_cells": 260,
+  "deposits": [
+    {
+      "cells": 49,
+      "bounds": [
+        19,
+        49,
+        27,
+        57
+      ],
+      "effective_units": 398,
+      "nominal_credits": 9950
+    },
+    {
+      "cells": 81,
+      "bounds": [
+        43,
+        24,
+        53,
+        34
+      ],
+      "effective_units": 686,
+      "nominal_credits": 17150
+    },
+    {
+      "cells": 81,
+      "bounds": [
+        44,
+        63,
+        54,
+        73
+      ],
+      "effective_units": 686,
+      "nominal_credits": 17150
+    },
+    {
+      "cells": 49,
+      "bounds": [
+        70,
+        49,
+        78,
+        57
+      ],
+      "effective_units": 398,
+      "nominal_credits": 9950
+    }
+  ],
+  "total_nominal_credits": 54200,
+  "all_existing_map_files_unchanged": 27
+}

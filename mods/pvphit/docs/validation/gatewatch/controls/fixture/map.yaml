@@ -1,0 +1,386 @@
+MapFormat: 12
+
+RequiresMod: pvphit
+
+Title: Furnace Covenant — Gatewatch Laboratory
+
+Author: PvPHit
+
+Tileset: TEMPERAT
+
+MapSize: 64,64
+
+Bounds: 1,1,62,62
+
+Visibility: MissionSelector
+
+Categories: Campaign
+
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Faction: kiln
+	PlayerReference@Tester:
+		Name: Tester
+		Playable: True
+		Required: True
+		AllowBots: False
+		LockFaction: True
+		Faction: kiln
+		Color: E65036
+	PlayerReference@Blue:
+		Name: Blue
+		NonCombatant: True
+		Faction: kiln
+		Color: 4099EE
+	PlayerReference@Yellow:
+		Name: Yellow
+		NonCombatant: True
+		Faction: kiln
+		Color: EDDD44
+	PlayerReference@Purple:
+		Name: Purple
+		NonCombatant: True
+		Faction: kiln
+		Color: B65BEA
+
+Actors:
+	Intact0: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,8
+		TurretFacing: 0
+	Intact1: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,8
+		TurretFacing: 32
+	Intact2: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,8
+		TurretFacing: 64
+	Intact3: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,8
+		TurretFacing: 96
+	Intact4: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,8
+		TurretFacing: 128
+	Intact5: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,8
+		TurretFacing: 160
+	Intact6: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,8
+		TurretFacing: 192
+	Intact7: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,8
+		TurretFacing: 224
+	Intact8: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,12
+		TurretFacing: 256
+	Intact9: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,12
+		TurretFacing: 288
+	Intact10: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,12
+		TurretFacing: 320
+	Intact11: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,12
+		TurretFacing: 352
+	Intact12: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,12
+		TurretFacing: 384
+	Intact13: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,12
+		TurretFacing: 416
+	Intact14: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,12
+		TurretFacing: 448
+	Intact15: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,12
+		TurretFacing: 480
+	Intact16: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,16
+		TurretFacing: 512
+	Intact17: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,16
+		TurretFacing: 544
+	Intact18: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,16
+		TurretFacing: 576
+	Intact19: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,16
+		TurretFacing: 608
+	Intact20: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,16
+		TurretFacing: 640
+	Intact21: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,16
+		TurretFacing: 672
+	Intact22: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,16
+		TurretFacing: 704
+	Intact23: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,16
+		TurretFacing: 736
+	Intact24: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,20
+		TurretFacing: 768
+	Intact25: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,20
+		TurretFacing: 800
+	Intact26: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,20
+		TurretFacing: 832
+	Intact27: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,20
+		TurretFacing: 864
+	Intact28: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,20
+		TurretFacing: 896
+	Intact29: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,20
+		TurretFacing: 928
+	Intact30: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,20
+		TurretFacing: 960
+	Intact31: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,20
+		TurretFacing: 992
+	Damaged0: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,28
+		TurretFacing: 0
+		Health: 30
+	Damaged1: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,28
+		TurretFacing: 32
+		Health: 30
+	Damaged2: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,28
+		TurretFacing: 64
+		Health: 30
+	Damaged3: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,28
+		TurretFacing: 96
+		Health: 30
+	Damaged4: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,28
+		TurretFacing: 128
+		Health: 30
+	Damaged5: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,28
+		TurretFacing: 160
+		Health: 30
+	Damaged6: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,28
+		TurretFacing: 192
+		Health: 30
+	Damaged7: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,28
+		TurretFacing: 224
+		Health: 30
+	Damaged8: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,32
+		TurretFacing: 256
+		Health: 30
+	Damaged9: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,32
+		TurretFacing: 288
+		Health: 30
+	Damaged10: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,32
+		TurretFacing: 320
+		Health: 30
+	Damaged11: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,32
+		TurretFacing: 352
+		Health: 30
+	Damaged12: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,32
+		TurretFacing: 384
+		Health: 30
+	Damaged13: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,32
+		TurretFacing: 416
+		Health: 30
+	Damaged14: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,32
+		TurretFacing: 448
+		Health: 30
+	Damaged15: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,32
+		TurretFacing: 480
+		Health: 30
+	Damaged16: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,36
+		TurretFacing: 512
+		Health: 30
+	Damaged17: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,36
+		TurretFacing: 544
+		Health: 30
+	Damaged18: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,36
+		TurretFacing: 576
+		Health: 30
+	Damaged19: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,36
+		TurretFacing: 608
+		Health: 30
+	Damaged20: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,36
+		TurretFacing: 640
+		Health: 30
+	Damaged21: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,36
+		TurretFacing: 672
+		Health: 30
+	Damaged22: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,36
+		TurretFacing: 704
+		Health: 30
+	Damaged23: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,36
+		TurretFacing: 736
+		Health: 30
+	Damaged24: fc.gatewatch.display
+		Owner: Tester
+		Location: 12,40
+		TurretFacing: 768
+		Health: 30
+	Damaged25: fc.gatewatch.display
+		Owner: Tester
+		Location: 16,40
+		TurretFacing: 800
+		Health: 30
+	Damaged26: fc.gatewatch.display
+		Owner: Blue
+		Location: 20,40
+		TurretFacing: 832
+		Health: 30
+	Damaged27: fc.gatewatch.display
+		Owner: Blue
+		Location: 24,40
+		TurretFacing: 864
+		Health: 30
+	Damaged28: fc.gatewatch.display
+		Owner: Yellow
+		Location: 28,40
+		TurretFacing: 896
+		Health: 30
+	Damaged29: fc.gatewatch.display
+		Owner: Yellow
+		Location: 32,40
+		TurretFacing: 928
+		Health: 30
+	Damaged30: fc.gatewatch.display
+		Owner: Purple
+		Location: 36,40
+		TurretFacing: 960
+		Health: 30
+	Damaged31: fc.gatewatch.display
+		Owner: Purple
+		Location: 40,40
+		TurretFacing: 992
+		Health: 30
+	HQ: fc.hq
+		Owner: Tester
+		Location: 10,48
+	Generator: fc.generator
+		Owner: Tester
+		Location: 17,48
+
+Rules: pvphit|rules/slice.yaml
+	FC.GATEWATCH.DISPLAY:
+		Inherits: FC.GATEWATCH
+		-Buildable:
+		Power:
+			Amount: 0
+		AutoTarget:
+			InitialStance: HoldFire
+		MapEditorData:
+			Categories: System
+	FC.GATEWATCH.TARGET-LIGHT:
+		Inherits: FC.SCOUT
+		-Buildable:
+		Health:
+			HP: 1000000
+		AutoTarget:
+			InitialStance: HoldFire
+		MapEditorData:
+			Categories: System
+	FC.GATEWATCH.TARGET-HEAVY:
+		Inherits: FC.GATEWATCH.TARGET-LIGHT
+		Armor:
+			Type: Heavy
+	FC.GATEWATCH.TARGET-AIR:
+		Inherits: FC.GATEWATCH.TARGET-LIGHT
+		Targetable:
+			TargetTypes: AirborneActor
+	World:
+		-SpawnStartingUnits:
+		-MapStartingLocations:
+		LuaScript:
+			Scripts: gatewatch.lua
+		MissionData:
+			Briefing: Gatewatch native animation, paid placement, targeting, power, damage and sale checks. Do not issue manual orders while the automated suite runs.
+	Player:
+		-ConquestVictoryConditions:
+		Shroud:
+			FogCheckboxEnabled: false
+			ExploredMapCheckboxEnabled: true
+			FogCheckboxLocked: true
+			ExploredMapCheckboxLocked: true
+FluentMessages: pvphit|fluent/slice.ftl

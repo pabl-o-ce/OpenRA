@@ -1,0 +1,21 @@
+{
+  "running": false,
+  "done": 10,
+  "total": 10,
+  "mode": "review",
+  "error": null,
+  "outputs": [
+    "frames/intact/00.png",
+    "frames/intact/01.png",
+    "frames/intact/02.png",
+    "frames/intact/03.png",
+    "frames/damaged/00.png",
+    "frames/damaged/01.png",
+    "frames/damaged/02.png",
+    "frames/damaged/03.png",
+    "heroes/intact/00.png",
+    "heroes/damaged/00.png"
+  ],
+  "source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+  "script_sha256": "81fd7f45e998df17c30f1ec3f9d7c6446784ead8aabdb11645cbe059c7815165"
+}

@@ -1,0 +1,394 @@
+{
+  "status": "offline expansion design candidates; not wired into the live mod",
+  "assets": {
+    "cinder": {
+      "title": "Cinder Assault Carrier",
+      "proposed_role": "Close-range pressure projectors / light-target assault",
+      "source": "art/source/directorate-expansion/cinder.blend",
+      "source_sha256": "6ed2dea9c73b6e5dfbcf70b4eb145a1b7c3d8baa8dbf63904f08d3a338bb8fe7",
+      "frame_size": [
+        128,
+        128
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -7
+      ],
+      "camera_ortho_scale": 4.9
+    },
+    "lance": {
+      "title": "L-9 Lance Destroyer",
+      "proposed_role": "Fixed axial induction weapon / deliberate anti-armor",
+      "source": "art/source/directorate-expansion/lance.blend",
+      "source_sha256": "f0d818e8aff452b71dc0d2fe3ecc6d5e275f36cedafc3030c90197f4142cd71a",
+      "frame_size": [
+        128,
+        128
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -7
+      ],
+      "camera_ortho_scale": 4.9
+    },
+    "refit": {
+      "title": "Refit Gantry",
+      "proposed_role": "Open vehicle service bay / repair support",
+      "source": "art/source/directorate-expansion/refit.blend",
+      "source_sha256": "85fe1cda06d8869d70c63e3203700a36822adf9c36ed6d2a739fd9932078f764",
+      "frame_size": [
+        256,
+        256
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -14
+      ],
+      "camera_ortho_scale": 9.8
+    },
+    "laboratory": {
+      "title": "Induction Laboratory",
+      "proposed_role": "Protected coil machinery / advanced technology",
+      "source": "art/source/directorate-expansion/laboratory.blend",
+      "source_sha256": "feacc203354676c61b5e20aed70ab3a1ae2ff4597132a583cc1bc6a8c652c8f6",
+      "frame_size": [
+        256,
+        256
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -14
+      ],
+      "camera_ortho_scale": 9.8
+    }
+  },
+  "renderer_scripts": {
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "review_scripts": {
+    "review_directorate_expansion.py": "6bc22c56bf5654e94c1d6798c9c4931788a4313bef3d3f1740cf27c2a8ff819b",
+    "review_emplacement.py": "2480fa2a8d6252be5a2c1d8cbe59116dc0720834b2d1f4e8ebc3094321121f1b"
+  },
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/scout/body.png": "07eb15915cb68be4c9647f53d4983e69fba74d8266edf9fc9cd6aaed3525d6f9",
+    "art/vehicles/scout/turret.png": "7943fecefa1e28734fc482129557a2c0d10c4f8abf9ee249b06cc406e851aec7",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d",
+    "art/core-buildings/hq/idle.png": "2aa58d59c5c43aead03c3bc91aca238936fe5b21b9a93d9678e9dc9518299070",
+    "art/core-buildings/generator/idle.png": "1e1c95ad2ef7751892e7ac6b3130c8e52ff89f686b278fd0e8ff634c9b581d63"
+  },
+  "frames": {
+    "cinder/hero.png": {
+      "sha256": "1f8217b34e12fb46785a35c68316e547a50d9bc06793b95b1ff4f25eec90b2ba",
+      "rgba_sha256": "2857efe7d214d695fb262315134183b1e6bd4cada1c942634e320a41e9f317cf",
+      "size": 640,
+      "alpha_bounds": [
+        83,
+        166,
+        556,
+        536
+      ]
+    },
+    "cinder/intact/00.png": {
+      "sha256": "bf42002afd1ca5505689cdfb2cb7d453cb16b4a42f5e55bbc833e1fb925d28dc",
+      "rgba_sha256": "0aca208dec2d1845691e031cc8576cad4a9a582ae25da7d490b52fd8c86fef1d",
+      "size": 128,
+      "alpha_bounds": [
+        26,
+        32,
+        101,
+        98
+      ]
+    },
+    "cinder/intact/04.png": {
+      "sha256": "d2b7b9aeaced9951772ba8355dd77163150250c7814d7152e0251dd2b2105837",
+      "rgba_sha256": "0c43c918cbeae18760805894933d4e573cb32036e607443bb695bcf0dbafde61",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        29,
+        111,
+        107
+      ]
+    },
+    "cinder/intact/08.png": {
+      "sha256": "d396490ece5a4c45b4e86e2416928fc4361b865881512f8d00139d3afb465083",
+      "rgba_sha256": "3fd43568e6bfa19576781d7a2b691d1a84186eefec537b025f541c285726064a",
+      "size": 128,
+      "alpha_bounds": [
+        25,
+        36,
+        103,
+        100
+      ]
+    },
+    "cinder/intact/12.png": {
+      "sha256": "066c90e6d1668288b2a743fc576c15d16e151380a5f783d971bc34dad1355d6e",
+      "rgba_sha256": "277346e94aa7fa15b9df8f024b9fa6314790105d25f9cabac24da30a10b5b6b1",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        28,
+        111,
+        107
+      ]
+    },
+    "cinder/intact/16.png": {
+      "sha256": "6b81c29e9c6de81a679f2ec3f1a7f35d64ebb82952f9b739af9ab035f68c632a",
+      "rgba_sha256": "0270d348b4c9455fc6f2b0c2338f0ebbaab46e476f00a372851d327747a842a7",
+      "size": 128,
+      "alpha_bounds": [
+        26,
+        30,
+        101,
+        98
+      ]
+    },
+    "cinder/intact/20.png": {
+      "sha256": "3e85271db9899e9c9c5d5e00cce79490c85003e1641913921dcf6871fba967f7",
+      "rgba_sha256": "fa3a15ad019c85ec560a2d84944a949e046a4753bc20e75c624a06b87f945dc2",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        32,
+        111,
+        107
+      ]
+    },
+    "cinder/intact/24.png": {
+      "sha256": "ec82aae74f3179c59f31ec934e3f7ab54866221b2ee54fc7d538c72ae96e098c",
+      "rgba_sha256": "252c9c8f4513ed1d4da0f267aef6be1d25a9802ea3643692adc4a280ef7a8527",
+      "size": 128,
+      "alpha_bounds": [
+        24,
+        35,
+        102,
+        100
+      ]
+    },
+    "cinder/intact/28.png": {
+      "sha256": "b42469362cd4ed474774ab4595345597bc08d6433ab331220c01672baa729eb3",
+      "rgba_sha256": "2cf7d0ea3af02c710a84e287a366b3de7c0396ec943d0c2d46a45f45abdf45ee",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        33,
+        111,
+        107
+      ]
+    },
+    "laboratory/damaged/00.png": {
+      "sha256": "9e352d19f29194b15e70a9ba9987f9389017ce3f20db5761dfc264e44ac400de",
+      "rgba_sha256": "e1045872cac2998cb60d40daf23aedea434ec6abad1cab2718aac87035514796",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        72,
+        199,
+        199
+      ]
+    },
+    "laboratory/hero.png": {
+      "sha256": "8e5799e455f34aba607c6ecb7382f176159fd2e5f5c9a7f3b35da701bbe4b8dd",
+      "rgba_sha256": "7333f45acb348aef4659b0be8179b15572a9db323759aca2c218053eba20c504",
+      "size": 640,
+      "alpha_bounds": [
+        108,
+        183,
+        531,
+        524
+      ]
+    },
+    "laboratory/intact/00.png": {
+      "sha256": "73686e360ebea7c3ee60370f835160fa9ec1213b2607d927b783ad22c6c85f4a",
+      "rgba_sha256": "154433ef1accfbeeb32d0f6ec3de1a86160dde83ed33a8b718550f6f1bea806f",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        72,
+        199,
+        199
+      ]
+    },
+    "lance/hero.png": {
+      "sha256": "e96ebc4d035117054dbe1df384b92ca6041e06c9974023da5bc5310e11e86cbc",
+      "rgba_sha256": "a31846f19b7d9d57dadce4a5fbe3b92c3cdbbc8d779a7ca9041411edebf10840",
+      "size": 640,
+      "alpha_bounds": [
+        86,
+        144,
+        553,
+        533
+      ]
+    },
+    "lance/intact/00.png": {
+      "sha256": "d7050922f18e32649052ede335ff8157e584a651faa9d16dde8a1825ae11e3c0",
+      "rgba_sha256": "83e8e385b7e281834ee4c3719c2dd5c816353a188a5fccfa864b0ad7a1189f92",
+      "size": 128,
+      "alpha_bounds": [
+        30,
+        29,
+        96,
+        101
+      ]
+    },
+    "lance/intact/04.png": {
+      "sha256": "3bc175a49f7410a4e004b930010a44b2326aafa085157de885441bf2e1a1d957",
+      "rgba_sha256": "8a8d1602a55e6a6a25d9ffb604ad0cbb38ac22e0118557f1e09de218fc956cc8",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        28,
+        111,
+        107
+      ]
+    },
+    "lance/intact/08.png": {
+      "sha256": "ad21f20c00a7dbe3d6adc1345a7a274985c995fac7727647f9855204c713ade5",
+      "rgba_sha256": "4b415a4ff7b6540422b76bd486c886b3d7728b2d7a6d0250e82afe540726c731",
+      "size": 128,
+      "alpha_bounds": [
+        23,
+        37,
+        119,
+        97
+      ]
+    },
+    "lance/intact/12.png": {
+      "sha256": "0637135d54c0e378ef74d50b18f78e6adf3b560874655847fbce965a1656ee0f",
+      "rgba_sha256": "1f2a5281c27d34037edf7c874062bff5b8cf083d19bcf9435a9387acb2a1f1c1",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        22,
+        111,
+        106
+      ]
+    },
+    "lance/intact/16.png": {
+      "sha256": "7e850c6d79b7fe77ba902378fc58a194653743b39499e50f6cdb45fed2468c0d",
+      "rgba_sha256": "8ebbc345a71ef0d88a4313dbe64a85206dff6a3c3a78823b580dfcbf2ee4eeb8",
+      "size": 128,
+      "alpha_bounds": [
+        30,
+        11,
+        96,
+        101
+      ]
+    },
+    "lance/intact/20.png": {
+      "sha256": "3315191631c74d41b0dbf8381760ab51cdd1347e1ba8b594634266196b23bd5e",
+      "rgba_sha256": "988753d0b5d646d0a10a11f3b03250360a3735363b330694b306b3d36376bb2d",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        21,
+        111,
+        107
+      ]
+    },
+    "lance/intact/24.png": {
+      "sha256": "074982de8fe406b58f0e3bd3e092a6ebe6bcba1ca60af922dd849d5235e47d44",
+      "rgba_sha256": "352832a4129fccd949bccf555b4fa47dfebe68992f80018bf43161cca2abd5b6",
+      "size": 128,
+      "alpha_bounds": [
+        7,
+        36,
+        104,
+        97
+      ]
+    },
+    "lance/intact/28.png": {
+      "sha256": "470a48737850d2d5e2f264d6077ef21b377c9dabd16bf84d7bd4112a078bed2f",
+      "rgba_sha256": "013cd38af61c1ec15a3ff1d36da961ecf8430dafe7779f2d44549bcf09bcadc8",
+      "size": 128,
+      "alpha_bounds": [
+        16,
+        28,
+        111,
+        106
+      ]
+    },
+    "refit/damaged/00.png": {
+      "sha256": "23cf47e20b7146f56b9702d9e0aeb31c917df76b011416c97fde1aadbd694762",
+      "rgba_sha256": "70e85ecc7c6c5c619b628df5ab13dc68ceb9c4ec85f37ef6c9070c5f28d16567",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        52,
+        199,
+        199
+      ]
+    },
+    "refit/hero.png": {
+      "sha256": "ba70404c54af1da4ae84fc9186c2eb23a8b9ff6581153adc1b2b090a0725d542",
+      "rgba_sha256": "88398e61830f11bab0749e78d4023c3861f4a0628b83710d05b6c611734bd6c2",
+      "size": 640,
+      "alpha_bounds": [
+        108,
+        91,
+        531,
+        524
+      ]
+    },
+    "refit/intact/00.png": {
+      "sha256": "b661092d924cbc051b21b5469d7a0f55c92db73a3d0059a116f4befd1c3a4478",
+      "rgba_sha256": "0514184182adf33d6fdcb6448d0afc5b0febd02ba1549b8d8cf13da0e2d4bc04",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        52,
+        199,
+        199
+      ]
+    }
+  },
+  "ownership_mask_pixels": {
+    "cinder/intact/00.png": 335,
+    "cinder/intact/04.png": 315,
+    "cinder/intact/08.png": 268,
+    "cinder/intact/12.png": 266,
+    "cinder/intact/16.png": 338,
+    "cinder/intact/20.png": 328,
+    "cinder/intact/24.png": 249,
+    "cinder/intact/28.png": 242,
+    "laboratory/damaged/00.png": 517,
+    "laboratory/intact/00.png": 491,
+    "lance/intact/00.png": 365,
+    "lance/intact/04.png": 280,
+    "lance/intact/08.png": 298,
+    "lance/intact/12.png": 318,
+    "lance/intact/16.png": 364,
+    "lance/intact/20.png": 309,
+    "lance/intact/24.png": 288,
+    "lance/intact/28.png": 281,
+    "refit/damaged/00.png": 344,
+    "refit/intact/00.png": 345
+  },
+  "saved_source_samples_reproduced": [
+    "cinder/intact/00.png",
+    "cinder/intact/08.png",
+    "lance/intact/00.png",
+    "lance/intact/08.png",
+    "refit/intact/00.png",
+    "refit/damaged/00.png",
+    "laboratory/intact/00.png",
+    "laboratory/damaged/00.png"
+  ],
+  "products": {
+    "design-review.png": "6e0ae4cd3b4a969d0bdfff3c22c2d4c366c6594deae31a550a4f8477878d8b7d",
+    "native-ownership.png": "9d1a053413c734212e73bc083f28c0d55e362824bf56b07d4a0cb5086040f265",
+    "native-directions.png": "4e77b8726ca704b51895bd4fff74a684c1ca9491a2ddd4adbdb39fd067d3213f",
+    "native-damage.png": "40faa53f1b29dc17a89a7443fea6a66ae124576d144919a6ecb2e53d1653ca0b",
+    "native-roster-comparison.png": "ea5a3d1e73a58430367a680cb0096d387e22440ae6590ee1400e52d9a6c68da7"
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false
+}

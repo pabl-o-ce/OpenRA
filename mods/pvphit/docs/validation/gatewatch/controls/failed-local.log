@@ -1,0 +1,6 @@
+Lua debug: GATEWATCH CAPTURE: intact-directions
+Lua debug: GATEWATCH CAPTURE: damaged-directions
+Lua debug: GATEWATCH CAPTURE: sidebar-before-build
+Lua debug: GATEWATCH PASSED: production queue accepts Gatewatch with HQ and generator
+Lua debug: GATEWATCH INPUT: place
+Fatal Lua Error: GATEWATCH FAILED: paid building was placed before timeout

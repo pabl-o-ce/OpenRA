@@ -100,6 +100,7 @@ Rules:
 	pvphit|rules/motion.yaml
 	pvphit|rules/presentation-sample.yaml
 	pvphit|rules/presentation.yaml
+	pvphit|rules/emplacement.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -120,6 +121,9 @@ Sequences:
 	pvphit|sequences/motion-siege.yaml
 	pvphit|sequences/motion-tank.yaml
 	pvphit|sequences/motion-effects.yaml
+	pvphit|sequences/emplacement.yaml
+	pvphit|sequences/station.yaml
+	pvphit|sequences/slag.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
@@ -220,6 +224,7 @@ Weapons:
 	pvphit|weapons/motion.yaml
 	pvphit|weapons/presentation-sample.yaml
 	pvphit|weapons/presentation.yaml
+	pvphit|weapons/emplacement.yaml
 
 Voices:
 	ra|audio/voices.yaml

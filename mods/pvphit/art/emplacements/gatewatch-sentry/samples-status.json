@@ -1,0 +1,14 @@
+{
+  "running": false,
+  "mode": "samples",
+  "done": 3,
+  "total": 3,
+  "error": null,
+  "source_sha256": "113c32c8d2d08546a0b2bdad9688b8bbb10dd300bf5b58e9c3981a63c8d81259",
+  "script_sha256": "1b8133a6d416d003b891704c72975f02548d65c5430236970832af72c3419435",
+  "outputs": [
+    "frames/intact/00.png",
+    "frames/intact/08.png",
+    "frames/intact/16.png"
+  ]
+}

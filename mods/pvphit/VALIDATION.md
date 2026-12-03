@@ -551,3 +551,35 @@ See [controlled-build status](docs/step7-controlled-build.md) and
 preserved. The congestion reproduction reaches its exact destination and is nudged
 in the same tick; a fixture-only correction is proposed for separate review.
 No human, hardware, authenticated end-to-end or public-release acceptance is implied.
+
+**Addendum 2026-11-10:** the reviewed fixture correction was applied (laboratory Lua
+only; no gameplay changes) and the environment laboratory completed twice, including the
+siege, capture, production-exit and delivery assertions that the 2026-10-16 run never
+reached. See [environment congestion correction](docs/validation/environment-congestion/README.md).
+The original failure evidence above is unchanged. This closes only the automated
+environment lab. Step 7 human, hardware and authenticated gates remain open.
+
+## Refined harvestable slag — 2026-10-29
+
+The approved twelve-state candidate is integrated through an art-only sequence
+override. The runtime sheet matches the review byte-for-byte; original source,
+artwork, frame order, alpha coverage and all existing map files are preserved.
+
+Native game captures match every opaque sprite pixel across all twelve density
+states on both ash and concrete, including unchanged transparent coverage and
+empty ground at zero density. Four vehicle silhouettes and four ownership
+colors were inspected over dense fields. See the
+[native comparison and full verification record](docs/validation/slag/README.md).
+
+The functional original-art baseline and exact candidate replay matched all
+2,498 observed ticks from 3 through 2500: hauler positions, cash and stored
+resources. Three loads delivered 50 ore units for 1,250 credits, with identical
+delivery timing. Relevant resolved gameplay rules are byte-identical; the
+battlefield's four deposits still total 54,200 nominal credits. YAML, four-tileset
+sprite checks and the unchanged systems lab passed.
+
+Initial socket/replay-finalization failures and a collector start-tick assumption
+are retained and explained in the evidence. The final comparison used a cleanly
+finalized original-art replay; no gameplay or environment fixture was changed.
+These are local automated Linux/null-audio checks. Step 7, human playtesting,
+final listening and hardware/accessibility acceptance remain incomplete.

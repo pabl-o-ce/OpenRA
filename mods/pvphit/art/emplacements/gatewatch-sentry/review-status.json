@@ -1,0 +1,29 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 18,
+  "total": 18,
+  "error": null,
+  "source_sha256": "113c32c8d2d08546a0b2bdad9688b8bbb10dd300bf5b58e9c3981a63c8d81259",
+  "script_sha256": "601a5e45327266e0a2ecf69c2dbd7f17e5ba605a044d23f09a8d9b74323ba946",
+  "outputs": [
+    "frames/intact/00.png",
+    "frames/intact/04.png",
+    "frames/intact/08.png",
+    "frames/intact/12.png",
+    "frames/intact/16.png",
+    "frames/intact/20.png",
+    "frames/intact/24.png",
+    "frames/intact/28.png",
+    "frames/damaged/00.png",
+    "frames/damaged/04.png",
+    "frames/damaged/08.png",
+    "frames/damaged/12.png",
+    "frames/damaged/16.png",
+    "frames/damaged/20.png",
+    "frames/damaged/24.png",
+    "frames/damaged/28.png",
+    "heroes/intact/28.png",
+    "heroes/damaged/28.png"
+  ]
+}

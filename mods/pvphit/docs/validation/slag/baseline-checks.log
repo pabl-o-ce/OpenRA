@@ -1,0 +1,14 @@
+Lua debug: SLAG CAPTURE: field-initial
+Lua debug: SLAG CAPTURE: harvesting
+Lua debug: SLAG DELIVERY: 1 at tick 425
+Lua debug: SLAG CAPTURE: delivery-1
+Lua debug: SLAG CAPTURE: depletion-progress
+Lua debug: SLAG DELIVERY: 2 at tick 882
+Lua debug: SLAG CAPTURE: delivery-2
+Lua debug: SLAG DELIVERY: 3 at tick 1281
+Lua debug: SLAG CAPTURE: delivery-3
+Lua debug: SLAG PASSED: all resource value delivered at tick 1290
+Lua debug: SLAG CAPTURE: depleted-field
+Lua debug: SLAG PASSED: three deliveries; all 50 recalculated ore units paid at 25 credits each
+Lua debug: SLAG CAPTURE: field-empty-final
+Lua debug: SLAG PASSED: suite complete

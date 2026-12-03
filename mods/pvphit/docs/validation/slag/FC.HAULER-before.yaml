@@ -1,0 +1,149 @@
+AppearsOnRadar:
+CombatDebugOverlay:
+GivesExperience:
+	PlayerExperienceModifier: 1
+ScriptTriggers:
+RenderDebugState:
+WithColoredOverlay@IRONCURTAIN:
+	RequiresCondition: invulnerability
+DamageMultiplier@IRONCURTAIN:
+	RequiresCondition: invulnerability
+	Modifier: 0
+TimedConditionBar:
+	Condition: invulnerability
+ExternalCondition@INVULNERABILITY:
+	Condition: invulnerability
+QuantizeFacingsFromSequence:
+RenderSprites:
+	Image: fc-hauler
+	PlayerPalette: furnace-player
+GrantConditionOnPrerequisite@GLOBALBOUNTY:
+	Condition: global-bounty
+	Prerequisites: global-bounty
+GivesBounty:
+	RequiresCondition: global-bounty
+Selectable:
+	Priority: 6
+	PriorityModifiers: Ctrl, Alt
+	Bounds: 1024, 1024
+SelectionDecorations:
+WithSpriteControlGroupDecoration:
+	Margin: -2, 0
+DrawLineToTarget:
+HandicapFirepowerMultiplier:
+HandicapDamageMultiplier:
+HandicapProductionTimeMultiplier:
+Huntable:
+OwnerLostAction:
+	Action: Kill
+UpdatesPlayerStatistics:
+Mobile:
+	PauseOnCondition: being-captured
+	Locomotor: tracked
+	TurnSpeed: 20
+	Speed: 72
+Targetable:
+	RequiresCondition: !parachute
+	TargetTypes: GroundActor, Vehicle
+Targetable@REPAIR:
+	RequiresCondition: !parachute && damaged
+	TargetTypes: Repair
+GrantConditionOnDamageState@DAMAGED:
+	Condition: damaged
+	ValidDamageStates: Light, Medium, Heavy, Critical
+Repairable:
+	RepairActors: fix
+Chronoshiftable:
+Passenger:
+	CargoType: Vehicle
+AttackMove:
+HiddenUnderFog:
+ActorLostNotification:
+	TextNotification: notification-unit-lost
+ProximityCaptor:
+	Types: Vehicle
+GpsDot:
+	String: Vehicle
+Guard:
+Guardable:
+Tooltip:
+	GenericName: actor-fc-hauler.name
+	Name: actor-fc-hauler.name
+CaptureManager:
+	BeingCapturedCondition: being-captured
+CaptureNotification:
+	Notification: UnitStolen
+	TextNotification: notification-unit-stolen
+	LoseNotification: UnitLost
+	LoseTextNotification: notification-unit-lost
+Voiced:
+	VoiceSet: FurnaceHauler
+Parachutable:
+	FallRate: 26
+	KilledOnImpassableTerrain: true
+	ParachutingCondition: parachute
+FireWarheadsOnDeath:
+	Weapon: FCHaulerDeath
+	EmptyWeapon: FCHaulerDeath
+WithFacingSpriteBody:
+WithParachute:
+	ShadowImage: parach-shadow
+	ShadowSequence: idle
+	Image: parach
+	Sequence: idle
+	OpeningSequence: open
+	Offset: 0,0,200
+	RequiresCondition: parachute
+HitShape:
+MapEditorData:
+	Categories: Vehicle
+BodyOrientation:
+	CameraPitch: 120
+Buildable:
+	Queue: Vehicle
+	BuildPaletteOrder: 10
+	Prerequisites: ~fc.vehicles
+	Description: actor-fc-hauler.description
+	IconPalette: furnace-player
+	IconPaletteIsPlayerPalette: true
+Valued:
+	Cost: 1000
+Health:
+	HP: 46000
+Armor:
+	Type: Heavy
+RevealsShroud:
+	Range: 4c0
+Harvester:
+	Resources: Ore
+	BaleUnloadDelay: 1
+	SearchFromProcRadius: 30
+	SearchFromHarvesterRadius: 15
+	HarvestFacings: 32
+StoresResources:
+	Capacity: 20
+	Resources: Ore
+DockClientManager:
+WithHarvestAnimation:
+	HarvestSequence: harvest
+WithDockingAnimation:
+	DockSequence: idle
+	DockLoopSequence: unload
+WithStoresResourcesPipsDecoration:
+	Position: BottomLeft
+	Margin: 4,3
+	RequiresSelection: true
+	PipCount: 5
+	ResourceSequences:
+		Ore: pip-yellow
+WithShadow:
+	Offset: 85,128,0
+	ZOffset: -1024
+SpawnActorOnDeath:
+	Actor: fc.hauler.husk
+WithMoveAnimation:
+	ValidMovementTypes: Horizontal, Turn
+ResourceActivitySounds:
+	HarvestSounds: pvphit|audio/presentation/harvest-1.wav, pvphit|audio/presentation/harvest-2.wav
+	SoundsRequireVisibility: true
+

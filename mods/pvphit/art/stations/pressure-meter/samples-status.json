@@ -1,0 +1,13 @@
+{
+  "running": false,
+  "done": 2,
+  "total": 2,
+  "mode": "samples",
+  "error": null,
+  "outputs": [
+    "frames/intact/00.png",
+    "frames/damaged/00.png"
+  ],
+  "source_sha256": "59f43832880b217d2fc6827a633e26e6ca8b5d00bb7fa3089ae60b8196710dbd",
+  "script_sha256": "81fd7f45e998df17c30f1ec3f9d7c6446784ead8aabdb11645cbe059c7815165"
+}

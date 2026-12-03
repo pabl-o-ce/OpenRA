@@ -1,0 +1,13 @@
+Lua debug: GATEWATCH CAPTURE: intact-directions
+Lua debug: GATEWATCH CAPTURE: damaged-directions
+Lua debug: GATEWATCH CAPTURE: sidebar-before-build
+Lua debug: GATEWATCH PASSED: production queue accepts Gatewatch with HQ and generator
+Lua debug: GATEWATCH INPUT: place
+Lua debug: GATEWATCH PASSED: paid production creates one sentry
+Lua debug: GATEWATCH PASSED: real UI placement respects the 2x2 anchor
+Lua debug: GATEWATCH PASSED: production spends exactly 800 credits
+Lua debug: GATEWATCH PASSED: sentry consumes 30 power
+Lua debug: GATEWATCH PASSED: construction prevents firing
+Lua debug: GATEWATCH CAPTURE: construction
+Fatal Lua Error: GATEWATCH FAILED: paired ballistic shots damage a light target
+Lua debug: GATEWATCH CAPTURE: intact-firing

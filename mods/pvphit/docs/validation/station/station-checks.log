@@ -1,0 +1,44 @@
+Lua debug: STATION CAPTURE: ownership-intact-damaged
+Lua debug: STATION PASSED: both functional stations start neutral
+Lua debug: STATION PASSED: neutral stations do not pay the player
+Lua debug: STATION PHASE: initial-income at tick 201
+Lua debug: STATION PASSED: facility keeps 150000 max health
+Lua debug: STATION CAPTURE: initial-income
+Lua debug: STATION PASSED: initial delay has not paid early
+Lua debug: STATION PASSED: initial station payment is exactly 25 credits
+Lua debug: STATION PASSED: initial payment follows the configured delay and insertion tick
+Lua debug: STATION INITIAL PAYMENT: 127 ticks after creation request
+Lua debug: STATION PASSED: initial station payment is exactly 25 credits
+Lua debug: STATION PASSED: configured 125-tick counter retains 126-tick payment cadence
+Lua debug: STATION PASSED: initial station payment is exactly 25 credits
+Lua debug: STATION PASSED: configured 125-tick counter retains 126-tick payment cadence
+Lua debug: STATION PHASE: capturing-neutral at tick 580
+Lua debug: STATION PASSED: Relay Scout can capture the neutral station
+Lua debug: STATION PASSED: neutral capture retains the configured scout delay
+Lua debug: STATION PASSED: capturing scout survives
+Lua debug: STATION PHASE: red-income at tick 729
+Lua debug: STATION CAPTURE: red-captured
+Lua debug: STATION PASSED: captured station pays 25 credits to its owner
+Lua debug: STATION PASSED: captured station pays 25 credits to its owner
+Lua debug: STATION PHASE: recapturing at tick 883
+Lua debug: STATION PASSED: opposing scout can recapture the station
+Lua debug: STATION PASSED: recapture retains the configured scout delay
+Lua debug: STATION PASSED: both scouts survive recapture
+Lua debug: STATION PHASE: blue-income at tick 1032
+Lua debug: STATION CAPTURE: blue-recaptured
+Lua debug: STATION PASSED: recaptured station pays 25 credits to the new owner
+Lua debug: STATION PASSED: recaptured station pays 25 credits to the new owner
+Lua debug: STATION PASSED: former owner receives no subsequent station income
+Lua debug: STATION PHASE: capturing-second at tick 1261
+Lua debug: STATION PASSED: same surviving scout captures the second station
+Lua debug: STATION PHASE: two-owners at tick 1471
+Lua debug: STATION CAPTURE: two-owners
+Lua debug: STATION PASSED: second station pays its own owner 25 credits
+Lua debug: STATION PASSED: second station pays its own owner 25 credits
+Lua debug: STATION PASSED: damage state seeded without changing max health
+Lua debug: STATION CAPTURE: captured-damaged
+Lua debug: STATION CAPTURE: captured-restored
+Lua debug: STATION CAPTURE: destruction
+Lua debug: STATION PASSED: both income stations can be destroyed
+Lua debug: STATION PASSED: destroyed stations stop income
+Lua debug: STATION PASSED: suite complete

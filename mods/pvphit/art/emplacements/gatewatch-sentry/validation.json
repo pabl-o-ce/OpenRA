@@ -1,0 +1,290 @@
+{
+  "verified_at_utc": "2026-10-28T16:45:28.245522+00:00",
+  "base_commit": "fed2c328ec6ac21e10ba65b6f27f223d5d7e0668",
+  "source_sha256": "113c32c8d2d08546a0b2bdad9688b8bbb10dd300bf5b58e9c3981a63c8d81259",
+  "export_manifest_sha256": "cf46835500f3e980527dc2718de0101f6f904bcc727f31835dc0cb29bb668a53",
+  "checks": {
+    "renders_validated": 18,
+    "eight_aims_each_intact_and_damaged": true,
+    "decoded_rgba_reproduction_matches": [
+      "frames/intact/00.png",
+      "frames/intact/08.png",
+      "frames/intact/16.png"
+    ],
+    "mask_only_recoloring": true,
+    "fixed_ground_and_stable_turret_anchor_all_aims": true,
+    "source_overwrite_refused": true,
+    "invalid_output_path_leaves_idle_scene": true,
+    "injected_failure_restores_scene_and_object_render_state": true,
+    "successful_render_restores_scene_and_object_render_state": true,
+    "python_syntax": true,
+    "pre_existing_tracked_files_hashed": 4880,
+    "pre_existing_files_changed": []
+  },
+  "blender": {
+    "version": "5.2.2 LTS",
+    "saved_source_objects": 85,
+    "active_scene_restored": true,
+    "rendering": false,
+    "anchors": [
+      {
+        "source_facing": 0,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "source_facing": 4,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          0.7853981852531433
+        ]
+      },
+      {
+        "source_facing": 8,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          1.5707963705062866
+        ]
+      },
+      {
+        "source_facing": 12,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          2.356194496154785
+        ]
+      },
+      {
+        "source_facing": 16,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          3.1415927410125732
+        ]
+      },
+      {
+        "source_facing": 20,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          3.9269907474517822
+        ]
+      },
+      {
+        "source_facing": 24,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          4.71238899230957
+        ]
+      },
+      {
+        "source_facing": 28,
+        "ground_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ground_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "turret_location": [
+          0.0,
+          0.0,
+          0.6800000071525574
+        ],
+        "turret_rotation": [
+          0.0,
+          0.0,
+          5.497786998748779
+        ]
+      }
+    ],
+    "default_scene_objects": [
+      {
+        "name": "Cube",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "name": "Light",
+        "type": "LIGHT",
+        "location": [
+          4.076245307922363,
+          1.0054539442062378,
+          5.903861999511719
+        ],
+        "rotation": [
+          0.6503279805183411,
+          0.055217113345861435,
+          1.8663908243179321
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "name": "Camera",
+        "type": "CAMERA",
+        "location": [
+          7.358891487121582,
+          -6.925790786743164,
+          4.958309173583984
+        ],
+        "rotation": [
+          1.1093189716339111,
+          0.0,
+          0.8149281740188599
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "visual_review": {
+    "performed": "Assistant inspection of rendered boards at native size and larger model views",
+    "observed": [
+      "Twin barrels and squat foundation remain distinguishable from K-6 and generator references",
+      "Right cheek loss exposes the mechanism; presentation angle 28 selected to show it clearly",
+      "Red, blue, yellow and purple ownership previews remain visible on ash and concrete"
+    ],
+    "human_approval": false
+  },
+  "not_run": [
+    "In-game integration and laboratories: no runtime asset or rule changed",
+    "Engine player-color remapping",
+    "Human art acceptance, balance, hardware or accessibility acceptance"
+  ],
+  "step7": "NO-GO remains; congestion evidence and unapplied fixture patch unchanged"
+}

@@ -1,0 +1,414 @@
+PaletteFromFile@terrain-snow:
+	Name: terrain
+	Tileset: SNOW
+	Filename: snow.pal
+	ShadowIndex: 3, 4
+PaletteFromFile@terrain-interior:
+	Name: terrain
+	Tileset: INTERIOR
+	Filename: interior.pal
+	ShadowIndex: 3, 4
+PaletteFromFile@terrain-temperat:
+	Name: terrain
+	Tileset: TEMPERAT
+	Filename: temperat.pal
+	ShadowIndex: 3, 4
+PaletteFromFile@terrain-desert:
+	Name: terrain
+	Tileset: DESERT
+	Filename: desert.pal
+	ShadowIndex: 3, 4
+PaletteFromFile@player:
+	Name: player
+	Filename: temperat.pal
+	ShadowIndex: 4
+PaletteFromFile@player-noshadow:
+	Name: player-noshadow
+	Filename: temperat.pal
+	TransparentIndex: 0, 4
+PaletteFromFile@chrome:
+	Name: chrome
+	Filename: temperat.pal
+	ShadowIndex: 3
+	AllowModifiers: false
+PaletteFromFile@cursor:
+	Name: cursor
+	Filename: temperat.pal
+	AllowModifiers: false
+	CursorPalette: true
+PaletteFromFile@effect:
+	Name: effect
+	Filename: temperat.pal
+	ShadowIndex: 4
+ColorPickerPalette@colorpicker:
+	Name: colorpicker
+	BasePalette: player
+	RemapIndex: 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95
+	AllowModifiers: false
+PaletteFromFile@desert:
+	Name: desert
+	Filename: desert.pal
+	ShadowIndex: 4
+PaletteFromRGBA@shadow:
+	Name: shadow
+	R: 0
+	G: 0
+	B: 0
+	A: 140
+PaletteFromRGBA@moveflash:
+	Name: moveflash
+	R: 255
+	G: 255
+	B: 255
+	A: 64
+ShroudPalette@shroud:
+	Name: shroud
+ShroudPalette@fog:
+	Name: fog
+	Fog: true
+PlayerColorPalette:
+	BasePalette: player
+	RemapIndex: 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95
+PlayerColorPalette@NOSHADOW:
+	BaseName: player-noshadow
+	BasePalette: player-noshadow
+	RemapIndex: 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95
+MenuPostProcessEffect:
+RotationPaletteEffect@defaultwater:
+	Palettes: terrain
+	ExcludeTilesets: DESERT
+RotationPaletteEffect@actorswater:
+	Palettes: player, effect
+RotationPaletteEffect@desertwater:
+	Palettes: terrain
+	Tilesets: DESERT
+	RotationBase: 32
+RotationPaletteEffect@desertwater-actor:
+	Palettes: desert
+	RotationBase: 32
+LightPaletteRotator:
+	ExcludePalettes: terrain, effect, desert
+ChronoshiftPostProcessEffect:
+FlashPostProcessEffect@NUKE:
+	Type: Nuke
+IndexedPalette@CIV2:
+	Name: civilian2
+	BasePalette: player
+	Index: 7, 14, 118, 119, 159, 187, 188
+	ReplaceIndex: 209, 12, 187, 188, 209, 167, 13
+IndexedPalette@CIV4:
+	Name: civilian4
+	BasePalette: player
+	Index: 7, 109, 111, 206, 210
+	ReplaceIndex: 187, 118, 119, 188, 182
+IndexedPalette@CIV5:
+	Name: civilian5
+	BasePalette: player
+	Index: 7, 12, 109, 111, 200, 206, 210
+	ReplaceIndex: 109, 131, 177, 178, 111, 111, 182
+IndexedPalette@CIV6:
+	Name: civilian6
+	BasePalette: player
+	Index: 7, 14, 118, 119, 159
+	ReplaceIndex: 120, 238, 236, 206, 111
+IndexedPalette@CIV7:
+	Name: civilian7
+	BasePalette: player
+	Index: 14, 118, 119, 159, 187, 188
+	ReplaceIndex: 131, 157, 212, 7, 118, 119
+IndexedPalette@CIV8:
+	Name: civilian8
+	BasePalette: player
+	Index: 7, 14, 118, 119, 159, 187, 188, 200
+	ReplaceIndex: 182, 131, 215, 7, 182, 198, 199, 111
+IndexedPalette@CIV9:
+	Name: civilian9
+	BasePalette: player
+	Index: 14, 118, 119, 159, 187, 188
+	ReplaceIndex: 7, 163, 165, 200, 111, 13
+IndexedPalette@CIV10:
+	Name: civilian10
+	BasePalette: player
+	Index: 7, 14, 118, 119, 159, 187, 188
+	ReplaceIndex: 137, 15, 129, 131, 137, 163, 165
+PlayerColorPalette@FURNACE:
+	BaseName: furnace-player
+	BasePalette: player
+PlayerColorShift@FURNACE:
+	BasePalette: furnace-player
+	MinHue: 0.27
+	MaxHue: 0.42
+	ReferenceHue: 0.34
+	ReferenceSaturation: 0.75
+	ReferenceValue: 0.6
+AlwaysVisible:
+ActorMap:
+ScreenMap:
+Selection:
+ControlGroups:
+MusicPlaylist:
+	VictoryMusic: score
+	DefeatMusic: map
+TerrainGeometryOverlay:
+DebugVisualizations:
+Locomotor@FOOT:
+	Name: foot
+	Crushes: mine, crate
+	SharesCell: true
+	TerrainSpeeds:
+		Clear: 100
+		Rough: 89
+		Road: 111
+		Bridge: 111
+		Ore: 89
+		Gems: 89
+		Beach: 89
+Locomotor@WHEELED:
+	Name: wheeled
+	Crushes: mine, crate
+	TerrainSpeeds:
+		Clear: 100
+		Rough: 50
+		Road: 125
+		Bridge: 125
+		Ore: 88
+		Gems: 88
+		Beach: 50
+Locomotor@HEAVYWHEELED:
+	Name: heavywheeled
+	Crushes: wall, mine, crate, infantry
+	TerrainSpeeds:
+		Clear: 100
+		Rough: 50
+		Road: 125
+		Bridge: 125
+		Ore: 88
+		Gems: 88
+		Beach: 50
+Locomotor@LIGHTTRACKED:
+	Name: lighttracked
+	Crushes: wall, mine, crate
+	TerrainSpeeds:
+		Clear: 100
+		Rough: 88
+		Road: 125
+		Bridge: 125
+		Ore: 88
+		Gems: 88
+		Beach: 88
+Locomotor@TRACKED:
+	Name: tracked
+	Crushes: wall, infantry, mine, crate
+	TerrainSpeeds:
+		Clear: 100
+		Rough: 88
+		Road: 125
+		Bridge: 125
+		Ore: 88
+		Gems: 88
+		Beach: 88
+Locomotor@HEAVYTRACKED:
+	Name: heavytracked
+	Crushes: wall, infantry, mine, crate, heavywall
+	TerrainSpeeds:
+		Clear: 100
+		Rough: 88
+		Road: 125
+		Bridge: 125
+		Ore: 88
+		Gems: 88
+		Beach: 88
+Locomotor@NAVAL:
+	Name: naval
+	Crushes: crate
+	TerrainSpeeds:
+		Water: 100
+Locomotor@LANDINGCRAFT:
+	Name: lcraft
+	Crushes: crate
+	TerrainSpeeds:
+		Water: 100
+		Beach: 70
+TerrainRenderer:
+ChronoVortexRenderer:
+ShroudRenderer:
+	FogVariants: shroud
+	Index: 255, 16, 32, 48, 64, 80, 96, 112, 128, 144, 160, 176, 192, 208, 224, 240, 20, 40, 56, 65, 97, 130, 148, 194, 24, 33, 66, 132, 28, 41, 67, 134, 1, 2, 4, 8, 3, 6, 12, 9, 7, 14, 13, 11, 5, 10, 15, 255
+	UseExtendedIndex: true
+Faction@allies:
+	Name: faction-allies.name
+	InternalName: allies
+	Side: Allies
+	Selectable: False
+Faction@england:
+	Name: faction-england.name
+	InternalName: england
+	Side: Allies
+	Description: faction-england.description
+	Selectable: false
+Faction@france:
+	Name: faction-france.name
+	InternalName: france
+	Side: Allies
+	Description: faction-france.description
+	Selectable: false
+Faction@germany:
+	Name: faction-germany.name
+	InternalName: germany
+	Side: Allies
+	Description: faction-germany.description
+	Selectable: false
+Faction@soviet:
+	Name: faction-soviet.name
+	InternalName: soviet
+	Side: Soviet
+	Selectable: False
+Faction@russia:
+	Name: faction-russia.name
+	InternalName: russia
+	Side: Soviet
+	Description: faction-russia.description
+	Selectable: false
+Faction@ukraine:
+	Name: faction-ukraine.name
+	InternalName: ukraine
+	Side: Soviet
+	Description: faction-ukraine.description
+	Selectable: false
+Faction@random:
+	Name: faction-random.name
+	InternalName: Random
+	RandomFactionMembers: RandomAllies, RandomSoviet
+	Side: Random
+	Description: faction-random.description
+	Selectable: false
+Faction@randomallies:
+	Name: faction-randomallies.name
+	InternalName: RandomAllies
+	RandomFactionMembers: england, france, germany
+	Side: Random
+	Description: faction-randomallies.description
+	Selectable: false
+Faction@randomsoviet:
+	Name: faction-randomsoviet.name
+	InternalName: RandomSoviet
+	RandomFactionMembers: russia, ukraine
+	Side: Random
+	Description: faction-randomsoviet.description
+	Selectable: false
+ResourceRenderer:
+	ResourceTypes:
+		Ore:
+			Sequences: idle
+			Palette: player
+			Name: resource-furnace-slag
+			Image: fc-slag
+		Gems:
+			Sequences: gem01, gem02, gem03, gem04
+			Palette: player
+			Name: resource-minerals
+ChatCommands:
+DevCommands:
+DebugVisualizationCommands:
+PathFinderOverlay:
+HierarchicalPathFinderOverlay:
+PlayerCommands:
+HelpCommand:
+ScreenShaker:
+BuildingInfluence:
+ProductionQueueFromSelection:
+	ProductionPaletteWidget: PRODUCTION_PALETTE
+LegacyBridgeLayer:
+	Bridges: bridge1, bridge2, bridge3, bridge4, br1, br2, br3, sbridge1, sbridge2, sbridge3, sbridge4
+CustomTerrainDebugOverlay:
+SmudgeLayer@SCORCH:
+	Type: Scorch
+	Sequence: scorches
+	SmokeChance: 50
+	SmokeImage: scorch_flames
+	SmokeSequences: large_flame, medium_flame, small_flame
+	MaxSmokeOffsetDistance: 341
+SmudgeLayer@CRATER:
+	Type: Crater
+	Sequence: craters
+	SmokeChance: 25
+	SmokeImage: smoke_m
+	SmokeSequences: idle
+	MaxSmokeOffsetDistance: 213
+ResourceLayer:
+	RecalculateResourceDensity: true
+	ResourceTypes:
+		Ore:
+			ResourceIndex: 1
+			TerrainType: Ore
+			AllowedTerrainTypes: Clear, Road
+			MaxDensity: 12
+		Gems:
+			ResourceIndex: 2
+			TerrainType: Gems
+			AllowedTerrainTypes: Clear, Road
+			MaxDensity: 3
+ResourceClaimLayer:
+WithResourceAnimation@GEMS:
+	Types: Gems
+	Image: twinkle
+	Sequences: twinkle1, twinkle2, twinkle3
+	Palette: effect
+WarheadDebugOverlay:
+SpawnMapActors:
+MapBuildRadius:
+	AllyBuildRadiusCheckboxDisplayOrder: 4
+	BuildRadiusCheckboxDisplayOrder: 5
+MapOptions:
+	ShortGameCheckboxDisplayOrder: 2
+	TechLevelDropdownDisplayOrder: 2
+	GameSpeedDropdownDisplayOrder: 1
+CreateMapPlayers:
+MapStartingLocations:
+	SeparateTeamSpawnsCheckboxDisplayOrder: 6
+SpawnStartingUnits:
+	StartingUnitsClass: furnace
+	DropdownLocked: true
+	DropdownVisible: false
+PathFinder:
+ValidateOrder:
+DebugPauseState:
+RadarPings:
+StartGameNotification:
+ObjectivesPanel:
+	PanelName: SKIRMISH_STATS
+LoadWidgetAtGameStart:
+ScriptTriggers:
+CellTriggerOverlay:
+TimeLimitManager:
+	TimeLimitDisplayOrder: 2
+	TimeLimitWarnings:
+		40: FourtyMinutesRemaining
+		30: ThirtyMinutesRemaining
+		20: TwentyMinutesRemaining
+		10: TenMinutesRemaining
+		5: WarningFiveMinutesRemaining
+		4: WarningFourMinutesRemaining
+		3: WarningThreeMinutesRemaining
+		2: WarningTwoMinutesRemaining
+		1: WarningOneMinuteRemaining
+ColorPickerManager:
+	PreviewActor: fact.colorpicker
+	PresetColors: 391D1D, 98331F, F57606, F50606, DDB8FF, ACF218, 06F739, F2BC18, 200738, 280DF6, 79F2AA, 34BA93, F861A4, C718F2, 79CEF2, 2F86F2
+OrderEffects:
+	TerrainFlashImage: moveflsh
+	TerrainFlashSequence: idle
+	TerrainFlashPalette: moveflash
+Faction@kiln:
+	Name: faction-kiln.name
+	InternalName: kiln
+	Side: Allies
+	Description: faction-kiln.description
+	Selectable: true
+StartingUnits@FURNACE:
+	Class: furnace
+	ClassName: furnace-starting-units
+	Factions: kiln
+	BaseActor: fc.hq
+	BaseActorOffset: -1,-1
+

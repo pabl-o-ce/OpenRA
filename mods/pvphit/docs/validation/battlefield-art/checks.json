@@ -1,0 +1,131 @@
+{
+  "base_head": "fed2c328ec6ac21e10ba65b6f27f223d5d7e0668",
+  "run": ".work/battlefield-review-native-20261029",
+  "run_checks": {
+    "complete": true,
+    "captures": [
+      {
+        "name": "west-base-intact",
+        "wall_seconds": 13.145
+      },
+      {
+        "name": "east-base-intact",
+        "wall_seconds": 22.492
+      },
+      {
+        "name": "north-station-neutral",
+        "wall_seconds": 30.409
+      },
+      {
+        "name": "north-station-captured",
+        "wall_seconds": 44.715
+      },
+      {
+        "name": "central-four-colors",
+        "wall_seconds": 52.635
+      },
+      {
+        "name": "central-moving",
+        "wall_seconds": 60.772
+      },
+      {
+        "name": "west-base-damaged",
+        "wall_seconds": 70.714
+      },
+      {
+        "name": "north-station-damaged",
+        "wall_seconds": 78.827
+      },
+      {
+        "name": "south-station-neutral",
+        "wall_seconds": 86.74
+      },
+      {
+        "name": "south-station-captured",
+        "wall_seconds": 101.608
+      },
+      {
+        "name": "west-base-restored",
+        "wall_seconds": 113.292
+      }
+    ],
+    "fixture": {
+      "original_map_bin_sha256": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+      "fixture_map_bin_sha256": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+      "original_map_yaml_sha256": "0293f2aa44cc71f27f86320555a38cacae3307810a5b8fcee76aa7c81891406b",
+      "original_actor_block_preserved": true,
+      "added_actors": 30,
+      "terrain_and_resource_bytes_unchanged": true
+    },
+    "replay_sha256": "6357ca90e025700ca8225fca7764ebdcfceeb56242a3c6c47fadf6e9e53de30e",
+    "tools": {
+      "review_battlefield.py": "81df37b1abf97311ba4c54348be155bf2fbad2fccd1789dd8eeeb34228193e3e",
+      "battlefield_review.lua": "bf4cb44b44219fc38e8af233c3776b1303e991f5f90be92d200a4fe750fffb7d",
+      "check_slag.py": "1391473e049989545fb23140dc3b8067edffe55479504c692a6aa3bb6fa7e4ee"
+    },
+    "scope": "Scripted presentation review on a private map copy; not human match or Step 7 acceptance"
+  },
+  "raw_log_sha256": "255393dffeae0204d29c61975de1caa899505ea291bca1494fa38301925602b7",
+  "recording_sha256": "c2466ab7a2e3f606a7ba13648b97259a9174acdbea7ec66825bc7573dabe43ee",
+  "preservation": {
+    "baseline_sha256": "03b046eaf8a550e0e8c24ec38c71e9dd8a1acc0f980bc6577a0a4c7c3d4357aa",
+    "preexisting_files": 4503,
+    "unchanged_files": 4503,
+    "changed_preexisting_files": []
+  },
+  "manifest_sha256": "ca4d4ac1a4c16130609d0f51464b7cc5ddf70766ecc0585cdd352236ee5a1c23",
+  "sequences": {
+    "core-buildings.yaml": "05e04e0d5694fce7602b12513375cd164a952880dcb069a08296f4f6109b55bc",
+    "emplacement.yaml": "c3699247a57c187790cc286bc741fb56d55f770d826d4a4fdaba90a27927278a",
+    "environment.yaml": "f23ef590c648b92631a4ff46ca3ba7cc3fa03d90d0339c51bf2cd520eab87d1e",
+    "furnace.yaml": "87a697985489b23c843b3ab2a55f24434392c0a760a9df6561af9c4604c439d0",
+    "heavy.yaml": "d3bb31106dff3b05b8c3bb02e21f6cc5850b929531212a6ee9e96b81448a1ba5",
+    "motion-effects.yaml": "d7f4ed8f1f4d07ed780b7f07b8e07b96724579fcd46c3ee667ea3e171f2b12d4",
+    "motion-hauler.yaml": "3404e31fda1384b6f9c51f886d2c2c49e52618ec8a2e224711d8206e30e0f1e7",
+    "motion-scout.yaml": "d5ac574b782baf510092846b5980df761a6c8dff780ef63d401b120a8107b4f3",
+    "motion-siege.yaml": "c24640a0a043a3583a8965a6d6f8a4c062c96d8223431a1169e46fbc5d8c35f4",
+    "motion-tank.yaml": "366c6998bc0bd5bcc3cdaa8341439587a4e07ffab2c5209439584ba209214313",
+    "refined.yaml": "25b3b3bbd7decf2773e4d0104ad629e5b23a96c87efa57d35f20a3e3159ab7f5",
+    "roster.yaml": "398bbc52b48546f89f94b12e12175a4aaad9aa0546cf211a31a43d3fc7f8e229",
+    "slag.yaml": "07fbcf783a962ce6c77b987eab134dbb21b184b92ae796f770578535eda69c29",
+    "station.yaml": "d7597775aab55e79230f60b9eef7086ae0d7ec9d0305c7bf18e370d4e152dac6",
+    "vehicles.yaml": "ce3e3283da9cf2fd7a8e9f6f242d5ef72676267293f31546c6c3d007039f6f8f"
+  },
+  "tools": {
+    "review_battlefield.py": "27a7f103a1b894ec609ed73ebea8b898ad08c40806939746dd9d9004b10216f4",
+    "battlefield_review.lua": "bf4cb44b44219fc38e8af233c3776b1303e991f5f90be92d200a4fe750fffb7d",
+    "collect_battlefield_review.py": "7ca0fda56211b26b3cce500afc68542c062aacac9114575546ee1805dfa6976a",
+    "check_slag.py": "1391473e049989545fb23140dc3b8067edffe55479504c692a6aa3bb6fa7e4ee"
+  },
+  "evidence": {
+    "central-four-colors.png": "9cba1721fa846bc50aed7a92c95b63b43dd58f57036d8c293485a00a89cf8b01",
+    "central-movement.gif": "40791c36d8c8b4fbb6c1a955070e72d040d76464b25f4cb2544a0fa8f0f85a5d",
+    "central-moving.png": "db5e23f3d03314d7c1517a59fcb640ab9217394885aeffede8340d107fa557fe",
+    "east-base-intact-crop.png": "d9e7a52f63efa6f7bc09615064e9380b9a26a8ba16450a3564194c894710733b",
+    "east-base-intact.png": "2efe08f78c50d8c211b1652446efba1a771215cb77e9b2e3c47ad114c51be842",
+    "fixture/map.bin": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+    "fixture/map.yaml": "3ad43e857a6f51a7656c3789fd74b35a7853b88b9ea34b1511f0707400ee5acb",
+    "fixture/review.lua": "bf4cb44b44219fc38e8af233c3776b1303e991f5f90be92d200a4fe750fffb7d",
+    "native-overview.png": "c13550e4c02daff1388c18bf313e1576b493eb385768e16f3f78888d390f15e6",
+    "north-station-captured-crop.png": "d12b25c4e37948277cbec5347e9aded32d7a13dd4da9f2f2bf45945f6d6ae02e",
+    "north-station-captured.png": "453fd1ee36864f13740257fd15c73bca87435326aef762e8c6ca3664b82a7e52",
+    "north-station-damaged.png": "a4c18c69f8fbaa18da080d9a7f44da38ddfc4092efccc581d20cbaabc2f39f7e",
+    "north-station-neutral.png": "113afbdd293b313553dee347e0243d66d448819fb793eb748773f40582f0afcd",
+    "replay-metadata.txt": "85bb7b49c2477f694fad81616e286621a721700dee862f395a9578c97c974ee5",
+    "south-station-captured.png": "726f192e809143ca6e84f28f099c2c2e3e7eef42356efcbcc8be9b51962b33ec",
+    "south-station-neutral.png": "22813d2453542ba17e851a3123397572d51d91444a9efdd6e8c20e5148e6f7d6",
+    "tour.log": "34b9bc1649da091f5efd3fb06f894da526e1c54b809cb46c447d116eb2d515f3",
+    "west-base-damaged-crop.png": "041865c26f43314b80a10f91f4cf87a02ccdcadf8d3ef67788f6049b2ff777b9",
+    "west-base-damaged.png": "3b798a6f3b02bec05b17a48a1c3380a629df0efd9a403a246953098c9d72ce35",
+    "west-base-intact-crop.png": "aeb9c5b3cbf068ffc7f05a7ee0a48bfe420f3afe75a019163a9b353614ee0caa",
+    "west-base-intact.png": "40443623eba166f3b5a1e3bfe4238a0767327efff3ed8a08f3736ae72c8cff07",
+    "west-base-restored.png": "158feffc04029b6dfb793e93d1615eab076a03171fb4b8c32ce37ba61b14fb77",
+    "yaml.log": "97f14ef8ddd1fc6f9152c594350756a6411fef57c7c626b5176557b53c77c264"
+  },
+  "limits": [
+    "Linux Xvfb software rendering, native zoom and UI scale 1, null audio",
+    "Private map: review players, preplaced roster, camera/capture/movement/health staging, no fog or victory",
+    "Not a human match, combat stress test, final listening or hardware/accessibility acceptance",
+    "Not the Step 7 environment lab; its original failure and unapplied correction are untouched"
+  ]
+}

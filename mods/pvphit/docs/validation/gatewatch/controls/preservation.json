@@ -1,0 +1,17 @@
+{
+  "baseline_files": 4962,
+  "unchanged_files": 4957,
+  "intentional_changed_files": [
+    "mods/pvphit/art/emplacements/gatewatch-runtime/README.md",
+    "mods/pvphit/docs/validation/gatewatch/README.md",
+    "mods/pvphit/tools/check_gatewatch.py",
+    "mods/pvphit/tools/collect_gatewatch_evidence.py",
+    "mods/pvphit/tools/gatewatch_lab.lua"
+  ],
+  "missing_files": [],
+  "unexpected_changed_files": [],
+  "runtime_definitions_match_original_run": true,
+  "animation_source_matches_original_run": true,
+  "export_manifest_matches_original_run": true,
+  "original_captures_and_logs_preserved": true
+}

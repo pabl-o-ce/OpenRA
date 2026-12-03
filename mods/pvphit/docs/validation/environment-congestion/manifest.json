@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-10",
+  "change": "docs/validation/step7/proposed-congestion-fixture.patch applied verbatim; tools/environment_checks.lua byte-copied from the patched map script",
+  "before": {
+    "checks.lua": "52b970ff08a887d7d4d3f5234293cfd192e0222ee8eeca35884e757e403341f5",
+    "map_uid": "417bb951ca4e6078718bfe194f85739702e568be",
+    "backup": ".work/congestion-fix-20261110/before/"
+  },
+  "after": {
+    "maps/foundry-environment-checks/checks.lua": "c21e44f57ffdd0c7edacaebaed15fd5cbb5dbcb4bb2cdb14f4b919a7107f8147",
+    "tools/environment_checks.lua": "c21e44f57ffdd0c7edacaebaed15fd5cbb5dbcb4bb2cdb14f4b919a7107f8147",
+    "maps/foundry-environment-checks/map.yaml": "9de0acb9973d5130f8f07770fd95118e22ff22cd9ba67d7353e08c80148976d2",
+    "maps/foundry-environment-checks/map.bin": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+    "maps/foundry-environment-checks/map.png": "9547985e63f047b4233367c605e3416375c5c47e7d7ca1d5f88ad5e86d631e5f",
+    "map_uid": "0952d31771e04505f84e627ea703ca17c54c235c"
+  },
+  "patch": {
+    "docs/validation/step7/proposed-congestion-fixture.patch": "abc86db6515a55a06c51d88492c1d35640840a48f3acca6279d86dc87a4507f6"
+  },
+  "runs": {
+    "congestion-fix-20261110": {
+      "log": {
+        "path": "mods/pvphit/.work/congestion-fix-20261110-environment-checks.log",
+        "sha256": "66759428982fa5d43799147977a3c43df952a41c14c06997759551032f7860e6"
+      },
+      "video_sha256": "210cb6b0f6be3736f139cf445c8492e4b0e8f72bf4c2dd335336daeb2daab16b",
+      "replay": {
+        "path": "mods/pvphit/.work/congestion-fix-20261110-environment-checks-support/Replays/pvphit/{DEV_VERSION}/pvphit-2026-11-10T160751Z.orarep",
+        "sha256": "6500eb025c03e9c60f2d3ba2745e295811e955c0c830cae9737986dd1e216be7"
+      },
+      "passed_lines": 118,
+      "failed_lines": 0,
+      "stranded_lines": 0,
+      "outbound_goal_checks": 36,
+      "return_goal_checks": 36,
+      "suite_complete": true
+    },
+    "congestion-fix-20261110-r2": {
+      "log": {
+        "path": "mods/pvphit/.work/congestion-fix-20261110-r2-environment-checks.log",
+        "sha256": "03c3245386a802d7fb4c4df9e9d03ab85883f3aff265c0a41214da930f4140ac"
+      },
+      "video_sha256": "81b5071d57f99ab8d464e45d5ff6db61d4b1aa6d31e0e37f19f6814647efa710",
+      "replay": {
+        "path": "mods/pvphit/.work/congestion-fix-20261110-r2-environment-checks-support/Replays/pvphit/{DEV_VERSION}/pvphit-2026-11-10T161522Z.orarep",
+        "sha256": "16a01a426309aa572dc7893b2a21e97cde131276cabff537f9305aee39002801"
+      },
+      "passed_lines": 118,
+      "failed_lines": 0,
+      "stranded_lines": 0,
+      "outbound_goal_checks": 36,
+      "return_goal_checks": 36,
+      "suite_complete": true
+    }
+  },
+  "run_comparison": "Same pass set and counts; arrival/print order differs between runs (not tick-identical traces).",
+  "cleanup_20261203": {
+    "change": "Comment-only/dead-code cleanup of the group loop: removed unused `local goal`, loop variable `unit` dropped, completion-callback comment moved into startGroups(). No behavior change. tools/environment_checks.lua byte-copied from the map script.",
+    "maps/foundry-environment-checks/checks.lua": "51a9cf182183b0c4e63a9e1ff650b7cd8743c125191a0b386c3dc690b7f3f6dc",
+    "tools/environment_checks.lua": "51a9cf182183b0c4e63a9e1ff650b7cd8743c125191a0b386c3dc690b7f3f6dc",
+    "map_uid_before": "0952d31771e04505f84e627ea703ca17c54c235c",
+    "map_uid": "570852aa085f453c0a232b6e19b03b4d6c6f4bdb",
+    "map_uid_tool": "OpenRA.Utility pvphit --map-hash (reproduces 417bb951… for the pre-fix backup)",
+    "runs": {
+      "lua-cleanup-20261203": {
+        "log": {
+          "path": "mods/pvphit/.work/lua-cleanup-20261203-environment-checks.log",
+          "sha256": "3de54f08bce4af873e9b185e48be9ef7779076288801e70b317ae3f2f7285ee5"
+        },
+        "video_sha256": "9e874a0269aeb12cf9bb058c6453c2d5f869a7de72f2544efd07ed93479e2e38",
+        "replay": {
+          "path": "mods/pvphit/.work/lua-cleanup-20261203-environment-checks-support/Replays/pvphit/{DEV_VERSION}/pvphit-2026-12-03T131420Z.orarep",
+          "sha256": "d22010d9471a45a8aa289322fcf2d9c3813350611cf0f3f4bcde522e6c6b8488"
+        },
+        "passed_lines": 118,
+        "failed_lines": 0,
+        "stranded_lines": 0,
+        "outbound_goal_checks": 36,
+        "return_goal_checks": 36,
+        "suite_complete": true
+      },
+      "lua-cleanup-20261203-r2": {
+        "log": {
+          "path": "mods/pvphit/.work/lua-cleanup-20261203-r2-environment-checks.log",
+          "sha256": "b96e9a267f00afe17e0e426489ecf976cbe132cdb6d05a28105569dc56dada89"
+        },
+        "video_sha256": "494312afb8b60a2d5076eefbdaf060a217338ba8a3f9bedcb3d9b9895461fbcd",
+        "replay": {
+          "path": "mods/pvphit/.work/lua-cleanup-20261203-r2-environment-checks-support/Replays/pvphit/{DEV_VERSION}/pvphit-2026-12-03T132138Z.orarep",
+          "sha256": "d7352167b379ad2fe2d6584ace5214cb34b4391804ee44eb4ac5cb0ebc4e32ba"
+        },
+        "passed_lines": 118,
+        "failed_lines": 0,
+        "stranded_lines": 0,
+        "outbound_goal_checks": 36,
+        "return_goal_checks": 36,
+        "suite_complete": true
+      }
+    },
+    "run_comparison": "Sorted PASSED-line set of both runs is identical to congestion-fix-20261110."
+  }
+}

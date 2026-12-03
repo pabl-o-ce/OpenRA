@@ -1,0 +1,180 @@
+{
+  "base_commit": "fed2c328ec6ac21e10ba65b6f27f223d5d7e0668",
+  "runtime_manifest_sha256": "30c739ee1ee88a9a884302d374552b72e197360ffa936ba36b3aabb6496cf0af",
+  "review_sheet_sha256": "7c84c2b6b97d62dc5bb19eb92aa0a75f64f0e8f49fd6902e286a0d286a56adcd",
+  "rendered_density_validation": {
+    "first_density_frame_origin": [
+      388,
+      176
+    ],
+    "second_row_offset": [
+      0,
+      48
+    ],
+    "native_frame_dimensions": [
+      24,
+      24
+    ],
+    "density_frames_matched": 24,
+    "opaque_pixels_exact": true,
+    "transparent_pixels_and_zero_density_match_ground": true
+  },
+  "identical_gameplay_ticks": 2498,
+  "original_rendered_density_validation": {
+    "first_density_frame_origin": [
+      388,
+      176
+    ],
+    "second_row_offset": [
+      0,
+      48
+    ],
+    "native_frame_dimensions": [
+      24,
+      24
+    ],
+    "density_frames_matched": 24,
+    "opaque_pixels_exact": true,
+    "transparent_pixels_and_zero_density_match_ground": true
+  },
+  "baseline_replay": {
+    "path": ".work/slag-baseline-clean-20261029/support/Replays/pvphit/{DEV_VERSION}/pvphit-2026-10-29T061714Z.orarep",
+    "sha256": "612d68e1bca0e3ac2916c1d65dc5e1cbe72d891a22faf85c5e60f7cf6a22a123",
+    "seed": 1160064136,
+    "fixture_byte_identical_in_candidate": true
+  },
+  "timeline_fields": [
+    "tick",
+    "hauler world position",
+    "hauler cell",
+    "cash",
+    "stored resources"
+  ],
+  "resolved_rules_unchanged": [
+    "World",
+    "Player",
+    "FC.HAULER",
+    "FC.PROCESSOR"
+  ],
+  "existing_map_files_unchanged": {
+    "mods/pvphit/maps/foundry-environment-checks/checks.lua": "52b970ff08a887d7d4d3f5234293cfd192e0222ee8eeca35884e757e403341f5",
+    "mods/pvphit/maps/foundry-environment-checks/map.bin": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+    "mods/pvphit/maps/foundry-environment-checks/map.png": "9547985e63f047b4233367c605e3416375c5c47e7d7ca1d5f88ad5e86d631e5f",
+    "mods/pvphit/maps/foundry-environment-checks/map.yaml": "9de0acb9973d5130f8f07770fd95118e22ff22cd9ba67d7353e08c80148976d2",
+    "mods/pvphit/maps/foundry-environment-sample/map.bin": "e2baa33ab5cccbe61f31accfaed8ee90fc4ce2b2f0494683cd2b4fb26f166a2e",
+    "mods/pvphit/maps/foundry-environment-sample/map.png": "3a97902da19dcce5f39cd01db9c24695817133cacf5a1a48e2266f874d9f71a8",
+    "mods/pvphit/maps/foundry-environment-sample/map.yaml": "69ba179db8ef47851df6caa71c684f346d0f427c0d70fefa127f7b10d48722d1",
+    "mods/pvphit/maps/foundry-environment-sample/sample.lua": "fb86ed340570dd3d670d29bf6eb44132e7889b5aa6da72ff79a2602efa231110",
+    "mods/pvphit/maps/foundry-systems-lab/map.bin": "c13c56410984c6bdd0556ffa86e5836f321bceab0f236a5500f943a50eef7719",
+    "mods/pvphit/maps/foundry-systems-lab/map.png": "02bfbd7e6c3bbb7d5d301a96ffed1c297b40f851d4e932ad6608b49241128dea",
+    "mods/pvphit/maps/foundry-systems-lab/map.yaml": "420b1e94f5be8ee442280a6539fb3942b2a69b1f565b172ff7c3984df221b86f",
+    "mods/pvphit/maps/foundry-vehicle-yard/map.bin": "a8fc8bc4a6b7b0169bbea2da0684cbd3fd55399b4e9a06c2212971ffb02b0989",
+    "mods/pvphit/maps/foundry-vehicle-yard/map.png": "69136054d099261442b14c9591797313524388ae188ca49d921c5670c0d7da00",
+    "mods/pvphit/maps/foundry-vehicle-yard/map.yaml": "748d538ea22557e051ff4633291de6980ef449d814d1b32e55bd8a17db3cfd5c",
+    "mods/pvphit/maps/foundry-vehicle-yard/yard.lua": "e0d32b7a9ad842a9a7d2e78b8c3d49b4aa1b85550eb69e9650f27f14eab2b6d5",
+    "mods/pvphit/maps/foundry-visual-yard/map.bin": "33d8b07dbcdefa36303826441d6cda04ca3782102c9b423efab92004e2405118",
+    "mods/pvphit/maps/foundry-visual-yard/map.png": "e3939e99e37d5722997a8743c17120b97359dbfe025f9fe0d778ce2dc21324e4",
+    "mods/pvphit/maps/foundry-visual-yard/map.yaml": "075c781a947cd727c408d692a112b67c66019947bf9bf1fd3ad1d7ba714a2f25",
+    "mods/pvphit/maps/foundry-visual-yard/yard.lua": "1360603bca53d2018b630f7cc5cf3869558d02ef6def1945800435c7f1bb3b8f",
+    "mods/pvphit/maps/pressure-station-nine/map.bin": "9e3229aa83349d2c0ee12608caf02ddd42e698d71b0fb56568bffc9613c0a59d",
+    "mods/pvphit/maps/pressure-station-nine/map.png": "9547985e63f047b4233367c605e3416375c5c47e7d7ca1d5f88ad5e86d631e5f",
+    "mods/pvphit/maps/pressure-station-nine/map.yaml": "0293f2aa44cc71f27f86320555a38cacae3307810a5b8fcee76aa7c81891406b",
+    "mods/pvphit/maps/tank-proving-ground/map.bin": "1fc4f81a7a35161aa96a6dc86998b054cf4eb94e216314edc168f8213a3459f8",
+    "mods/pvphit/maps/tank-proving-ground/map.png": "a30298433a96a1529f7ef0a709f36efcd210a04666eb581f19cdd6b43c65be1d",
+    "mods/pvphit/maps/tank-proving-ground/map.yaml": "49bca09c979265988b20d087ba25e79e1a60f8a3ad7d4af5f4102f438b818c48",
+    "mods/pvphit/maps/tank-proving-ground/proving-ground.lua": "e39743780d277a0489e89516b426c1c79cbb5a4fb154733a640a1deec523d801",
+    "mods/pvphit/maps/tank-proving-ground/systems.lua": "467e4582ec01f5f63cb425af58494ad1fb6777c90d5128ad3704e9d61f74445d"
+  },
+  "runs": {
+    "slag-baseline-clean-20261029": {
+      "path": ".work/slag-baseline-clean-20261029",
+      "raw_log_sha256": "d6a3d9733d382898053620ded376ae1520021f393982f1530587ac4f8d638005",
+      "recording_sha256": "1901b542bbbfa77751a33c7b7a7c13823e7776ff0cc18d6d79af2b1930cdf9a8"
+    },
+    "slag-candidate-clean-replay-20261029": {
+      "path": ".work/slag-candidate-clean-replay-20261029",
+      "raw_log_sha256": "0030b9bbff39edd33fe86b3c6e94f8b9c2618b83e9d4e1f941d6141971ee43d5",
+      "recording_sha256": "6f4ec65f9dc1147f1885a3d665945ab24994dad84347ad5d909f179ab941af4f"
+    },
+    "slag-display-final-20261029": {
+      "path": ".work/slag-display-final-20261029",
+      "raw_log_sha256": "527e6c7569a96c93306af0c8f2ec1c140221bb209b534b478bd631e2b9e3bdab",
+      "recording_sha256": "0222d6e49bac1876046cba8222878c09432c8b9b852aae0de6d9548f07183234"
+    }
+  },
+  "tools": {
+    "pack_slag.py": "b832a1abc0131bd97115bd81bf3e8d025f9ab97f0bb55c4f7662fda0acffddc6",
+    "check_slag.py": "1391473e049989545fb23140dc3b8067edffe55479504c692a6aa3bb6fa7e4ee",
+    "slag_lab.lua": "acaec90301c194f5a83004ddb9c5c6cfe4fb8ee22dc28863e9b5e02be06faad2",
+    "collect_slag_evidence.py": "0bbc2b213f6c5fe7421e8affa952446cbc3cd9bd43bed0de6abe9e21d4d8c4b0"
+  },
+  "engine": {
+    "OpenRA.Game.dll": "75ac986da0577619fdb75c730fa5d7e656d2d2bb67776c341170d022731f7cbb",
+    "OpenRA.Mods.Cnc.dll": "76b319b532c383bd41179cacf95f36dee6b1aab1af34d43c33b2b680404072f5",
+    "OpenRA.Mods.Common.dll": "664bcf1aeb45586f07d0a63dfba46ebf233e16008a0a4ca627ef44d50e48b179",
+    "OpenRA.Mods.D2k.dll": "f49e1aad24eaef017de80f23b928000242a7eed6f999c12c7105596d282b090a",
+    "OpenRA.Platforms.Default.dll": "259e7f77cf25d90c3b62ef2e57bf5dc88e16514355a457784f94d1b429c5d8f2",
+    "OpenRA.Server.dll": "0ce8b9026cd4c0b2373a575a92d894a01bd3c750c2adba142eedda8ba351ccbb",
+    "OpenRA.Test.dll": "5b222e6d9cffaf61f057360f6c85f15c39687929413d4a54b2a1ce91519c7e06",
+    "OpenRA.Utility.dll": "d4c52aade42b98c66acb2bc5ca03d6c6623c318b42b3905b675e11a1b95a2d8f",
+    "OpenRA.dll": "77c616da6a2151b12043f7091406fe2b600b4456296c0e9acd7c3a3d2fa3ad64"
+  },
+  "files": {
+    "FC.HAULER-after.yaml": "2aec3dbeb0b1eef747f4adfe2e7ca3e5371b9c8cc9f13b33d839fac03bc91e55",
+    "FC.HAULER-before.yaml": "2aec3dbeb0b1eef747f4adfe2e7ca3e5371b9c8cc9f13b33d839fac03bc91e55",
+    "FC.PROCESSOR-after.yaml": "52782fc34f204e2b6841b1e1fce66aa5f4bb6645aef9de24a4b63dac1ff53eb6",
+    "FC.PROCESSOR-before.yaml": "52782fc34f204e2b6841b1e1fce66aa5f4bb6645aef9de24a4b63dac1ff53eb6",
+    "Player-after.yaml": "732edac5d3f2b500c2009eb8282b1fc52eab4838a2f79c18d67d4c971137c80f",
+    "Player-before.yaml": "732edac5d3f2b500c2009eb8282b1fc52eab4838a2f79c18d67d4c971137c80f",
+    "World-after.yaml": "7e2bd2326814094e8d91a835329b628eeef7548dc9be7858d7036d258fa224f0",
+    "World-before.yaml": "7e2bd2326814094e8d91a835329b628eeef7548dc9be7858d7036d258fa224f0",
+    "baseline-checks.log": "1c9de8afadfe02d9bf7e817efff9c00bbe8f0582b07040e41fc64603892ff2c5",
+    "baseline-delivery-1.png": "8fff4557dc3e7a3b45fdf34c6b6e0fa014a0e4c8f82ce223cba41c6557825985",
+    "baseline-delivery-2.png": "873d05d4acd16e732ddbbc6905b573fc984b3ff7ac6acb548e435fecf97b0a03",
+    "baseline-delivery-3.png": "a4da48b102c21d2031b5c5cbad753c36b2ce12fa8743b248c24677c6fa35db5f",
+    "baseline-depleted-field.png": "fa05786e1cefabcc78f9b35f25321480e91367b7aff011fc7917aee1441879cc",
+    "baseline-depletion-progress.png": "c68c2d2936cf9b013ed13a0bd90d01c2b09ffe20a3090f96b5c553edc1623e45",
+    "baseline-field-empty-final.png": "e98bd36af80b1385bf04aba7eda8b10ede1ece18d44cafb1259d56b85f9018da",
+    "baseline-field-initial.png": "8aeeae565a3fdd46250456848a30adeb75ba5cd6eab0e8aca93df2b4c06f7214",
+    "baseline-fixture/map.bin": "6eb39751885e7b5ec183178db5f5a5ff8caf21bbd0aac24a120285ad24db74d7",
+    "baseline-fixture/map.yaml": "e0ef38814cbe59e7e3bfc4113c9fe4cf974057a74af0517864fc7a12b4ceeadf",
+    "baseline-fixture/slag.lua": "acaec90301c194f5a83004ddb9c5c6cfe4fb8ee22dc28863e9b5e02be06faad2",
+    "baseline-harvesting.png": "484d5d54360cdd8fba4ba8a533fe14ee54582f5e58c4269e09c71c1b6e889815",
+    "candidate-checks.log": "1c9de8afadfe02d9bf7e817efff9c00bbe8f0582b07040e41fc64603892ff2c5",
+    "candidate-delivery-1.png": "96b20aa0dcb3b67ced6771fe46ccfa7ac15068e591a1461e8c23f13c18ae6f3a",
+    "candidate-delivery-2.png": "f52831a9de5d89056a82bbadbd141fefa2632afbec28a1ece2c46d3ba7a434fa",
+    "candidate-delivery-3.png": "09da9f4f3c28a293be40608d78b9d699d25242c74b3efadc018cc8a31e0fee47",
+    "candidate-depleted-field.png": "5a590dc4d3a1e0d898a44ad39ee4282da3383a894cdcfbf44289067186b67b65",
+    "candidate-depletion-progress.png": "fcdcbd866d05d61d44b817044f1711cab8fedb291c8a5629ce7c0b935f1a201c",
+    "candidate-field-empty-final.png": "be4b2e4f9ec7aaee1b84fe1b944725ca78d4a1b2f67c6ce586095c2eb37c93af",
+    "candidate-field-initial.png": "778495bf54ffe3c24fd4f4531ec5498a2b5d0a2a7a37ae03b6361b64b63b2770",
+    "candidate-fixture/map.bin": "6eb39751885e7b5ec183178db5f5a5ff8caf21bbd0aac24a120285ad24db74d7",
+    "candidate-fixture/map.yaml": "e0ef38814cbe59e7e3bfc4113c9fe4cf974057a74af0517864fc7a12b4ceeadf",
+    "candidate-fixture/slag.lua": "acaec90301c194f5a83004ddb9c5c6cfe4fb8ee22dc28863e9b5e02be06faad2",
+    "candidate-harvesting.png": "07a40fd3035b600d3ab190b3b179d6fe5daa5f1e4cb3095e557743389a2288e9",
+    "display-checks.log": "bf4f1757ed6a455b646245f6281ddf0b3fc6e8abeb9fa3b62dd29ba428a43e14",
+    "display-concrete-ownership.png": "e7815df49e27f4e0b726237a4a786e5a7ca4b9e733c11aa7f760ac28d3b9285e",
+    "display-density-and-ash.png": "14ee7fdc6bd1cfd8f57fed65121b0a5e57fc5320acf634e003486cfff08e5464",
+    "display-fixture/map.bin": "31d09befa02bb98158dc410d6beedf2ca1f6c8012af9fab8c1155a85b4068d7c",
+    "display-fixture/map.yaml": "aedd21e436e609caa106d012cd3f061be7a2d9637aee3b882ec0cbe58f54cd3a",
+    "display-fixture/slag.lua": "0d5a22a566a87db898dcd113f40f1accb921dd78db63538f8697c27f2b8bc79b",
+    "harvest-and-delivery.gif": "734a19e9a2b0f3213921a6ad86b516eb9a02ead0b4ee7e9caff59e914d63846c",
+    "map-preservation.json": "fa562fd2bc0fb8e15d4389db494f07313adb09ce53ec391f1328212f50e3f205",
+    "matched-timeline.txt": "be173aa40be164a2c73f79b433f05cc21553df1d437f9399a34cd897382cbc99",
+    "native-comparison.png": "e5f0d33b72ac34aa6d3f37d69a150867cbfe4e0ee8a62d8d9864a69b23737bee",
+    "original-ash-native.png": "43ce177b67878feadcfd11912b550e4c77eee4d9bf4de3e3546f839186d58fa7",
+    "original-concrete-native.png": "cfae974de8152d64cda11615962aaf03ba257fa5c42c24816715d7eb1c61e3cc",
+    "refined-ash-native.png": "010dec11f217e069bdf06ef1d9b0f60872ef4cff5e3c55e64f78aaa5ae20884d",
+    "refined-concrete-native.png": "3e8e4e6325a5045f9eee4a555f192cdd2dae067f4d0f6472dec68c91f35fa110",
+    "sprites.log": "7ed453e935781cfaead417d7169946c76fa80df0d9c94f4aae7e97c4dc44a68d",
+    "systems-checks.log": "f03b57f25da8df0ccf00a3fcf089d0eb7cad98957c4ba7dc9c4bf53d02b4db9a",
+    "yaml.log": "7c72ce62ebe6e2c889461154745a8ae12b0cf158b137feea65188696ac79b4f9"
+  },
+  "limits": [
+    "Single Linux machine, Xvfb/software rendering and null audio",
+    "Scripted single-player baseline and exact replay, not multiplayer or human balance acceptance",
+    "Exact-density display disables density recalculation only in that fixture",
+    "Display haulers omit harvesting/docking traits; functional hauler retains live rules",
+    "Step 7 remains incomplete; environment failure and unapplied patch preserved"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "asset": "Harvestable mineral slag",
+  "status": "offline art review",
+  "frame_size": [
+    24,
+    24
+  ],
+  "density_frames": 12,
+  "rocks_per_step": 2,
+  "layout_origin": "Preserved seed-41 layout from tools/pack_assets.py; that generator is not executed",
+  "original_sheet": "art/effects/slag.png",
+  "original_sheet_sha256": "8a968ac3c114b6f5a81898bf4ce8ed3e5369428c68b2fdea39f8115d2b9a4d25",
+  "palette": {
+    "edge": [
+      62,
+      48,
+      37
+    ],
+    "dark_face": [
+      88,
+      62,
+      43
+    ],
+    "body": [
+      123,
+      88,
+      57
+    ],
+    "top": [
+      163,
+      128,
+      83
+    ],
+    "highlight": [
+      189,
+      157,
+      110
+    ],
+    "fracture": [
+      72,
+      54,
+      40
+    ]
+  },
+  "rocks": [
+    {
+      "center": [
+        15,
+        13
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        8,
+        15
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        20,
+        11
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        3,
+        10
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        17,
+        7
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        13,
+        8
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        4,
+        6
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        16,
+        12
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        5,
+        14
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        7,
+        20
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        6,
+        6
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        8,
+        4
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        13,
+        10
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        8,
+        16
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        12,
+        15
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        6,
+        5
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        3,
+        18
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        10,
+        3
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        7,
+        5
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        15,
+        16
+      ],
+      "radius": 3
+    },
+    {
+      "center": [
+        20,
+        3
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        17,
+        13
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        7,
+        5
+      ],
+      "radius": 2
+    },
+    {
+      "center": [
+        6,
+        7
+      ],
+      "radius": 3
+    }
+  ]
+}

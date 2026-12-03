@@ -1,0 +1,98 @@
+{
+  "status": "offline artwork review; live resources unchanged",
+  "source": "mods/pvphit/art/source/resources/slag-layout.json",
+  "source_sha256": "c25a1471155d7657fdde2fc2ffd82e16459f1b134017ed2c2e3b7fc798532aae",
+  "renderer_sha256": "681c1370c1ee169e921da8f851dab37d9a5e10e877702d9d86cc22ccfcaf9414",
+  "helpers": {
+    "environment_ground.py": "e11d4120bfb4d93b53a5f2cb51e5a4af702779d62c5bcaa8f309ae763049fd4c",
+    "review_emplacement.py": "2480fa2a8d6252be5a2c1d8cbe59116dc0720834b2d1f4e8ebc3094321121f1b"
+  },
+  "preview_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/hauler/body.png": "4c2b80dc16dff1fc4c0cc99c1b27871a285f61e0097452d353139ffdf1bbd0d9",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d"
+  },
+  "original_sheet_sha256": "8a968ac3c114b6f5a81898bf4ce8ed3e5369428c68b2fdea39f8115d2b9a4d25",
+  "sheet_sha256": "7c84c2b6b97d62dc5bb19eb92aa0a75f64f0e8f49fd6902e286a0d286a56adcd",
+  "contract": {
+    "frame_size": [
+      24,
+      24
+    ],
+    "frames": 12,
+    "scale": 1,
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "frames": {
+    "00.png": {
+      "rgba_sha256": "4a4c56186d38428574eb57a5107c6421f4df898cf580600580514fee24f67536",
+      "covered_pixels": 58,
+      "original_alpha_unchanged": true
+    },
+    "01.png": {
+      "rgba_sha256": "fc1912552b04f0da0bca75b6b732072e08065d9bfb09bd1b50d4d55f00cb92a5",
+      "covered_pixels": 115,
+      "original_alpha_unchanged": true
+    },
+    "02.png": {
+      "rgba_sha256": "11616e7bf6084e5038de3c91963beb09361545dd02821488ddc1965e1498df52",
+      "covered_pixels": 164,
+      "original_alpha_unchanged": true
+    },
+    "03.png": {
+      "rgba_sha256": "a30303eabd68171a0e47f124e651d792d128251c8566ad8f99c41ea092d95352",
+      "covered_pixels": 184,
+      "original_alpha_unchanged": true
+    },
+    "04.png": {
+      "rgba_sha256": "452b4f4effb7d7171fce1557cadffb79e66c520f0908a18900ff6cb5545d40fe",
+      "covered_pixels": 220,
+      "original_alpha_unchanged": true
+    },
+    "05.png": {
+      "rgba_sha256": "269742069fe2990e1d5c04134bb17da3ea9898de41e80087dfcf6a8c349881eb",
+      "covered_pixels": 255,
+      "original_alpha_unchanged": true
+    },
+    "06.png": {
+      "rgba_sha256": "6f46a68a584135563d7a1205b02c892466c30eeda9ab6c6412a967e861e11f09",
+      "covered_pixels": 257,
+      "original_alpha_unchanged": true
+    },
+    "07.png": {
+      "rgba_sha256": "4f99edf39cc666af4def05975e65d6eacb4e914c28bd92ea2fdd5eea65c37264",
+      "covered_pixels": 270,
+      "original_alpha_unchanged": true
+    },
+    "08.png": {
+      "rgba_sha256": "ff98caf22c712fee2f44dd87cebe28906693b49c8eefd2b9db398ba797b4bba2",
+      "covered_pixels": 300,
+      "original_alpha_unchanged": true
+    },
+    "09.png": {
+      "rgba_sha256": "4ae81827e3d8d1d871f07d053a92bf15e0a6b8c94fbbd1520d61a1ff8330a20e",
+      "covered_pixels": 320,
+      "original_alpha_unchanged": true
+    },
+    "10.png": {
+      "rgba_sha256": "47adf251b25b0264101194f149cba3f8f8d9d8997669f8b2ed9e509498384ae2",
+      "covered_pixels": 342,
+      "original_alpha_unchanged": true
+    },
+    "11.png": {
+      "rgba_sha256": "961b5b5ed8fc581f5d8f71ff619d230ca95399d3b0cd4e387bb3416a9624405a",
+      "covered_pixels": 348,
+      "original_alpha_unchanged": true
+    }
+  },
+  "products": {
+    "density-review.png": "7c959af765acd2b59bd8cb8b1f71dfcad82e716050b47d72d0a4fd36e0c0da1d",
+    "native-fields.png": "5d4499ad8cc05ff595a44a4653e45c22bf0327a8a3886a4490f7cc7279519aa6",
+    "native-unit-readability.png": "d469fe6cb45b33e806ca32b139b3f4580ead9ddf14dd4c9dea75e94cd4b8d2b3"
+  },
+  "runtime_changed": false
+}

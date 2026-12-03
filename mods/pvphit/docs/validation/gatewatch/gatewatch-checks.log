@@ -1,0 +1,167 @@
+Lua debug: GATEWATCH CAPTURE: intact-directions
+Lua debug: GATEWATCH CAPTURE: damaged-directions
+Lua debug: GATEWATCH CAPTURE: sidebar-before-build
+Lua debug: GATEWATCH PASSED: production queue accepts Gatewatch with HQ and generator
+Lua debug: GATEWATCH INPUT: place
+Lua debug: GATEWATCH PASSED: paid production creates one sentry
+Lua debug: GATEWATCH PASSED: real UI placement respects the 2x2 anchor
+Lua debug: GATEWATCH PASSED: production spends exactly 800 credits
+Lua debug: GATEWATCH PASSED: sentry consumes 30 power
+Lua debug: GATEWATCH PASSED: construction prevents firing
+Lua debug: GATEWATCH CAPTURE: construction
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH PASSED: paired ballistic shots damage a light target
+Lua debug: GATEWATCH PASSED: light hit is 1800 damage
+Lua debug: GATEWATCH CAPTURE: intact-firing
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH PASSED: paid building was placed before timeout
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH PASSED: heavy armor receives 360 per hit (count=8, first=360)
+Lua debug: GATEWATCH PASSED: stationary sentry cannot hit beyond range
+Lua debug: GATEWATCH PASSED: AirborneActor target category is excluded
+Lua debug: GATEWATCH PASSED: removing generator creates actual low power
+Lua debug: GATEWATCH PASSED: low power prevents firing
+Lua debug: GATEWATCH CAPTURE: low-power
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH PASSED: generator restores normal power
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH PASSED: damaged sentry fires after power restoration
+Lua debug: GATEWATCH CAPTURE: damaged-firing
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-heavy 360
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH DAMAGE: fc.gatewatch.target-light 1800
+Lua debug: GATEWATCH CAPTURE: repaired
+Lua debug: GATEWATCH PASSED: sell removes the sentry after reverse construction
+Lua debug: GATEWATCH PASSED: full-health sale returns 400 credits
+Lua debug: GATEWATCH PASSED: sell releases 30 power
+Lua debug: GATEWATCH CAPTURE: destruction
+Lua debug: GATEWATCH PASSED: destruction completes
+Lua debug: GATEWATCH PASSED: suite complete

@@ -1,0 +1,13 @@
+{
+  "baseline_files": 4910,
+  "unchanged_files": 4907,
+  "intentional_changed_files": [
+    "mods/pvphit/README.md",
+    "mods/pvphit/fluent/furnace.ftl",
+    "mods/pvphit/mod.yaml"
+  ],
+  "missing_files": [],
+  "unexpected_changed_files": [],
+  "approved_source_sha256": "113c32c8d2d08546a0b2bdad9688b8bbb10dd300bf5b58e9c3981a63c8d81259",
+  "animation_source_sha256": "315a76c5686df7315c4f44700fb0c0bd49bfa933050225d4b9a719ef6fdbe905"
+}

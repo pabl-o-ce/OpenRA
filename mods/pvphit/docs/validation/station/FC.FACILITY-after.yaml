@@ -1,0 +1,96 @@
+AppearsOnRadar:
+CombatDebugOverlay:
+GivesExperience:
+	PlayerExperienceModifier: 1
+ScriptTriggers:
+RenderDebugState:
+WithColoredOverlay@IRONCURTAIN:
+	RequiresCondition: invulnerability
+DamageMultiplier@IRONCURTAIN:
+	RequiresCondition: invulnerability
+	Modifier: 0
+TimedConditionBar:
+	Condition: invulnerability
+ExternalCondition@INVULNERABILITY:
+	Condition: invulnerability
+BodyOrientation:
+QuantizeFacingsFromSequence:
+RenderSprites:
+	Image: fc-facility
+	PlayerPalette: furnace-player
+HitShape:
+	UseTargetableCellsOffsets: true
+	Type: Rectangle
+		TopLeft: -1024, -1024
+		BottomRight: 1024, 1024
+GrantConditionOnPrerequisite@GLOBALBOUNTY:
+	Condition: global-bounty
+	Prerequisites: global-bounty
+GivesBounty:
+	RequiresCondition: global-bounty
+Selectable:
+	Priority: 2
+	Bounds: 2048,2600,0,-600
+SelectionDecorations:
+WithSpriteControlGroupDecoration:
+	Margin: -2, 0
+DrawLineToTarget:
+HandicapFirepowerMultiplier:
+HandicapDamageMultiplier:
+HandicapProductionTimeMultiplier:
+Targetable:
+	TargetTypes: GroundActor, C4, DetonateAttack, Structure
+Building:
+	Dimensions: 2,2
+	Footprint: xx xx
+	TerrainTypes: Clear,Road
+	RequiresBaseProvider: True
+	BuildSounds: placbldg.aud, build5.aud
+	UndeploySounds: cashturn.aud
+ActorPreviewPlaceBuildingPreview:
+	PreviewAlpha: 0.65
+RequiresBuildableArea:
+	AreaTypes: building
+SoundOnDamageTransition:
+	DamagedSounds: kaboom1.aud
+	DestroyedSounds: kaboom22.aud
+WithSpriteBody:
+FireWarheadsOnDeath:
+	Type: Footprint
+	Weapon: BuildingExplode
+	EmptyWeapon: BuildingExplode
+CaptureNotification:
+	TextNotification: notification-structure-captured
+ShakeOnDeath:
+ProximityCaptor:
+	Types: Building
+Guardable:
+	Range: 3c0
+FrozenUnderFog:
+FrozenUnderFogUpdatedByGps:
+Tooltip:
+	GenericName: meta-basicbuilding-generic-name
+	Name: actor-fc-facility.name
+Demolishable:
+MapEditorData:
+	Categories: Building
+CommandBarBlacklist:
+Health:
+	HP: 150000
+Armor:
+	Type: Concrete
+CaptureManager:
+Capturable:
+	Types: furnace-facility
+CapturableProgressBar:
+CashTrickler:
+	Amount: 25
+	Interval: 125
+	InitialDelay: 125
+	ShowTicks: true
+RevealsShroud:
+	Range: 4c0
+WithShadow:
+	Offset: 85,128,0
+	ZOffset: -1024
+
