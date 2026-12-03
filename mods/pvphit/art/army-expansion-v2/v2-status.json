@@ -1,0 +1,12 @@
+{
+  "v2_scripts": {
+    "muster_v2.py": "07940c2c34b71285627353f03506a5c2248efa29bf0c3d8f6386f31ca54c49ea",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d"
+  },
+  "host_renderer": "army_buildings_visuals.py",
+  "host_renderer_sha256": "b14721fc8d4693ca9287ccc9ac06d783b398bc9ea229ca2cdb34c08cb613a76e",
+  "render_status_sha256": "42807948bf874c48b184568d371d798bff816d2c0fb40fd3d108e0109b8fd2eb",
+  "sources": {
+    "muster": "35f0a96f952c469d9d4b82b9a7cd02bfda60b1bda72d78df6680b3f06df81697"
+  }
+}

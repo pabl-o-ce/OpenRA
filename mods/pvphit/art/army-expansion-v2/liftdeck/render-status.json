@@ -1,0 +1,22 @@
+{
+  "running": false,
+  "done": 3,
+  "total": 3,
+  "error": null,
+  "outputs": [
+    "intact/00.png",
+    "damaged/00.png",
+    "hero.png"
+  ],
+  "verify": false,
+  "source_sha256": "1a02833640142bfdddfddf62ba10683ffc12029236b6e8448f798b0b307ab96e",
+  "scripts": {
+    "liftdeck_visuals.py": "ff7509554233af13e68f877a1dcc574fb07981ace3e09f693afd84f76d006909",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "liftdeck_v2.py": "a2c23caea7843eaa04f308b0c325bbd2d3167597cf831a22e320da9c50e80bd6",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe"
+  },
+  "blender": "5.3.0"
+}

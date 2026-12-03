@@ -1,0 +1,91 @@
+{
+  "status": "offline army-expansion building design candidates; not wired into the live mod",
+  "assets": {
+    "muster": {
+      "title": "Muster Hall",
+      "proposed_role": "Infantry production / roll-up door onto a front apron and rally beacon",
+      "footprint": "xxx xxx ===",
+      "source": "art/source/army-expansion/muster.blend",
+      "source_sha256": "4e50720659d6232315e576bb62ce69b57dcbc7172b49b98bb058e7c0a2e7ecbb",
+      "frame_size": [
+        256,
+        256
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -14
+      ],
+      "camera_ortho_scale": 9.8
+    }
+  },
+  "blender": "5.3.0",
+  "renderer_scripts": {
+    "army_buildings_visuals.py": "b14721fc8d4693ca9287ccc9ac06d783b398bc9ea229ca2cdb34c08cb613a76e",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "review_scripts": {
+    "review_army_buildings.py": "1624d4cb4402a277961918979856e05b6b4770c64ab3e1a671c1f50f3d702c26",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97"
+  },
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/core-buildings/hq/idle.png": "2aa58d59c5c43aead03c3bc91aca238936fe5b21b9a93d9678e9dc9518299070",
+    "art/heavy/factory/body.png": "f3494fdb727899e0e5626afe99dd1dc8ee418769947f74a9043fd0a43cc17a9c",
+    "art/directorate-expansion/refit/intact/00.png": "b661092d924cbc051b21b5469d7a0f55c92db73a3d0059a116f4befd1c3a4478",
+    "art/directorate-expansion/laboratory/intact/00.png": "73686e360ebea7c3ee60370f835160fa9ec1213b2607d927b783ad22c6c85f4a"
+  },
+  "frames": {
+    "muster/damaged/00.png": {
+      "sha256": "1ed6c0a36f10930301de88f72f328ea4a9f962b4ad66290f256b406e2cabaef1",
+      "rgba_sha256": "8ee5afd8312d1d5658088eb40dd05b7e3704f8cbc6f9e993819f2b8f6cecc087",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        61,
+        199,
+        199
+      ]
+    },
+    "muster/hero.png": {
+      "sha256": "3da9c7ab54fe19e0a831debf0d9b8bb0e155af7c8c9fb9bcd27525f67df6b747",
+      "rgba_sha256": "26b122e9336e48190ee92738cfe8884720724500f494837df60e23b54c834dff",
+      "size": 640,
+      "alpha_bounds": [
+        143,
+        154,
+        496,
+        498
+      ]
+    },
+    "muster/intact/00.png": {
+      "sha256": "d32233bdcdff5894dcd227d744a2361e39be62953fad4d3c1b2cc7286de70bba",
+      "rgba_sha256": "61b6bd58426c01a36291074336a317b9f772629c49d38ac87ffba1e2b9d5709d",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        61,
+        199,
+        199
+      ]
+    }
+  },
+  "ownership_mask_pixels": {
+    "muster/damaged/00.png": 301,
+    "muster/intact/00.png": 302
+  },
+  "saved_source_samples_reproduced": [
+    "muster/intact/00.png",
+    "muster/damaged/00.png"
+  ],
+  "products": {
+    "design-review.png": "b61d8bef8a8402ecabc43854d39eea50f05a303749e4d920e6b5aae2a598ade8",
+    "native-ownership.png": "c3a2607d66e479e136e261052b7a44751ff31d74a2b0182e156177be94c6cf03",
+    "native-damage.png": "36f50d256c951dd15ba3f908853432b0210938b060a0fab5bdd95eedab5e685f",
+    "native-roster-comparison.png": "0d5a18ea26073666b886650e6a8a922b32e435ae1addd1f87570ffadcec49486"
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false
+}

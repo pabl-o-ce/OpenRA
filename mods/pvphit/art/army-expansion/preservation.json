@@ -1,0 +1,15 @@
+{
+  "baseline": "mods/pvphit/.work/army-buildings-muster-static-20261203/baseline.json",
+  "baseline_sha256": "a37c1aa3300d64c80afc7512f207c8a41afce33eafd1ebde4b69d3983eb6eea0",
+  "baseline_excluded_prefixes": [
+    ".work/",
+    "art/directorate-expansion-runtime/",
+    "tools/expansion_runtime_render.py",
+    "tools/expansion_preservation.py",
+    "tools/pack_expansion_vehicles.py",
+    "docs/army-expansion-asset-plan.md",
+    "docs/army-expansion/"
+  ],
+  "preexisting_files_checked": 5388,
+  "changed": []
+}

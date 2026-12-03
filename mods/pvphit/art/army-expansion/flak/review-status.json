@@ -1,0 +1,35 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 18,
+  "total": 18,
+  "error": null,
+  "outputs": [
+    "frames/intact/00.png",
+    "frames/intact/04.png",
+    "frames/intact/08.png",
+    "frames/intact/12.png",
+    "frames/intact/16.png",
+    "frames/intact/20.png",
+    "frames/intact/24.png",
+    "frames/intact/28.png",
+    "frames/damaged/00.png",
+    "frames/damaged/04.png",
+    "frames/damaged/08.png",
+    "frames/damaged/12.png",
+    "frames/damaged/16.png",
+    "frames/damaged/20.png",
+    "frames/damaged/24.png",
+    "frames/damaged/28.png",
+    "heroes/intact/28.png",
+    "heroes/damaged/28.png"
+  ],
+  "source_sha256": "40609ba965275d7e85e235f2ddff5ef27eab27e0224b81fcbb2b5fa3af4c5514",
+  "scripts": {
+    "flak_visuals.py": "f0f85dae750baf820237371472673ecb8452713c5c0064a5fa40f31258e95a26",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e"
+  },
+  "blender": "5.3.0"
+}

@@ -1,0 +1,90 @@
+{
+  "status": "offline army-expansion building design candidate; not wired into the live mod",
+  "asset": {
+    "title": "Lift Deck",
+    "proposed_role": "Aircraft production, landing and rearm / one pad per building",
+    "footprint": "xx xx",
+    "source": "art/source/army-expansion/liftdeck.blend",
+    "source_sha256": "9d4ea352c52b8fda03fe72d7e4abe27bc0d3ae69b058df3b0cfd6119b8e21de3",
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "camera_ortho_scale": 9.8
+  },
+  "blender": "5.3.0",
+  "renderer_scripts": {
+    "liftdeck_visuals.py": "ff7509554233af13e68f877a1dcc574fb07981ace3e09f693afd84f76d006909",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "review_scripts": {
+    "review_liftdeck.py": "3d083044d6f194a2342d3910a87f5e36a9bd2afe7c7ee9cffd11789d1e0eb64f",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/core-buildings/generator/idle.png": "1e1c95ad2ef7751892e7ac6b3130c8e52ff89f686b278fd0e8ff634c9b581d63",
+    "art/heavy/factory/body.png": "f3494fdb727899e0e5626afe99dd1dc8ee418769947f74a9043fd0a43cc17a9c",
+    "art/army-expansion/muster/intact/00.png": "d32233bdcdff5894dcd227d744a2361e39be62953fad4d3c1b2cc7286de70bba",
+    "art/army-expansion/flak/frames/intact/04.png": "f0bd269a825556f5614e9c1032b84810b82c7155e065faa6cd69b0c1a6398edf"
+  },
+  "frames": {
+    "damaged/00.png": {
+      "sha256": "34d71fe807a0aedd864de94aa0378e4b96df702e4a9054905b0d04742b0e4a31",
+      "rgba_sha256": "ebe33b925bec3a214f72f46e35e05f324188c7a566c0a987a5bda98f134fdfbb",
+      "size": 256,
+      "alpha_bounds": [
+        81,
+        71,
+        177,
+        186
+      ]
+    },
+    "hero.png": {
+      "sha256": "5404a9e899fa1931813de2f76b35aa57116ad7061670d08023374b3b5000266e",
+      "rgba_sha256": "500af7e0561c833303eb6550382429bb47dcb6de4118ccdf617d7205afd2d087",
+      "size": 640,
+      "alpha_bounds": [
+        204,
+        178,
+        443,
+        465
+      ]
+    },
+    "intact/00.png": {
+      "sha256": "4ce280f6bc92e25b0ae38ba4e085781fe09439193fdab687e42fb96ff55ce837",
+      "rgba_sha256": "57b4e3ac397429ab62d0c8d06b6b04db929b2f8a28be820394198a1be3ebb5bb",
+      "size": 256,
+      "alpha_bounds": [
+        81,
+        71,
+        177,
+        186
+      ]
+    }
+  },
+  "ownership_mask_pixels": {
+    "damaged/00.png": 149,
+    "intact/00.png": 157
+  },
+  "saved_source_samples_reproduced": [
+    "damaged/00.png",
+    "intact/00.png"
+  ],
+  "products": {
+    "design-review.png": "4de5e366622b7ac6d7632f171c87b83470905bf6173b2d9236f44314076cb318",
+    "native-ownership.png": "e388965af09781fbe3ecadce6e30a077ae3d7aaf5cdbb76ed7218ad11e27da65",
+    "native-damage.png": "d8e4cb43a3b7ff011bc30b530880f25ddc301dfb14ca24d80929d49addbc861f",
+    "native-roster-comparison.png": "1e48430b008ffd3195920440f9a63693a37b84f92ac755f479940e3996a354bd"
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false
+}

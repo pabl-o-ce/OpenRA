@@ -1,0 +1,22 @@
+{
+  "baseline": "mods/pvphit/.work/flak-animation-20261203/baseline-adjusted.json",
+  "baseline_sha256": "cb3eba1bf19960f22dbe4c1830a416cfee3699767e6daadf436abdddfcd7bcf4",
+  "baseline_excluded_prefixes": [
+    ".work/",
+    "art/directorate-expansion-runtime/",
+    "tools/expansion_runtime_render.py",
+    "tools/expansion_preservation.py",
+    "tools/pack_expansion_vehicles.py",
+    "docs/army-expansion-asset-plan.md",
+    "docs/army-expansion/",
+    "art/army-expansion-infantry/",
+    "art/source/army-expansion-infantry/",
+    "tools/infantry_sizing.py",
+    "tools/review_infantry_sizing.py",
+    "tools/infantry_",
+    "tools/review_infantry_"
+  ],
+  "preexisting_files_checked": 5522,
+  "changed": [],
+  "runtime_changed": false
+}

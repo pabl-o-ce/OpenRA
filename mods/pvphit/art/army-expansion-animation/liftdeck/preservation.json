@@ -1,0 +1,25 @@
+{
+  "baseline": "mods/pvphit/.work/liftdeck-animation-20261203/baseline.json",
+  "baseline_sha256": "4eb5b45e47b0f1e98cd4ecdb8b923d35b840aebde70b54c5e897d11acdf5a6c9",
+  "baseline_excluded_prefixes": [
+    ".work/",
+    "art/directorate-expansion-runtime/",
+    "tools/expansion_runtime_render.py",
+    "tools/expansion_preservation.py",
+    "tools/pack_expansion_vehicles.py",
+    "docs/army-expansion-asset-plan.md",
+    "docs/army-expansion/",
+    "art/army-expansion-infantry/",
+    "art/source/army-expansion-infantry/",
+    "art/army-expansion-infantry-animation/",
+    "tools/infantry_",
+    "tools/review_infantry_",
+    "art/aircraft/",
+    "art/source/aircraft/",
+    "tools/aircraft_",
+    "tools/review_aircraft"
+  ],
+  "preexisting_files_checked": 5949,
+  "changed": [],
+  "runtime_changed": false
+}

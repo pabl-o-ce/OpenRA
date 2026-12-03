@@ -1,0 +1,64 @@
+{
+  "v2_scripts": {
+    "liftdeck_v2_animation.py": "e58b8c73d1d61a92f699cd413429e20bbfcaacd71e6f279b20911865ca669864",
+    "liftdeck_animation.py": "7242ebcb9d7ed9a883ad25c90b6c0d15e625d51a79909e058b6c8c1eb522d2af",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe",
+    "liftdeck_v2.py": "a2c23caea7843eaa04f308b0c325bbd2d3167597cf831a22e320da9c50e80bd6"
+  },
+  "render_status_sha256": "a438d88e9f60efc6c015b968eb8905d005e616ddfa148dfaa1d5e1d15a314eb8",
+  "animated_source_sha256": "f74bcc24ee8deefc13bbf09f781b1c687c65671c41a9d4cde64c9199cdfbd5ce",
+  "static_source_sha256": "1a02833640142bfdddfddf62ba10683ffc12029236b6e8448f798b0b307ab96e",
+  "make_groups_added": {
+    "base": [
+      "front under-deck arcade arch",
+      "front under-deck arcade capital",
+      "front under-deck arcade column",
+      "left under-deck arcade arch",
+      "left under-deck arcade capital",
+      "left under-deck arcade column",
+      "tank feed pipe",
+      "tank feed pipe elbow",
+      "tank feed pipe flange",
+      "tank feed pipe valve stem",
+      "tank feed pipe valve wheel"
+    ],
+    "deck": [
+      "deck banner cloth",
+      "deck banner hem",
+      "deck banner pole",
+      "deck banner pole finial",
+      "deck banner tail",
+      "deck banner torn tail",
+      "deck corner pinnacle collar",
+      "deck corner pinnacle finial",
+      "deck corner pinnacle shaft",
+      "deck corner pinnacle spike",
+      "deck rim merlon",
+      "fallen pinnacle spike",
+      "fascia rivet"
+    ],
+    "pad": [
+      "pad emblem flame",
+      "pad emblem hearth bar",
+      "pad emblem kiln frame",
+      "pad emblem kiln jamb"
+    ],
+    "mast": [
+      "cab lancet",
+      "cab lancet glow",
+      "cab roof pinnacle collar",
+      "cab roof pinnacle finial",
+      "cab roof pinnacle shaft",
+      "cab roof pinnacle spike",
+      "mast banner cloth",
+      "mast banner hem",
+      "mast banner pole",
+      "mast banner pole finial",
+      "mast banner tail",
+      "mast spire collar",
+      "mast spire finial",
+      "mast spire spike"
+    ]
+  }
+}

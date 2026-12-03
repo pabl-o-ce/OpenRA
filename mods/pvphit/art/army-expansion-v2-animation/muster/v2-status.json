@@ -1,0 +1,81 @@
+{
+  "v2_scripts": {
+    "muster_v2_animation.py": "a4fcbee5a485d48bd85ddc03433cef850a7119667d6cef7c96d4fa8d3d6314c5",
+    "muster_animation.py": "dfbe47c4a1844ec8cec138ea5274b98ed8395512405e2a22512e8ad9c1d8937b",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe",
+    "muster_v2.py": "07940c2c34b71285627353f03506a5c2248efa29bf0c3d8f6386f31ca54c49ea"
+  },
+  "render_status_sha256": "9490b87b6a33b915bb3b4bc0247778e8bb75cd71218697ef9b9a267d7ca321a1",
+  "animated_source_sha256": "eb743ac83a207bbe936b9b781d09840ab3ad4c772a4d67f86861b48396125ed2",
+  "static_source_sha256": "35f0a96f952c469d9d4b82b9a7cd02bfda60b1bda72d78df6680b3f06df81697",
+  "make_groups_added": {
+    "base": [
+      "fallen pinnacle spike",
+      "plinth pipe",
+      "plinth pipe elbow",
+      "plinth pipe flange",
+      "plinth pipe valve stem",
+      "plinth pipe valve wheel"
+    ],
+    "walls": [
+      "barrack lancet head",
+      "flying buttress pier",
+      "flying buttress pier cap",
+      "lower wall rivet",
+      "shield chain",
+      "shield seal parchment",
+      "shield seal wax"
+    ],
+    "roof": [
+      "arch springer block",
+      "flying buttress pinnacle collar",
+      "flying buttress pinnacle finial",
+      "flying buttress pinnacle shaft",
+      "flying buttress pinnacle spike",
+      "flying buttress strut",
+      "lintel cable bundle",
+      "lintel rivet",
+      "portal arch",
+      "portal arch iron rib",
+      "portal tympanum",
+      "roof coping merlon",
+      "tympanum lancet",
+      "tympanum lancet glow",
+      "tympanum tracery"
+    ],
+    "crown": [
+      "clerestory cap rivet",
+      "clerestory ridge cresting",
+      "clerestory roof rib",
+      "coping drain spout",
+      "corner pinnacle collar",
+      "corner pinnacle finial",
+      "corner pinnacle shaft",
+      "corner pinnacle spike",
+      "exhaust crown merlon",
+      "exhaust soot ring",
+      "portal apex pinnacle collar",
+      "portal apex pinnacle finial",
+      "portal apex pinnacle shaft",
+      "portal apex pinnacle spike",
+      "portal banner cloth",
+      "portal banner hem",
+      "portal banner pole",
+      "portal banner pole finial",
+      "portal banner tail",
+      "portal banner torn tail",
+      "portal emblem flame",
+      "portal emblem hearth bar",
+      "portal emblem kiln frame",
+      "portal emblem kiln jamb",
+      "rear corner pinnacle collar",
+      "rear corner pinnacle finial",
+      "rear corner pinnacle shaft",
+      "rear corner pinnacle spike",
+      "vent tower spire collar",
+      "vent tower spire finial",
+      "vent tower spire spike"
+    ]
+  }
+}

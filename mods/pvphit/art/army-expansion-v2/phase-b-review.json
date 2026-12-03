@@ -1,0 +1,35 @@
+{
+  "status": "offline v2 gothic-detail candidates beside accepted v1; v1 unchanged",
+  "ownership_mask_pixels": {
+    "muster/v1 accepted": 302,
+    "muster/v2 detail": 676,
+    "flak/v1 accepted": 119,
+    "flak/v2 detail": 209,
+    "liftdeck/v1 accepted": 157,
+    "liftdeck/v2 detail": 348
+  },
+  "board_inputs": {
+    "art/army-expansion/muster/intact/00.png": "d32233bdcdff5894dcd227d744a2361e39be62953fad4d3c1b2cc7286de70bba",
+    "art/army-expansion/muster/hero.png": "3da9c7ab54fe19e0a831debf0d9b8bb0e155af7c8c9fb9bcd27525f67df6b747",
+    "art/army-expansion-v2/muster/intact/00.png": "2a172dbe99c0b0d8dd9e574b1af459d28f98672c3961782b489f41da8e5f8a2f",
+    "art/army-expansion-v2/muster/hero.png": "1a742d567f401b98039b6d5b8796b6dc5a2ec9987686189290b4cfa601e2d627",
+    "art/army-expansion/flak/frames/intact/04.png": "f0bd269a825556f5614e9c1032b84810b82c7155e065faa6cd69b0c1a6398edf",
+    "art/army-expansion/flak/heroes/intact/28.png": "b8b02fd5fb5617aadbb6b97941e5e13b6fc8c48302090d83b409d982650d3272",
+    "art/army-expansion-v2/flak/frames/intact/04.png": "ab4eae62e04c74fb65ebf53a6615f7f50cc58c344c96e139f430ff4da48f4118",
+    "art/army-expansion-v2/flak/heroes/intact/28.png": "02f1c78910fd6eaf58483d6705ed5363c8d66234d3d2936a17f903df1cfe7124",
+    "art/army-expansion/liftdeck/intact/00.png": "4ce280f6bc92e25b0ae38ba4e085781fe09439193fdab687e42fb96ff55ce837",
+    "art/army-expansion/liftdeck/hero.png": "5404a9e899fa1931813de2f76b35aa57116ad7061670d08023374b3b5000266e",
+    "art/army-expansion-v2/liftdeck/intact/00.png": "678ed10c0896256e2488fd35abd1e5a02830af6ff6f9972a27c93cb91bc8d0d2",
+    "art/army-expansion-v2/liftdeck/hero.png": "44a411f69db3c88653b84b7ae7d57f54b0b68ff20ad5502cbc979b0213c9ee72"
+  },
+  "review_scripts": {
+    "review_army_v2_b.py": "4cf6dad94445d020685e0a2867f08035dff0439af9505a2ce694bfee8679e559",
+    "review_flak.py": "da14522113c533bd19671264abdb6eee48364038b65bcd71b1de709da25350d3",
+    "review_liftdeck.py": "3d083044d6f194a2342d3910a87f5e36a9bd2afe7c7ee9cffd11789d1e0eb64f",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "products": {
+    "v1-v2-buildings.png": "0cb0b54e156cf9aaf27a7af554b2429e99892c7da84e053bec9c46eb8396653e"
+  }
+}

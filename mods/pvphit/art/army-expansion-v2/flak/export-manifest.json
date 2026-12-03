@@ -1,0 +1,292 @@
+{
+  "asset": "Flak Stack",
+  "status": "offline army-expansion artwork review only",
+  "source": "art/source/army-expansion-v2/flak.blend",
+  "source_sha256": "753d49412699749f6988f833713bee8bfa8f43707c067c9a047137a126f3df2e",
+  "renderer_scripts": {
+    "flak_visuals.py": "f0f85dae750baf820237371472673ecb8452713c5c0064a5fa40f31258e95a26",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e",
+    "flak_v2.py": "7440fc34241c8e501876cfcae4c1a4aa6da927ced85ec4652d8a34b83c091fac",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe"
+  },
+  "blender": "5.3.0",
+  "review_scripts": {
+    "review_flak.py": "da14522113c533bd19671264abdb6eee48364038b65bcd71b1de709da25350d3",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "renderer": {
+    "engine": "Cycles CPU",
+    "samples": 24,
+    "seed": 91
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "ortho_scale": 9.8,
+    "forward": "-Y",
+    "rotation_axis": "+Z",
+    "sample_source_facings": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "foundation": "fixed",
+    "hero_frame_size": [
+      768,
+      768
+    ],
+    "hero_ortho_scale": 6.6,
+    "hero_source_facing": 28,
+    "intended_footprint": "x (1x1, owner decision 2026-12-03)",
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/damaged/00.png": {
+      "sha256": "de5855546e7fa0676985059d92407afbe1b0e2c7943c649e20a999a7d7151db7",
+      "rgba_sha256": "788929b0f0d47e5f20b267c5e0f7ad89571f52894e7fdbc99b7d2095384cf7f3",
+      "alpha_bounds": [
+        104,
+        80,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/04.png": {
+      "sha256": "e796cb090893735c642e336534d96f88b0b064052e345eda9a060ab42a8e02e8",
+      "rgba_sha256": "7ae09885036b233af9cf778f04d6596400169cd5f2050f8d2a9be5f49bf2bd67",
+      "alpha_bounds": [
+        104,
+        79,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/08.png": {
+      "sha256": "880afc00941cef4b0e457400674a67e93792a4ec70f67fac404494ab5b05a537",
+      "rgba_sha256": "ade1637b14ee484e1e46d0fb0343c072efe953695a077c4104920afccb1d0ac3",
+      "alpha_bounds": [
+        104,
+        70,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/12.png": {
+      "sha256": "7202c793371ff74629eb66cef216bc0347ca8d7aa7c4a70e2f594ce852288c82",
+      "rgba_sha256": "55e8fb656102388f9c4cdd2b14f29ff5d388d2121476b84c670e8f32461bcf77",
+      "alpha_bounds": [
+        104,
+        63,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/16.png": {
+      "sha256": "1e9b69691b5a4165819ca29d06e20af4344bcd3a1d9f31b2b1594385b3b631e3",
+      "rgba_sha256": "da9412900bbe2e0ca0f4974405c4d416e3b72bf5f3dc6824aa68f0e0fa806701",
+      "alpha_bounds": [
+        104,
+        64,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/20.png": {
+      "sha256": "942a4a7885577d92cf65acbd6e4ba88b1fd7f0026d63a056cda6c9bb10a075e4",
+      "rgba_sha256": "49cdd07037ba99c04e6355a4e2c34feaab81cdb71a9d637dee7ad0b67f0c61b8",
+      "alpha_bounds": [
+        104,
+        63,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/24.png": {
+      "sha256": "7acee13b6b7a65827cd388f4836f166698773e0aeae7619122f217b7ef33e2ba",
+      "rgba_sha256": "63323d27af0748da8d126aa6cf891fd07ee49f45969deb8c5a62280dade87393",
+      "alpha_bounds": [
+        104,
+        70,
+        151,
+        172
+      ]
+    },
+    "frames/damaged/28.png": {
+      "sha256": "781a5da8ea883f84434cb88c03391bcc522d3dc59f1019b7f4e2f9382ebbb4b4",
+      "rgba_sha256": "87f7a9e1b21db8ace4a7b32ea8d30d88f4abfd19f889c0803984155299e704a3",
+      "alpha_bounds": [
+        104,
+        79,
+        151,
+        172
+      ]
+    },
+    "frames/intact/00.png": {
+      "sha256": "e7f79b15c565ee79d1f0115957b3b379c502625cf05d554ed6199787e0938e2f",
+      "rgba_sha256": "000d3778a583b79da6da5c7099a8b58ebf624b1f145b4c078274d77ea668ed61",
+      "alpha_bounds": [
+        104,
+        80,
+        151,
+        172
+      ]
+    },
+    "frames/intact/04.png": {
+      "sha256": "ab4eae62e04c74fb65ebf53a6615f7f50cc58c344c96e139f430ff4da48f4118",
+      "rgba_sha256": "b75f85ec7f2d1ab98cc82ebc42d4a48e47de9333ca7e588e059f732c217c121f",
+      "alpha_bounds": [
+        104,
+        79,
+        151,
+        172
+      ]
+    },
+    "frames/intact/08.png": {
+      "sha256": "a285e432dc9994f3cbdc07e5e7358b799047644235366cedfecf7c8068bcba6a",
+      "rgba_sha256": "d81ba90483f68ef63e2f55ba28fa7b69b119ebbea875e36ae9c229f62e25cb7a",
+      "alpha_bounds": [
+        104,
+        70,
+        151,
+        172
+      ]
+    },
+    "frames/intact/12.png": {
+      "sha256": "908b48d7552e05e7fe6ed25c1006a5fc4aab21c89a1c8513a41dc397753fad4e",
+      "rgba_sha256": "5b74f154463a382b6b99c39a675a7415e7aacd39e573faf12da4a37cba44d90b",
+      "alpha_bounds": [
+        104,
+        63,
+        151,
+        172
+      ]
+    },
+    "frames/intact/16.png": {
+      "sha256": "bc0cba511b230fcd824787df9f6213da23dba929b64d74e36367011192263472",
+      "rgba_sha256": "81a5bda837be8e0d5c222b6a45c45ffb2090f885c6dca3916d93cfdd5cabee4d",
+      "alpha_bounds": [
+        104,
+        64,
+        151,
+        172
+      ]
+    },
+    "frames/intact/20.png": {
+      "sha256": "3f22916f48a96eac00280470b83b31f2aa5fe7597b49a50a764d1bbf1e26887c",
+      "rgba_sha256": "2b695c0f79151d25a46d63f8b08b65ab2fc4a73f39b1e2f181dbfa5a05a3f1f9",
+      "alpha_bounds": [
+        104,
+        63,
+        151,
+        172
+      ]
+    },
+    "frames/intact/24.png": {
+      "sha256": "2e5ccc026f963ee16b088ffdf9c3a83c08d8d2b60ad4d2930d88a0f62f96654b",
+      "rgba_sha256": "cad134f891d93c2adec7c50ee18ef11e86130e15ee3034030fef51611b84b3fc",
+      "alpha_bounds": [
+        104,
+        70,
+        151,
+        172
+      ]
+    },
+    "frames/intact/28.png": {
+      "sha256": "580890cddae31af8b41a8d4f02816bf7819d153564927dc06d4e556b52ed4b32",
+      "rgba_sha256": "0526acf7294b0a9c80b3a41e263734950e0a5ae16a9478c5c422b19ce5fee1ec",
+      "alpha_bounds": [
+        104,
+        79,
+        151,
+        172
+      ]
+    },
+    "heroes/damaged/28.png": {
+      "sha256": "a0300c54c18eec7e80da66ccd8dc8d74f68cb3ce5de28e5f9952366681d45e7a",
+      "rgba_sha256": "c0ea9122ea92f65e09ddc7c129b6f2d5ae8f4b0505a0c5753dbb5a8d9437d233",
+      "alpha_bounds": [
+        279,
+        167,
+        488,
+        579
+      ]
+    },
+    "heroes/intact/28.png": {
+      "sha256": "02f1c78910fd6eaf58483d6705ed5363c8d66234d3d2936a17f903df1cfe7124",
+      "rgba_sha256": "f75c4bdc461e4533d0b118eccff5bae51ca36d34a5bfe9a3bdafb86888de5013",
+      "alpha_bounds": [
+        279,
+        167,
+        488,
+        579
+      ]
+    }
+  },
+  "boards": {
+    "design-review.png": "6c38f3427f4211db9fbe38aeba92af5aef33ee7ba4161157f251e4b746e49c46",
+    "native-directions.png": "dbb10bf4666450614d500caa81a06adf7646f8bb4cd96a63d93ebee0f9c8bcad",
+    "native-ownership.png": "3d0ebc4ddb8bdc9abbc44051c6df63100d28716dbdd3d87bd0a34a75e791d86d",
+    "native-roster-comparison.png": "b39bd470755eda9aff881ba2ea8c07d062755f8226283775412dbbe538399470"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/emplacements/gatewatch-runtime/turret.png": "96957122c419c1758f8d57e84746331cea227c11901f2d1d5d03c505f9450c61",
+    "art/emplacements/gatewatch-runtime/idle.png": "edd45aa1d0cf77338f698e8ef8541296988821186572be6b4e22b8f743ae8df1",
+    "art/core-buildings/generator/idle.png": "1e1c95ad2ef7751892e7ac6b3130c8e52ff89f686b278fd0e8ff634c9b581d63",
+    "art/army-expansion/muster/intact/00.png": "d32233bdcdff5894dcd227d744a2361e39be62953fad4d3c1b2cc7286de70bba"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "eight_distinct_aims_per_state": true,
+    "all_damage_states_differ": true,
+    "mask_only_recoloring": true,
+    "mask_pixel_counts": {
+      "frames/damaged/00.png": 170,
+      "frames/damaged/04.png": 169,
+      "frames/damaged/08.png": 165,
+      "frames/damaged/12.png": 168,
+      "frames/damaged/16.png": 166,
+      "frames/damaged/20.png": 168,
+      "frames/damaged/24.png": 164,
+      "frames/damaged/28.png": 169,
+      "frames/intact/00.png": 208,
+      "frames/intact/04.png": 209,
+      "frames/intact/08.png": 202,
+      "frames/intact/12.png": 205,
+      "frames/intact/16.png": 208,
+      "frames/intact/20.png": 207,
+      "frames/intact/24.png": 203,
+      "frames/intact/28.png": 210
+    },
+    "saved_source_rgba_matches": [
+      "frames/intact/00.png",
+      "frames/intact/08.png",
+      "frames/intact/16.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false,
+  "limitations": [
+    "No in-game evidence or engine palette acceptance",
+    "Ownership boards use illustrative HSV recoloring, not engine PlayerColorShift",
+    "No construction, firing or operating animation; no runtime packing",
+    "No gameplay, balance or release acceptance"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "running": false,
+  "done": 3,
+  "total": 3,
+  "error": null,
+  "outputs": [
+    "muster/intact/00.png",
+    "muster/damaged/00.png",
+    "muster/hero.png"
+  ],
+  "verify": false,
+  "sources": {
+    "muster": "35f0a96f952c469d9d4b82b9a7cd02bfda60b1bda72d78df6680b3f06df81697"
+  },
+  "scripts": {
+    "army_buildings_visuals.py": "b14721fc8d4693ca9287ccc9ac06d783b398bc9ea229ca2cdb34c08cb613a76e",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "blender": "5.3.0"
+}

@@ -1,0 +1,152 @@
+# Army-expansion buildings (owner decisions 2026-12-03): v2 gothic-detail art,
+# values as proposed and approved. Additive; existing actors are unchanged.
+# Muster Hall and Lift Deck produce nothing until the soldier and aircraft
+# categories add buildable units (Infantry / Aircraft, Helicopter queues).
+
+FC.MUSTER:
+	Inherits: ^FCBUILDING
+	Inherits@shape: ^3x2Shape
+	Inherits@PRIMARY: ^PrimaryBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 25
+		Prerequisites: fc.generator, ~fc.hq
+		Description: actor-fc-muster.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 600
+	Tooltip:
+		Name: actor-fc-muster.name
+	Health:
+		HP: 80000
+	Building:
+		Dimensions: 3,3
+		Footprint: xxx xxx ===
+	RallyPoint:
+	Exit:
+		ExitCell: 1,2
+		SpawnOffset: 0,384,0
+		Facing: 512
+	Production:
+		Produces: Infantry, Soldier
+	ProductionBar:
+		ProductionType: Infantry
+	ProvidesPrerequisite@infantry:
+		Prerequisite: fc.infantry
+	Power:
+		Amount: -20
+	RenderSprites:
+		Image: fc-muster
+	WithProductionDoorOverlay:
+		Sequence: build-top
+		RequiresCondition: !build-incomplete
+	Selectable:
+		Bounds: 3072,2800,0,-400
+
+FC.FLAK:
+	Inherits: ^FCBUILDING
+	Inherits@shape: ^1x1Shape
+	Inherits@selection: ^SelectableCombatBuilding
+	Inherits@AUTOTARGET: ^AutoTargetAir
+	Inherits@IDISABLE: ^DisableOnLowPowerOrPowerDown
+	-MustBeDestroyed:
+	-GivesBuildableArea:
+	-AcceptsDeliveredCash:
+	-CommandBarBlacklist:
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 45
+		Prerequisites: fc.generator, ~fc.hq
+		Description: actor-fc-flak.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 700
+	Tooltip:
+		Name: actor-fc-flak.name
+	Health:
+		HP: 35000
+	Building:
+		Dimensions: 1,1
+		Footprint: x
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, Defense
+	Power:
+		Amount: -40
+	RevealsShroud:
+		Range: 7c0
+	Turreted:
+		TurnSpeed: 48
+		InitialFacing: 512
+		RealignDelay: -1
+		RequiresCondition: !build-incomplete
+	BodyOrientation:
+		CameraPitch: 120
+	WithSpriteTurret:
+		RequiresCondition: !build-incomplete
+		Recoils: false
+	WithTurretAttackAnimation:
+		Sequence: recoil
+		DelayRelativeTo: Attack
+		RequiresCondition: !disabled && !build-incomplete
+	# Outer barrel tips of the fixed -55 degree quad mount (1 cell = 1.84 Blender units).
+	Armament:
+		Weapon: FCFlakGun
+		LocalOffset: 400,184,2280, 400,-184,2280
+		MuzzleSequence: muzzle
+	AttackTurreted:
+		PauseOnCondition: disabled || build-incomplete || being-demolished
+	WithMuzzleOverlay:
+	RenderRangeCircle:
+	RenderSprites:
+		Image: fc-flak
+	Selectable:
+		Bounds: 1024,2816,0,-1100
+		DecorationBounds: 1024,2816,0,-1100
+	MapEditorData:
+		Categories: Defense
+
+FC.LIFTDECK:
+	Inherits: ^FCBUILDING
+	Inherits@shape: ^2x2Shape
+	Inherits@PRIMARY: ^PrimaryBuilding
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 35
+		Prerequisites: fc.factory, ~fc.hq
+		Description: actor-fc-liftdeck.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 800
+	Tooltip:
+		Name: actor-fc-liftdeck.name
+	Health:
+		HP: 80000
+	Building:
+		Dimensions: 2,2
+		Footprint: xx xx
+	WithResupplyAnimation:
+		RequiresCondition: !build-incomplete
+	Exit@1:
+		SpawnOffset: 0,0,0
+		ExitCell: 0,0
+		Facing: 896
+	RallyPoint:
+		ForceSetType: Helicopter
+	CommandBarBlacklist:
+		DisableStop: false
+	Production:
+		Produces: Aircraft, Helicopter
+	Reservable:
+	ProductionBar:
+		ProductionType: Aircraft
+	ProvidesPrerequisite@aircraft:
+		Prerequisite: fc.aircraft
+	Power:
+		Amount: -20
+	RenderSprites:
+		Image: fc-liftdeck
+	Selectable:
+		Bounds: 2048,2400,0,-350

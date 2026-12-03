@@ -1,0 +1,7 @@
+# Flak Stack anti-air cannon (air targets only). Existing weapon definitions are unchanged.
+FCFlakGun:
+	Inherits: ^AACannon
+	Burst: 2
+	BurstDelays: 3
+	ReloadDelay: 12
+	Range: 8c0

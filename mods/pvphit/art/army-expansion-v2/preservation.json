@@ -1,0 +1,24 @@
+{
+  "baseline": "mods/pvphit/.work/army-v2-a-20261203/baseline.json",
+  "baseline_sha256": "884c5a7cbbceb5c7560119c4977eb6612c4789a0177749b7debedda5d24fcb36",
+  "baseline_excluded_prefixes": [
+    ".work/",
+    "art/directorate-expansion-runtime/",
+    "tools/expansion_runtime_render.py",
+    "tools/expansion_preservation.py",
+    "tools/pack_expansion_vehicles.py",
+    "docs/army-expansion-asset-plan.md",
+    "docs/army-expansion/",
+    "art/army-expansion-infantry/",
+    "art/source/army-expansion-infantry/",
+    "art/army-expansion-infantry-animation/",
+    "tools/infantry_",
+    "tools/review_infantry_",
+    "art/aircraft/",
+    "art/source/aircraft/",
+    "tools/aircraft_",
+    "tools/review_aircraft"
+  ],
+  "preexisting_files_checked": 6041,
+  "changed": []
+}

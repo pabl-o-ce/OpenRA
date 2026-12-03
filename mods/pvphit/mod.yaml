@@ -101,6 +101,7 @@ Rules:
 	pvphit|rules/presentation-sample.yaml
 	pvphit|rules/presentation.yaml
 	pvphit|rules/emplacement.yaml
+	pvphit|rules/army-buildings.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -124,6 +125,7 @@ Sequences:
 	pvphit|sequences/emplacement.yaml
 	pvphit|sequences/station.yaml
 	pvphit|sequences/slag.yaml
+	pvphit|sequences/army-buildings.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
@@ -210,6 +212,7 @@ FluentMessages:
 	# Listed last: FluentBundle applies later files as overrides, so these replace ra.ftl's mod-title/mod-windowtitle.
 	pvphit|fluent/pvphit.ftl
 	pvphit|fluent/furnace.ftl
+	pvphit|fluent/army-buildings.ftl
 
 AllowUnusedFluentMessagesInExternalPackages: false
 
@@ -225,6 +228,7 @@ Weapons:
 	pvphit|weapons/presentation-sample.yaml
 	pvphit|weapons/presentation.yaml
 	pvphit|weapons/emplacement.yaml
+	pvphit|weapons/army-buildings.yaml
 
 Voices:
 	ra|audio/voices.yaml
