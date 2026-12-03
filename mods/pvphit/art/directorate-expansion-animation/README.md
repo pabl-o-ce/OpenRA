@@ -86,3 +86,6 @@ Known, not fixed here: the recorded `.work/cinder-animation-20261030/baseline.js
 
 The offline Refit Gantry building animation (2026-12-03) is documented in
 [`refit/README.md`](refit/README.md). It also remains outside gameplay.
+
+The offline Induction Laboratory building animation (2026-12-03) is documented
+in [`laboratory/README.md`](laboratory/README.md). It also remains outside gameplay.
