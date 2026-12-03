@@ -83,3 +83,6 @@ The reviewer now rejects a reproduction directory that is, or is inside, the rev
 - `review_cinder_animation.py`: `edf75b2f…` → `aad317cd…`
 
 Known, not fixed here: the recorded `.work/cinder-animation-20261030/baseline.json` no longer matches the current tree (35 files changed by later, documented work, plus this reviewer revision). So a full re-run of this reviewer against that baseline stops with "Preexisting files changed". The guard was verified with `--validate-only`, the recorded reproduction, and an empty temporary baseline.
+
+The offline Refit Gantry building animation (2026-12-03) is documented in
+[`refit/README.md`](refit/README.md). It also remains outside gameplay.
