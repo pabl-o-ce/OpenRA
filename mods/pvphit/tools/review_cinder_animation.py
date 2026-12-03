@@ -223,6 +223,10 @@ def main():
     parser.add_argument('--mcp-verification-dir', type=Path)
     parser.add_argument('--validate-only', action='store_true')
     args = parser.parse_args()
+    # A reproduction inside the reviewed art would compare the export with itself.
+    args.verification_dir = r.isolated_verification(args.verification_dir, args.art)
+    if args.mcp_verification_dir:
+        args.mcp_verification_dir = r.isolated_verification(args.mcp_verification_dir, args.art)
     status, data, frames, checks = validate(args.art, args.verification_dir)
     mcp_frames, mcp_blender = (validate_mcp(args.mcp_verification_dir, status, data)
                                if args.mcp_verification_dir else (None, None))

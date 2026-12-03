@@ -115,3 +115,11 @@ batch does not change release readiness.
 No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../tools/tool-revisions.json)):
 
 - `review_emplacement.py`: `2480fa2a…` → `8a1a545a…`
+
+## Addendum 2026-12-03 — verification isolation
+
+This supersedes the earlier addendum's statement that the directorate reviewer was not changed. The reviewer now rejects a reproduction directory that is, or is inside, the reviewed art directory (`review_emplacement.isolated_verification`). The guard runs before any receipt is read or any file is written. Validation and board composition are unchanged. No artwork, frame, receipt, manifest or gameplay value changed. The `review_scripts` hash recorded in `export-manifest.json` describes the reviewer as it was when the evidence was made. It is linked to the current file through the dated [ledger](../../tools/tool-revisions.json).
+
+- `review_directorate_expansion.py`: `6bc22c56…` → `968e1c7b…`
+
+This reviewer is also listed in the git-ignored `.work/cinder-animation-20261030/baseline.json`. That baseline already differed from the tree in 35 files before this change.

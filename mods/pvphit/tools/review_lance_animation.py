@@ -53,6 +53,10 @@ def main():
     parser.add_argument('--mcp-verification-dir',type=Path)
     parser.add_argument('--validate-only',action='store_true')
     args=parser.parse_args()
+    # A reproduction inside the reviewed art would compare the export with itself.
+    args.verification_dir=r.isolated_verification(args.verification_dir,ART)
+    if args.mcp_verification_dir:
+        args.mcp_verification_dir=r.isolated_verification(args.mcp_verification_dir,ART)
     main_expected={path(layer,f,k) for layer,n in LENGTHS.items() for f in FACINGS for k in range(n)}
     main_expected|={path('impact',0,k) for k in range(8)}
     receipt=json.loads((ART/'render-status.json').read_text())

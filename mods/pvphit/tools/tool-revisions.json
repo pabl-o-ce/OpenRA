@@ -97,6 +97,30 @@
       "reason": "destruction capture waits 5 ticks; later(.2) previously truncated to 0 ticks (lab behaviour change; rerun recorded in docs/validation/station/README.md)",
       "render_outputs_affected": false,
       "lab_behaviour_changed": true
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/review_cinder_animation.py",
+      "from": "edf75b2f62873e1c847ff784e457ca9b6075af478b7f3621a256491ee14ebd25",
+      "to": "aad317cd183f183ca2e76acbdfad27058969cbe536d1655cf0e5cdfdbde6c945",
+      "reason": "rejects a --verification-dir/--mcp-verification-dir at or inside art/directorate-expansion-animation/cinder (or --art) via review_emplacement.isolated_verification (guard only; validation and board composition unchanged)",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/review_lance_animation.py",
+      "from": "2323fef92987d14ca1798dbf00402e52943b6196389b07cada39995cc0452af5",
+      "to": "2abc7afdf6785146a506f63e7679e7936d80b3af65eb5d53772d05bb37a3bb4b",
+      "reason": "rejects a --verification-dir/--mcp-verification-dir at or inside art/directorate-expansion-animation/lance via review_emplacement.isolated_verification (guard only; validation and board composition unchanged)",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/review_directorate_expansion.py",
+      "from": "6bc22c56bf5654e94c1d6798c9c4931788a4313bef3d3f1740cf27c2a8ff819b",
+      "to": "968e1c7b6c7d762ead415ec0b904c2c7283e248eba4d92e688a67dd4bfbdb7e0",
+      "reason": "rejects a --verification-dir at or inside art/directorate-expansion via review_emplacement.isolated_verification (guard only; validation and board composition unchanged)",
+      "render_outputs_affected": false
     }
   ]
 }

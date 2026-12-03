@@ -75,3 +75,11 @@ No in-game verification is claimed.
 **Addendum 2026-11-10:** the native-size Cinder GIFs were reviewed and accepted by
 the project owner as an offline animation candidate. This covers the look of the
 animation only, not gameplay integration, balance or in-game behavior.
+
+## Addendum 2026-12-03 — verification isolation
+
+The reviewer now rejects a reproduction directory that is, or is inside, the reviewed art directory (`review_emplacement.isolated_verification`). The guard runs before any receipt is read or any file is written. Validation and board composition are unchanged. No artwork, frame, receipt, manifest or gameplay value changed. The `review_scripts` hash recorded in `export-manifest.json` describes the reviewer as it was when the evidence was made. It is linked to the current file through the dated [ledger](../../tools/tool-revisions.json). Both `--verification-dir` and `--mcp-verification-dir` are checked against `--art`.
+
+- `review_cinder_animation.py`: `edf75b2f…` → `aad317cd…`
+
+Known, not fixed here: the recorded `.work/cinder-animation-20261030/baseline.json` no longer matches the current tree (35 files changed by later, documented work, plus this reviewer revision). So a full re-run of this reviewer against that baseline stops with "Preexisting files changed". The guard was verified with `--validate-only`, the recorded reproduction, and an empty temporary baseline.

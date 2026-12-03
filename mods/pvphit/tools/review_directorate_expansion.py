@@ -27,6 +27,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--verification-dir',type=Path,required=True)
     args = parser.parse_args()
+    # Checked before anything is read or written: the boards below rewrite ART.
+    args.verification_dir = r.isolated_verification(args.verification_dir, ART)
     receipt = json.loads((ART/'render-status.json').read_text())
     expected = {f'{name}/hero.png' for name in NAMES}
     expected |= {f'{name}/intact/{f:02d}.png' for name in ('cinder','lance') for f in range(0,32,4)}
