@@ -1,4 +1,11 @@
-"""Retain a completed native battlefield presentation tour without altering its captures."""
+"""Retain a completed native battlefield presentation tour without altering its captures.
+
+Every input is checked before the new output directory is created. Inputs from
+the run directory: checks.json, game.log, review.mkv, replay-metadata.txt, the
+eleven capture PNGs and the support map fixture. yaml.log is hand-made, not
+written by review_battlefield.py: save the output of
+`OpenRA.Utility.dll pvphit --check-yaml` as <run>/yaml.log before collecting.
+"""
 import argparse
 import json
 from pathlib import Path
@@ -7,6 +14,11 @@ import subprocess
 
 from review_battlefield import MOD, ROOT, MAP
 from pack_slag import sha
+
+def require(*paths):
+    """Fail before creating output: a partial evidence directory blocks reruns."""
+    missing=[str(p) for p in paths if not Path(p).is_file()]
+    if missing:raise ValueError('Missing collector inputs: '+', '.join(missing))
 
 
 def main():
@@ -32,6 +44,8 @@ def main():
     original_actors = (MOD/'maps/pressure-station-nine/map.yaml').read_text().split('Actors:')[1].split('\nRules:')[0]
     if original_actors not in (fixture/'map.yaml').read_text():
         raise ValueError('Original battlefield actor block changed')
+    require(run/'review.mkv', run/'replay-metadata.txt', run/'yaml.log', fixture/'map.yaml',
+            *(run/(c['name']+'.png') for c in checks['captures']))
     output.mkdir(parents=True, exist_ok=False)
     for capture in checks['captures']:
         name = capture['name']+'.png'

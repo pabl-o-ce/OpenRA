@@ -131,3 +131,12 @@ It does not establish in-game layering, engine ownership colors, combat behavior
 balance, hardware accessibility, or human art approval. Existing Step 7 NO-GO
 status, failed environment evidence, and the unapplied fixture patch remain
 unchanged. No publication or deployment is included.
+
+## Addendum 2026-12-03 — tool hardening
+
+verify renders now require an explicit output outside this directory, and `review_emplacement.py` rejects a `--verification-dir` at or inside it. `--validate-only --verification-dir .work/gatewatch-reproduction` still reproduces frames 00/08/16.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `emplacement_visuals.py`: `601a5e45…` → `43519f9b…`
+- `review_emplacement.py`: `2480fa2a…` → `8a1a545a…`

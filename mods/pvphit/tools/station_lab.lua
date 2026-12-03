@@ -7,9 +7,11 @@ local function check(ok, message)
     if not ok then failed=true; FatalError('STATION FAILED: '..message); return end
     print('STATION PASSED: '..message)
 end
-local function later(seconds, action)
-    Trigger.AfterDelay(DateTime.Seconds(seconds),function() if not failed then action() end end)
+-- DateTime.Seconds takes whole seconds; fractional delays truncate to 0 ticks.
+local function laterTicks(ticks, action)
+    Trigger.AfterDelay(ticks,function() if not failed then action() end end)
 end
+local function later(seconds, action) laterTicks(DateTime.Seconds(seconds),action) end
 local function capture(name) print('STATION CAPTURE: '..name) end
 local function begin(name)
     phase=name; phaseTick=DateTime.GameTime
@@ -32,7 +34,7 @@ local function finish()
                 later(2,function()
                     local redCash,blueCash=p.Cash,blue.Cash
                     North.Kill(); South.Kill()
-                    later(.2,function() capture('destruction') end)
+                    laterTicks(5,function() capture('destruction') end) -- 0.2 s at 25 ticks/s
                     later(7,function()
                         check(North.IsDead and South.IsDead,'both income stations can be destroyed')
                         check(p.Cash==redCash and blue.Cash==blueCash,'destroyed stations stop income')

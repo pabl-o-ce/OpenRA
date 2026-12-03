@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import tempfile
 
+import provenance
 from review_emplacement import rgba, sha
 from pack_emplacement import metadata
 
@@ -29,7 +30,8 @@ def main():
     if sha(MOD/approved['source'])!=approved['source_sha256'] or receipt['source_sha256']!=approved['source_sha256']:
         raise ValueError('Approved source changed')
     for name,digest in approved['scripts'].items():
-        if sha(MOD/name)!=digest:raise ValueError('Review dependency changed: '+name)
+        # Recorded hashes stay as reviewed; later tool edits pass only via tools/tool-revisions.json.
+        if not provenance.accepted(name,digest):raise ValueError('Review dependency changed: '+name)
     frames={};pixels={};records={}
     for layer,state in (('idle','intact'),('damaged-idle','damaged')):
         frames[layer]=[REVIEW/f'frames/{state}/{i:02d}.png' for i in range(4)]

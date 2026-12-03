@@ -132,3 +132,13 @@ art approval, final listening, hardware accessibility, multiplayer determinism, 
 balance. Step 7 remains NO-GO; its original environment failure and unapplied
 congestion-fixture patch are unchanged. No release version, account/result contract,
 packaging, publication, deployment, or sibling-repository work is included.
+
+## Addendum 2026-12-03 — tool hardening
+
+verify and samples renders now require an explicit output outside this directory. `pack_emplacement.py` decodes every packed cell (including `--validate-only` against the committed sheets) and compares it with its source frame: alpha exactly, RGB wherever alpha is non-zero. ImageMagick `montage` zeroes RGB beneath fully transparent pixels, which is invisible; all 333 committed cells pass. `frames/` is gitignored, so a clean clone cannot run the packer, even `--validate-only`; it now stops with an explicit message. The committed sheets stay authoritative.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `emplacement_animation.py`: `4b2809fb…` → `b8a9a93c…`
+- `emplacement_visuals.py`: `601a5e45…` → `43519f9b…`
+- `pack_emplacement.py`: `e2cf3b63…` → `39e3240c…`

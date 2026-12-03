@@ -7,6 +7,8 @@ import shutil
 import struct
 import subprocess
 
+import provenance
+
 MOD = Path(__file__).resolve().parents[1]
 REVIEW = MOD / 'art/resources/slag-review'
 OUT = MOD / 'art/resources/slag-runtime'
@@ -53,13 +55,16 @@ def validate():
     manifest = json.loads((REVIEW / 'export-manifest.json').read_text())
     source = MOD / 'art/source/resources/slag-layout.json'
     checks = [(source, manifest['source_sha256']),
-              (MOD / 'tools/slag_visuals.py', manifest['renderer_sha256']),
               (MOD / 'art/effects/slag.png', manifest['original_sheet_sha256']),
               (REVIEW / 'slag.png', manifest['sheet_sha256'])]
-    checks += [(MOD / 'tools' / p, digest) for p, digest in manifest['helpers'].items()]
     for path, digest in checks:
         if sha(path) != digest:
             raise ValueError(f'Review input changed: {path}')
+    # Tools recorded at review time pass only unchanged or via tools/tool-revisions.json.
+    tools = [('slag_visuals.py', manifest['renderer_sha256']), *manifest['helpers'].items()]
+    for name, digest in tools:
+        if not provenance.accepted(name, digest):
+            raise ValueError(f'Review input changed: {MOD / "tools" / name}')
     if manifest['contract'] != {'frame_size': [24, 24], 'frames': 12, 'scale': 1, 'offset': [0, 0]}:
         raise ValueError('Review contract changed')
     if (REVIEW / 'slag.yaml').read_text() != 'FrameSize: 24,24\nFrameAmount: 12\n':

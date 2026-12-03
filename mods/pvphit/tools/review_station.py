@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import tempfile
+import provenance
 import review_emplacement as r
 
 MOD=r.MOD
@@ -19,29 +20,42 @@ def main():
     receipt=json.loads((ART/'review-status.json').read_text())
     expected={f'frames/{state}/{f:02d}.png' for state in ('intact','damaged') for f in range(4)}
     expected|={f'heroes/{state}/00.png' for state in ('intact','damaged')}
-    assert not receipt['running'] and not receipt['error'] and receipt['done']==receipt['total']==10
-    assert set(receipt['outputs'])==expected
-    assert receipt['source_sha256']==r.sha(SOURCE)
-    assert receipt['script_sha256']==r.sha(MOD/'tools/station_visuals.py')
+    # Explicit checks: this script rewrites the approval manifest read by
+    # pack_station.py, so validation must not disappear under python -O.
+    if receipt['running'] or receipt['error'] or not receipt['done']==receipt['total']==10:
+        raise ValueError('Review batch incomplete')
+    if set(receipt['outputs'])!=expected:
+        raise ValueError('Unexpected render receipt')
+    if receipt['source_sha256']!=r.sha(SOURCE):
+        raise ValueError('Source changed since rendering')
+    if not provenance.accepted('station_visuals.py',receipt['script_sha256']):
+        raise ValueError('Renderer changed since rendering')
     decoded={};frames={}
     for name in sorted(expected):
         data,bounds=r.rgba(ART/name,768 if name.startswith('heroes') else 256)
         decoded[name]=data
         frames[name]={'sha256':r.sha(ART/name),'rgba_sha256':hashlib.sha256(data).hexdigest(),'alpha_bounds':bounds}
     for state in ('intact','damaged'):
-        assert len({decoded[f'frames/{state}/{f:02d}.png'] for f in range(4)})==4,'Frozen cooling loop'
+        if len({decoded[f'frames/{state}/{f:02d}.png'] for f in range(4)})!=4:
+            raise ValueError('Frozen cooling loop: '+state)
     for f in range(4):
-        assert decoded[f'frames/intact/{f:02d}.png']!=decoded[f'frames/damaged/{f:02d}.png'],'Missing damage state'
+        if decoded[f'frames/intact/{f:02d}.png']==decoded[f'frames/damaged/{f:02d}.png']:
+            raise ValueError(f'Missing damage state: {f:02d}')
     masks={name:r.recolor(data,r.COLORS['red'])[1] for name,data in decoded.items() if name.startswith('frames')}
     matches=[]
     if args.verification_dir:
-        verify=json.loads((args.verification_dir/'verify-status.json').read_text())
-        assert not verify['running'] and not verify['error'] and verify['done']==verify['total']==2
-        assert all(verify[k]==receipt[k] for k in ('source_sha256','script_sha256'))
+        verification=r.isolated_verification(args.verification_dir,ART)
+        verify=json.loads((verification/'verify-status.json').read_text())
+        if verify['running'] or verify['error'] or not verify['done']==verify['total']==2:
+            raise ValueError('Reproduction batch incomplete')
+        if verify['source_sha256']!=receipt['source_sha256'] or not provenance.same_tool(
+                'station_visuals.py',verify['script_sha256'],receipt['script_sha256']):
+            raise ValueError('Reproduction source/script differs')
         for state in ('intact','damaged'):
             name=f'frames/{state}/00.png'
-            data,_=r.rgba(args.verification_dir/name,256)
-            assert data==decoded[name],name
+            data,_=r.rgba(verification/name,256)
+            if data!=decoded[name]:
+                raise ValueError('Saved-source RGBA mismatch: '+name)
             matches.append(name)
     with tempfile.TemporaryDirectory(prefix='fc-station-review-') as tmp:
         tmp=Path(tmp)

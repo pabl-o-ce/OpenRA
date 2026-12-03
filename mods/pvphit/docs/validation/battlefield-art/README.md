@@ -97,3 +97,12 @@ two visual questions above, then finish the outstanding Step 7 gates. The
 original environment failure and proposed unapplied correction are untouched.
 **Step 7 remains incomplete; the slice is not release-ready.** No commit,
 publication, deployment, version change or external contact occurred.
+
+## Addendum 2026-12-03 — tool hardening
+
+`collect_battlefield_review.py` validates every input before creating output and documents that `yaml.log` is hand-saved `--check-yaml` output placed in the run directory.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `collect_battlefield_review.py`: `7ca0fda5…` → `ae383989…`
+- `check_slag.py`: `1391473e…` → `32f3c687…`

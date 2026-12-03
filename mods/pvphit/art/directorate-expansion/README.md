@@ -107,3 +107,11 @@ roles and provisional balance values, focused packing, engine sprite checks and
 isolated in-game tests. Native ownership and combined battlefield readability
 must then be checked in the engine. Step 7 remains incomplete; this offline
 batch does not change release readiness.
+
+## Addendum 2026-12-03 — tool hardening
+
+`review_emplacement.py`, recorded under `review_scripts` here and in the Cinder/Lance animation manifests, gained an isolated-verification guard for the Gatewatch review; the shared board helpers used here are unchanged. Those recorded hashes are not enforced. The directorate/Cinder/Lance reviewers were not changed.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../tools/tool-revisions.json)):
+
+- `review_emplacement.py`: `2480fa2a…` → `8a1a545a…`

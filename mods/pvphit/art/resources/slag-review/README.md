@@ -71,3 +71,12 @@ actual harvesting/delivery, ownership-color separation, and unchanged deposits
 and resolved resource rules. Offline previews do not establish in-game visual
 acceptance, hardware/accessibility acceptance, balance, or release readiness.
 The existing Step 7 failure evidence and unapplied correction remain unchanged.
+
+## Addendum 2026-12-03 — tool hardening
+
+`review_emplacement.py` (a recorded helper here) gained an isolated-verification guard; its board helpers are unchanged. `pack_slag.py` accepts the recorded helper/renderer hashes through the ledger.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `review_emplacement.py`: `2480fa2a…` → `8a1a545a…`
+- `pack_slag.py`: `b832a1ab…` → `73786fcf…`

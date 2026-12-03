@@ -1,0 +1,102 @@
+{
+  "purpose": "Dated tool revisions made after evidence was recorded. Recorded receipts and manifests are never rewritten; tools/provenance.py accepts a recorded hash only if these entries chain it to the current file.",
+  "revisions": [
+    {
+      "date": "2026-12-03",
+      "file": "tools/station_visuals.py",
+      "from": "81fd7f45e998df17c30f1ec3f9d7c6446784ead8aabdb11645cbe059c7815165",
+      "to": "714705923666bf4c1eb21d026d321f4906998c96423b93a8a843f3b7fd260904",
+      "reason": "verify renders require an explicit output outside art/stations/pressure-meter (guard only; review/samples render code unchanged)",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/emplacement_visuals.py",
+      "from": "601a5e45327266e0a2ecf69c2dbd7f17e5ba605a044d23f09a8d9b74323ba946",
+      "to": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e",
+      "reason": "adds isolated_output(); verify renders require an explicit output outside art/emplacements/gatewatch-sentry (guard only; render code unchanged)",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/emplacement_animation.py",
+      "from": "4b2809fb295431a3b181ae13819b9675fbed0786d4798ddc9263e0459e6e9953",
+      "to": "b8a9a93c71fcbbeb842055cccc0b86c286180333b56d0a70122e0c66328d3842",
+      "reason": "verify/samples renders require an explicit output outside art/emplacements/gatewatch-runtime (guard only; sprites render code unchanged)",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/review_station.py",
+      "from": "e985ad34c2bc3a705364ce0f5a81cb8e65c1213aca749f8f18f09a7cedb1da46",
+      "to": "01e6eaf19cea41750357b0ad362698478c4e7b7853f1f733c29d57bd54b990fa",
+      "reason": "bare asserts replaced with ValueError; rejects a --verification-dir inside the art dir; accepts tool hashes via this ledger",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/review_emplacement.py",
+      "from": "2480fa2a8d6252be5a2c1d8cbe59116dc0720834b2d1f4e8ebc3094321121f1b",
+      "to": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+      "reason": "rejects a --verification-dir inside the art dir; accepts renderer hashes via this ledger; shared helpers unchanged",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/pack_station.py",
+      "from": "7b4543255dc55333fefa26ba04e2fc256fb515df43993ef4c7001f78c09365be",
+      "to": "647f1b04f6921c4874b5f92681f665e66a2640829b32e7cbd53927f66916f6bf",
+      "reason": "accepts review dependency hashes via this ledger; packing unchanged",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/pack_slag.py",
+      "from": "b832a1abc0131bd97115bd81bf3e8d025f9ab97f0bb55c4f7662fda0acffddc6",
+      "to": "73786fcf5a8dab75fbdb4bc4ff874c35f6913575567645c82a3b28828106fc51",
+      "reason": "accepts renderer/helper hashes via this ledger; validation and copy unchanged",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/pack_emplacement.py",
+      "from": "e2cf3b630d3feddc2e8471fbc9c064a7583b13c8bf7f4c42216772500bb8150a",
+      "to": "39e3240ccb718d8308afc5bc28e84ec9dd6b4201e54e44e2bd7d2fc421410b2d",
+      "reason": "decodes packed cells against source frames (alpha exact, RGB where alpha>0); clear error without the ignored frames/ dir; accepts renderer hashes via this ledger",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/collect_battlefield_review.py",
+      "from": "7ca0fda56211b26b3cce500afc68542c062aacac9114575546ee1805dfa6976a",
+      "to": "ae383989efa7c41e5f6e3f2e56e7ac80e2bee4111e35274e9e3a111b77652122",
+      "reason": "validates every input before creating output; documents the hand-made yaml.log",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/collect_slag_evidence.py",
+      "from": "0bbc2b213f6c5fe7421e8affa952446cbc3cd9bd43bed0de6abe9e21d4d8c4b0",
+      "to": "18e72f93790e2e6e75e151136a309dac1b984559dfb0d9cca609c40ff9a5ff43",
+      "reason": "checks --baseline-display completion; validates inputs before creating output; documents hand-made inputs",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/check_slag.py",
+      "from": "1391473e049989545fb23140dc3b8067edffe55479504c692a6aa3bb6fa7e4ee",
+      "to": "32f3c6875bd1ee3558af0efc89ad30569266a3f3d781489cd1250cd9a56cd2c2",
+      "reason": "documents that --kind display makes no in-game assertions (comments/help only; generated Lua unchanged)",
+      "render_outputs_affected": false
+    },
+    {
+      "date": "2026-12-03",
+      "file": "tools/station_lab.lua",
+      "from": "38147d19fad79bc3eba5c673c7cf285cee3f447f30ba1c7960b8782f52c37756",
+      "to": "ed73bac326a2f983e24d4a028e684af3844b758c4ab5cb83dc2634c3dc758321",
+      "reason": "destruction capture waits 5 ticks; later(.2) previously truncated to 0 ticks (lab behaviour change; rerun recorded in docs/validation/station/README.md)",
+      "render_outputs_affected": false,
+      "lab_behaviour_changed": true
+    }
+  ]
+}

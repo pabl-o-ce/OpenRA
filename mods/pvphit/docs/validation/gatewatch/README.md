@@ -76,3 +76,13 @@ Step 7 remains incomplete and the slice is not release-ready.
 See the [runtime source and reproduction instructions](../../../art/emplacements/gatewatch-runtime/README.md).
 The [preservation record](preservation.json) checks preexisting files against the
 baseline captured before this integration batch.
+
+## Addendum 2026-12-03 — tool hardening
+
+See the [runtime addendum](../../../art/emplacements/gatewatch-runtime/README.md). `collect_gatewatch_evidence.py` (not hash-recorded) now validates all inputs, including the systems and control checks, before creating output.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `emplacement_animation.py`: `4b2809fb…` → `b8a9a93c…`
+- `emplacement_visuals.py`: `601a5e45…` → `43519f9b…`
+- `pack_emplacement.py`: `e2cf3b63…` → `39e3240c…`

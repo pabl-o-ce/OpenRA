@@ -127,3 +127,12 @@ chain was updated to match: review manifest `renderer_sha256` (`681c1370…`), r
 manifest `review_manifest_sha256` (`b30c13ec…`) and `checks.json`
 `runtime_manifest_sha256` (`30c739ee…`). `pack_slag.py --validate-only` passes.
 
+## Addendum 2026-12-03 — tool hardening
+
+`collect_slag_evidence.py` now also requires the `--baseline-display` run to have completed (the recorded `slag-display-baseline-20261029` run did) and validates every input before creating output. `check_slag.py` documents that `--kind display` makes no in-game assertions; its pixels are asserted by `verify_strip()`. The generated lab Lua is unchanged.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `collect_slag_evidence.py`: `0bbc2b21…` → `18e72f93…`
+- `check_slag.py`: `1391473e…` → `32f3c687…`
+- `pack_slag.py`: `b832a1ab…` → `73786fcf…`

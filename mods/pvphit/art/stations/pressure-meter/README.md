@@ -78,3 +78,14 @@ selection, capture by the surviving scout, income timing, and unchanged resolved
 gameplay rules; see the runtime pipeline above. No new unit, map, mechanic,
 capture animation, or construction behavior was introduced.
 Step 7 acceptance and its retained environment failure remain unchanged.
+
+## Addendum 2026-12-03 — tool hardening
+
+`station_visuals.py` verify renders now require an explicit output outside this directory, and `review_station.py` rejects a `--verification-dir` at or inside it and raises explicit errors instead of `assert`. The recorded reproduction was already isolated (`.work/station-source-final-reproduction`).
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `station_visuals.py`: `81fd7f45…` → `71470592…`
+- `review_station.py`: `e985ad34…` → `01e6eaf1…`
+- `emplacement_visuals.py`: `601a5e45…` → `43519f9b…`
+- `review_emplacement.py`: `2480fa2a…` → `8a1a545a…`

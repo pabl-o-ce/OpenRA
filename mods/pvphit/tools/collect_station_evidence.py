@@ -1,4 +1,11 @@
-"""Save a completed private station run into a new evidence directory."""
+"""Save a completed private station run into a new evidence directory.
+
+Every input is checked before the new output directory is created. Besides the
+run directory it reads hand-made inputs: .work/station-regression-systems-lab.log
+(systems lab run) and .work/station-integration/ with yaml.log and sprites.log
+(saved outputs of `OpenRA.Utility.dll pvphit --check-yaml` / `--check-missing-sprites`)
+and FC.FACILITY/FC.SCOUT -before/-after.yaml resolved-rule dumps.
+"""
 from pathlib import Path
 import argparse
 import datetime
@@ -10,6 +17,14 @@ from review_emplacement import sha
 
 MOD=Path(__file__).resolve().parents[1]
 ROOT=MOD.parents[1]
+INTEGRATION=('yaml.log','sprites.log','FC.FACILITY-before.yaml','FC.FACILITY-after.yaml',
+             'FC.SCOUT-before.yaml','FC.SCOUT-after.yaml')
+
+
+def require(*paths):
+    """Fail before creating output: a partial evidence directory blocks reruns."""
+    missing=[str(p) for p in paths if not Path(p).is_file()]
+    if missing:raise ValueError('Missing collector inputs: '+', '.join(missing))
 
 
 def main():
@@ -18,22 +33,27 @@ def main():
     parser.add_argument('--output',type=Path,default=MOD/'docs/validation/station')
     args=parser.parse_args()
     run=args.run.resolve();out=args.output.resolve()
+    require(run/'checks.json',run/'game.log',MOD/'.work/station-regression-systems-lab.log')
     checks=json.loads((run/'checks.json').read_text());log=(run/'game.log').read_text()
     systems=(MOD/'.work/station-regression-systems-lab.log').read_text()
     if not checks.get('complete') or 'STATION PASSED: suite complete' not in log or 'FAILED:' in log:
         raise ValueError('Station suite did not pass')
     if 'FURNACE CHECK PASSED: systems suite complete' not in systems or 'FAILED:' in systems:
         raise ValueError('Systems regression did not pass')
+    source_fixture=run/'support/maps/pvphit/{DEV_VERSION}/foundry-station-lab'
+    require(run/'review.mkv',*(run/(item['name']+'.png') for item in checks['captures']),
+            *(MOD/'.work/station-integration'/name for name in INTEGRATION),source_fixture/'map.yaml')
+    integration=MOD/'.work/station-integration'
+    for name in ('FC.FACILITY','FC.SCOUT'):
+        if (integration/(name+'-before.yaml')).read_bytes()!=(integration/(name+'-after.yaml')).read_bytes():
+            raise ValueError('Runtime rule changed: '+name)
     out.mkdir(parents=True,exist_ok=False)
     times={item['name']:item['wall_seconds'] for item in checks['captures']}
     for name in times:shutil.copy2(run/(name+'.png'),out/(name+'.png'))
     (out/'station-checks.log').write_text('\n'.join(l for l in log.splitlines() if 'STATION' in l)+'\n')
     (out/'systems-checks.log').write_text('\n'.join(l for l in systems.splitlines() if 'FURNACE CHECK' in l or 'Power:' in l)+'\n')
-    for name in ('yaml.log','sprites.log','FC.FACILITY-before.yaml','FC.FACILITY-after.yaml','FC.SCOUT-before.yaml','FC.SCOUT-after.yaml'):
+    for name in INTEGRATION:
         shutil.copy2(MOD/'.work/station-integration'/name,out/name)
-    for name in ('FC.FACILITY','FC.SCOUT'):
-        if (out/(name+'-before.yaml')).read_bytes()!=(out/(name+'-after.yaml')).read_bytes():
-            raise ValueError('Runtime rule changed: '+name)
     for name,event,before,duration in [('capture-transfer','blue-recaptured',7,10),
                                        ('damaged-operation','captured-damaged',0,1.5)]:
         subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',str(max(0,times[event]-before)),
@@ -53,7 +73,6 @@ def main():
                             '-annotate','+0+5',label,str(panel)],check=True)
         subprocess.run(['magick','montage',*map(str,panels),'-background','#252c2d',
                         '-tile','2x2','-geometry','+8+8',str(out/'native-state-review.png')],check=True)
-    source_fixture=run/'support/maps/pvphit/{DEV_VERSION}/foundry-station-lab'
     shutil.copytree(source_fixture,out/'fixture')
     for name in ('check_station.py','station_lab.lua','pack_station.py'):
         shutil.copy2(MOD/'tools'/name,out/name)

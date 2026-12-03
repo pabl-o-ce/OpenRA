@@ -1,4 +1,13 @@
-"""Validate slag lab evidence and retain native captures, rule comparisons and provenance."""
+"""Validate slag lab evidence and retain native captures, rule comparisons and provenance.
+
+Every input is checked before the new output directory is created. --integration
+is a hand-assembled directory: yaml.log and sprites.log (saved outputs of
+`OpenRA.Utility.dll pvphit --check-yaml` / `--check-missing-sprites`), resolved
+World/Player/FC.HAULER/FC.PROCESSOR -before/-after.yaml dumps, baseline.json and
+map-preservation.json. --systems-log is a saved systems-lab log.
+The display runs (check_slag.py --kind display) make no in-game assertions;
+their density pixels are asserted here by verify_strip().
+"""
 import argparse
 import json
 from pathlib import Path
@@ -81,7 +90,8 @@ def main():
     parser.add_argument('--output', type=Path, default=MOD / 'docs/validation/slag')
     args = parser.parse_args()
     validate()
-    for run in (args.baseline, args.candidate, args.display):
+    # Every run, including the original-art display baseline, must have completed.
+    for run in (args.baseline, args.candidate, args.display, args.baseline_display):
         checks = json.loads((run / 'checks.json').read_text())
         log = (run / 'game.log').read_text()
         if not checks['complete'] or 'SLAG PASSED: suite complete' not in log or any(s in log for s in ('FAILED:', 'Fatal Lua Error', 'Out of sync')):
@@ -117,6 +127,17 @@ def main():
     rendered = verify_strip(args.display / 'density-and-ash.png', OUT / 'slag.png')
     original_rendered = verify_strip(args.baseline_display / 'density-and-ash.png', MOD / 'art/effects/slag.png')
     output = args.output
+    # Check every copied input before creating output: a partial directory blocks reruns.
+    needed = [run / (c['name'] + '.png') for run in (args.baseline, args.candidate, args.display)
+              for c in json.loads((run / 'checks.json').read_text())['captures']]
+    needed += [args.candidate / 'review.mkv', *(p / 'review.mkv' for p in (args.baseline, args.display))]
+    needed += [args.integration / n for n in ('yaml.log', 'sprites.log', 'map-preservation.json')]
+    needed += [args.integration / f'{n}-{s}.yaml' for n in ('World', 'Player', 'FC.HAULER', 'FC.PROCESSOR')
+               for s in ('before', 'after')]
+    needed += [run / 'concrete-ownership.png' for run in (args.display, args.baseline_display)]
+    missing = [str(p) for p in needed if not p.is_file()]
+    if missing:
+        raise ValueError('Missing collector inputs: ' + ', '.join(missing))
     output.mkdir(parents=True, exist_ok=False)
     for run, prefix in ((args.baseline, 'baseline'), (args.candidate, 'candidate'), (args.display, 'display')):
         for capture in json.loads((run / 'checks.json').read_text())['captures']:

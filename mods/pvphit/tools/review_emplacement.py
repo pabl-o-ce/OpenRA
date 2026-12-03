@@ -1,7 +1,8 @@
 """Validate and compose Gatewatch offline review boards. Never packs runtime art.
 
 Uses Python standard library and ImageMagick. Run after emplacement_visuals review.
---verification-dir compares fresh saved-source renders against the main export.
+--verification-dir compares fresh saved-source renders against the main export; it must
+be an isolated reproduction directory outside the reviewed art directory.
 """
 from pathlib import Path
 import argparse
@@ -12,6 +13,8 @@ import struct
 import subprocess
 import tempfile
 import zlib
+
+import provenance
 
 MOD = Path(__file__).resolve().parents[1]
 ART = MOD / 'art/emplacements/gatewatch-sentry'
@@ -28,6 +31,13 @@ def run(*args):
 
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def isolated_verification(path, art):
+    """Reject a reproduction directory that is (or is inside) the reviewed art."""
+    if not provenance.isolated(path, art):
+        raise ValueError(f'Verification directory must be outside {art}: {Path(path).resolve()}')
+    return Path(path)
 
 
 def rgba(path, size):
@@ -101,7 +111,7 @@ def validate(verification):
         raise ValueError('Review batch incomplete')
     if status['source_sha256'] != sha(SOURCE):
         raise ValueError('Source changed since rendering')
-    if status['script_sha256'] != sha(MOD / 'tools/emplacement_visuals.py'):
+    if not provenance.accepted('emplacement_visuals.py', status['script_sha256']):
         raise ValueError('Renderer changed since rendering')
     expected = {f'frames/{s}/{f:02d}.png' for s in ('intact', 'damaged') for f in FACINGS}
     expected |= {f'heroes/{s}/28.png' for s in ('intact', 'damaged')}
@@ -124,10 +134,12 @@ def validate(verification):
             raise ValueError(f'Duplicate aiming directions: {state}')
     matches = []
     if verification:
+        verification = isolated_verification(verification, ART)
         receipt = json.loads((verification / 'verify-status.json').read_text())
         if receipt.get('running') or receipt.get('error') or receipt.get('done') != 3:
             raise ValueError('Reproduction batch incomplete')
-        if any(receipt[k] != status[k] for k in ('source_sha256', 'script_sha256')):
+        if receipt['source_sha256'] != status['source_sha256'] or not provenance.same_tool(
+                'emplacement_visuals.py', receipt['script_sha256'], status['script_sha256']):
             raise ValueError('Reproduction source/script differs')
         for f in (0, 8, 16):
             name = f'frames/intact/{f:02d}.png'

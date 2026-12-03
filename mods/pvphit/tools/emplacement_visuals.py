@@ -241,17 +241,33 @@ def pose(facing, damaged=False, presentation=False):
                     o.data.materials[i] = mats['review']
 
 
+def isolated_output(mode, output, art, guarded=('verify',)):
+    """Return the render directory; guarded modes need an isolated one.
+
+    A reproduction written into the reviewed art directory would overwrite the
+    reviewed frames, and a reviewer pointed there would compare them to themselves.
+    """
+    if mode not in guarded:
+        return Path(output) if output else art
+    if not output:
+        raise ValueError(f'{mode} renders need an explicit output directory outside {art}')
+    path, reviewed = Path(output).resolve(), Path(art).resolve()
+    if path == reviewed or reviewed in path.parents:
+        raise ValueError(f'{mode} output must be outside the reviewed art directory: {path}')
+    return path
+
+
 def start_render(mode='samples', output=None):
     """Sequential timer batch: samples=3 intact views, review=16 states + 2 heroes.
 
-    output may select an isolated reproduction directory. No packed runtime files.
+    verify requires an isolated reproduction directory outside OUT. No packed runtime files.
     """
     ready()
     if SCENE is None:
         raise RuntimeError('Build or load the saved source first')
     if mode not in ('samples', 'review', 'verify'):
         raise ValueError(mode)
-    output = Path(output) if output else OUT
+    output = isolated_output(mode, output, OUT)
     # Check the destination before marking this module busy. A bad path must not
     # leave a phantom render blocking the next attempt.
     output.mkdir(parents=True, exist_ok=True)

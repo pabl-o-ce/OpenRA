@@ -200,7 +200,7 @@ def start_render(mode='samples',output=None):
     m.ready()
     if m.SCENE is None:raise RuntimeError('Load the source first')
     if mode not in ('samples','review','verify'):raise ValueError(mode)
-    out=Path(output) if output else OUT
+    out=m.isolated_output(mode,output,OUT)
     jobs=[(damage,frame,False) for damage in (False,True)
           for frame in (range(4) if mode=='review' else (0,))]
     if mode=='review':jobs += [(damage,0,True) for damage in (False,True)]

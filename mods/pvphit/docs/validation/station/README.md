@@ -81,3 +81,14 @@ Use the [runtime workflow](../../../art/stations/pressure-meter-runtime/README.m
 to reproduce the pack and private lab. `fixture/` retains the exact test map and
 Lua script; the Python/Lua files beside this document are provenance snapshots.
 Run the working tools from `mods/pvphit/tools/`, using new tags and unused displays.
+
+## Addendum 2026-12-03 — tool hardening
+
+`station_lab.lua` called `later(.2, …)`; `DateTime.Seconds` takes an integer, so the destruction marker fired after 0 ticks. It now uses `laterTicks(5, …)` (0.2 s at 25 ticks/s). No assertion, rule or value changed.
+
+The lab was rerun as `.work/station-ticks-20261203` on display :111 at this working tree: `STATION PASSED: suite complete`, 28 PASSED lines, no FAILED/Lua/exception lines; its fixture `station.lua` is byte-identical to the new tool. Raw log sha256 `1ad3cd07b07cfdc132d31607c69d41fa4a51b7ef0ac675fe1467d6014e82fdcf`, recording `e9793f25641fb95b04f44c908e787f81d1bb60b3bb0576bf423c60f0cf21470b`. Its destruction capture shows a later explosion stage than the retained `destruction.png`. The wall-clock capture times (2.026 s vs 2.030 s after `captured-restored`) cannot resolve 0.2 s, because the runner polls the log. The run is recorded here only: `checks.json`, `fixture/` and the captures above remain the record of the 2026-10-28 run. `pack_station.py` accepts recorded review-tool hashes through the ledger.
+
+No artwork, frame, sheet, sequence, rule, map or recorded receipt/manifest changed. Hashes recorded here describe the tools as they were when the evidence was made; validators accept them only through the dated ledger. Revised tools ([ledger](../../../tools/tool-revisions.json)):
+
+- `station_lab.lua`: `38147d19…` → `ed73bac3…`
+- `pack_station.py`: `7b454325…` → `647f1b04…`

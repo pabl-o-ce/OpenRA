@@ -107,7 +107,7 @@ def start_render(mode='samples', output=None):
         raise RuntimeError('Busy or no source loaded')
     if mode not in ('samples','sprites','verify'):
         raise ValueError(mode)
-    output = Path(output) if output else OUT
+    output = m.isolated_output(mode,output,OUT,('verify','samples'))
     output.mkdir(parents=True,exist_ok=True)
     if mode == 'sprites':
         jobs = [(layer,f,step) for layer,(facings,length) in LAYERS.items()

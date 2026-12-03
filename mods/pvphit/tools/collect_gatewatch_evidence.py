@@ -1,4 +1,10 @@
-"""Retain selected local Gatewatch captures and checks; never copies support profiles."""
+"""Retain selected local Gatewatch captures and checks; never copies support profiles.
+
+Every input is checked before the new output directory is created. Besides the
+run directory, it reads .work/gatewatch-yaml.log and .work/gatewatch-sprites.log
+(hand-saved outputs of `OpenRA.Utility.dll pvphit --check-yaml` and
+`--check-missing-sprites`) and .work/gatewatch-regression-systems-lab.log.
+"""
 from pathlib import Path
 import argparse
 import datetime
@@ -13,6 +19,12 @@ MOD=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
+def require(*paths):
+    """Fail before creating output: a partial evidence directory blocks reruns."""
+    missing=[str(p) for p in paths if not Path(p).is_file()]
+    if missing:raise ValueError('Missing collector inputs: '+', '.join(missing))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('run',type=Path)
@@ -25,8 +37,22 @@ def main():
     if not checks.get('complete') or 'GATEWATCH PASSED: suite complete' not in log or 'GATEWATCH FAILED:' in log:
         raise ValueError('Only a successful run may supply final captures')
     out=args.output.resolve()
-    out.mkdir(parents=True,exist_ok=False)
     timing={r['name']:r['wall_seconds'] for r in checks['captures']}
+    fixture=run/'support/maps/pvphit/{DEV_VERSION}/foundry-gatewatch-lab'
+    systems=MOD/'.work/gatewatch-regression-systems-lab.log'
+    require(run/'review.mkv',*(run/(name+'.png') for name in timing),
+            *(fixture/name for name in ('map.yaml','map.bin','gatewatch.lua')),
+            MOD/'.work/gatewatch-yaml.log',MOD/'.work/gatewatch-sprites.log',systems)
+    system_lines=[l for l in systems.read_text().splitlines() if 'FURNACE CHECK' in l or 'Power:' in l]
+    if not any('systems suite complete' in l for l in system_lines):
+        raise ValueError('Systems regression lab did not complete')
+    if checks.get('controls'):
+        required=('repair UI spends credits','repair cancellation stops healing and charges',
+                  'resumed paid repair reaches full health','manual power-off prevents firing',
+                  'manual power-on restores consumption and firing')
+        if not all('GATEWATCH PASSED: '+message in log for message in required):
+            raise ValueError('Control checks are incomplete')
+    out.mkdir(parents=True,exist_ok=False)
     for name in timing:
         shutil.copy2(run/(name+'.png'),out/(name+'.png'))
     lines=[l for l in log.splitlines() if 'GATEWATCH' in l]
@@ -35,11 +61,6 @@ def main():
            ('intact-firing',timing['intact-firing']-4,4),
            ('damaged-firing',timing['damaged-firing']-4,4)]
     if checks.get('controls'):
-        required=('repair UI spends credits','repair cancellation stops healing and charges',
-                  'resumed paid repair reaches full health','manual power-off prevents firing',
-                  'manual power-on restores consumption and firing')
-        if not all('GATEWATCH PASSED: '+message in log for message in required):
-            raise ValueError('Control checks are incomplete')
         clips += [(name,timing[name]-4,4) for name in ('repair-active','manual-power-off','manual-power-on')]
     for name,seconds,duration in clips:
         # Crop native game pixels without scaling. The window, display and camera
@@ -57,13 +78,8 @@ def main():
             prior.append({'tag':tag,'raw_log_sha256':sha(path)})
     for name,source in [('yaml.log','gatewatch-yaml.log'),('sprites.log','gatewatch-sprites.log')]:
         shutil.copy2(MOD/'.work'/source,out/name)
-    systems=MOD/'.work/gatewatch-regression-systems-lab.log'
-    system_lines=[l for l in systems.read_text().splitlines() if 'FURNACE CHECK' in l or 'Power:' in l]
-    if not any('systems suite complete' in l for l in system_lines):
-        raise ValueError('Systems regression lab did not complete')
     (out/'systems-checks.log').write_text('\n'.join(system_lines)+'\n')
     runtime=MOD/'art/emplacements/gatewatch-runtime'
-    fixture=run/'support/maps/pvphit/{DEV_VERSION}/foundry-gatewatch-lab'
     snapshot=out/'fixture';snapshot.mkdir()
     for name in ('map.yaml','map.bin','gatewatch.lua'):
         shutil.copy2(fixture/name,snapshot/name)

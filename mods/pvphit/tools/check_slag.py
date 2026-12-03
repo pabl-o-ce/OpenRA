@@ -1,4 +1,9 @@
-"""Isolated native slag display/harvesting labs; use --replay for identical-seed comparison."""
+"""Isolated native slag display/harvesting labs; use --replay for identical-seed comparison.
+
+--kind display only stages captures: its "SLAG PASSED: suite complete" is printed on a
+timer and makes no in-game assertions. Its density pixels are asserted afterwards by
+collect_slag_evidence.verify_strip(); a display run alone is not a pass.
+"""
 import argparse
 import ctypes
 import datetime
@@ -101,6 +106,7 @@ def fixture(path, kind):
                 for col, owner in enumerate(('Tester', 'Blue', 'Yellow', 'Purple')):
                     actors.append(f'\tSample{offset}_{row}_{col}: fc.{asset}\n\t\tOwner: {owner}\n'
                                   f'\t\tLocation: {12+col*8},{16+row*4+offset}\n\t\tFacing: 384\n')
+        # Capture staging only: no assertions; pixels are verified by collect_slag_evidence.py.
         script = '''WorldLoaded = function()
     local function view(y) Camera.Position = Map.CenterOfCell(CPos.New(24,y)) end
     view(21)
@@ -149,7 +155,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--tag', default=datetime.datetime.now().strftime('%Y%m%d-%H%M%S'))
     parser.add_argument('--display', default=':140')
-    parser.add_argument('--kind', choices=('display', 'functional'), default='functional')
+    parser.add_argument('--kind', choices=('display', 'functional'), default='functional',
+                        help='display: captures only, no in-game assertions (see collect_slag_evidence.py)')
     parser.add_argument('--seconds', type=int, default=150)
     parser.add_argument('--replay', type=Path)
     parser.add_argument('--fixture', type=Path, help='Exact retained fixture required with --replay')
