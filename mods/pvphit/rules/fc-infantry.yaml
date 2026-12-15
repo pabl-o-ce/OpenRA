@@ -72,7 +72,7 @@ FC.BREACHER:
 	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
 	Buildable:
 		BuildPaletteOrder: 20
-		Prerequisites: ~fc.infantry, fc.factory
+		Prerequisites: ~fc.infantry, fc.factory, fc.lab
 		Description: actor-fc-breacher.description
 	Valued:
 		Cost: 400

@@ -185,6 +185,21 @@ local function movement(units, nextStep)
     end)
 end
 
+-- Coil Breacher Lab gate (owner 2026-12-15). Player.Build ignores prerequisites, so the gate is checked
+-- on the tech tree (fc.lab missing, then provided by a spawned Laboratory) and in the rules by check_infantry.py.
+local function labGate(nextStep)
+    check(not p.HasPrerequisites({ "fc.lab" }), "no fc.lab before the Induction Laboratory exists")
+    -- A second generator covers the Laboratory's power draw, so production speed is unchanged.
+    Actor.Create("fc.generator", true, { Owner = p, Location = CPos.New(18, 36) })
+    Actor.Create("fc.lab", true, { Owner = p, Location = CPos.New(18, 40) })
+    Trigger.AfterDelay(2, function()
+        if failed then return end
+        check(p.HasPrerequisites({ "fc.infantry", "fc.factory", "fc.lab" }),
+            "with Muster Hall, Factory and Laboratory the Breacher prerequisites are met")
+        nextStep()
+    end)
+end
+
 WorldLoaded = function()
     p = Player.GetPlayer("Tester")
     blue = Player.GetPlayer("Blue")
@@ -195,6 +210,7 @@ WorldLoaded = function()
     later(6, function()
         look(14, 42)
         produce("fc.trooper", function(t)
+          labGate(function()
             produce("fc.breacher", function(b)
                 produce("fc.engineer", function(e)
                     capture("produced")
@@ -213,6 +229,7 @@ WorldLoaded = function()
                     end)
                 end)
             end)
+          end)
         end)
     end)
 end

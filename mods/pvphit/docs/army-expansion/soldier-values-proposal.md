@@ -28,11 +28,12 @@ Red Alert's `^Soldier` (selection, crushing, death sounds, production queue) wit
 | Speed | **50** (RA rifleman: 54) | **46** | **50** |
 | Sight | 5c0 | 5c0 | 4c0 |
 | Weapon | `FCWardenCarbine` | `FCCoilLauncher` | none |
-| Prerequisites | `~fc.infantry` (Muster Hall) | `~fc.infantry`, `fc.factory` | `~fc.infantry` |
+| Prerequisites | `~fc.infantry` (Muster Hall) | `~fc.infantry`, `fc.factory`, `fc.lab` (2026-12-15) | `~fc.infantry` |
 | Build order | 10 | 20 | 30 |
 | Voice set | `FurnaceTrooper` | `FurnaceBreacher` | `FurnaceEngineer` |
 
 The Breacher is gated behind the factory so anti-vehicle infantry comes once vehicle tech exists.
+Owner 2026-12-15: it also requires the Induction Laboratory (`fc.lab`), as the buildings brief suggested.
 Build time follows cost, the engine default; no `BuildDuration` override.
 
 ## Weapons

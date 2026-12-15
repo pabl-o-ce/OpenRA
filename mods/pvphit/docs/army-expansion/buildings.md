@@ -17,7 +17,7 @@ are already expansion candidates.
 | `FC.LIFTDECK` | Lift Deck | Builds aircraft, aircraft land on it, rearms (`Reservable`, rearm) | **New** |
 | `FC.FLAK` | Flak Stack | Anti-air defense emplacement (turret, air-only targeting) | **New** |
 | `FC.REFIT` | Refit Gantry | Vehicle and aircraft repair | **In game** 2026-12-15 (v2 art) |
-| `FC.LAB` | Induction Laboratory | Advanced tech, provides `fc.lab` (required by the Anvil) | **In game** 2026-12-15 (v2 art) |
+| `FC.LAB` | Induction Laboratory | Advanced tech, provides `fc.lab` (required by the Anvil and the Coil Breacher) | **In game** 2026-12-15 (v2 art) |
 
 ## Visual rules (inherited)
 

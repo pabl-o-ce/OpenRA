@@ -121,6 +121,9 @@ def main():
     args = parser.parse_args()
     work = MOD/'.work'/('infantry-lab-'+args.tag); work.mkdir(parents=True, exist_ok=False)
     utility_checks(work)
+    breacher = (MOD/'rules/fc-infantry.yaml').read_text().split('FC.BREACHER:', 1)[1].split('\n\n', 1)[0]
+    if '\t\tPrerequisites: ~fc.infantry, fc.factory, fc.lab\n' not in breacher:
+        raise RuntimeError('FC.BREACHER must require ~fc.infantry, fc.factory and fc.lab (owner 2026-12-15)')
     support = work/'support'; maps = support/'maps/pvphit/{DEV_VERSION}'
     fixture(maps/'infantry-lab')
     (support/'Content').symlink_to(MOD/'.work/support/Content')

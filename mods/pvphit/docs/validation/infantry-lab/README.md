@@ -27,3 +27,9 @@ Checked by eye in the screenshots:
   `furnace-player` for both, and run `c` shows them in the owner's colour.
 
 Not covered: human balance judgement, listening to the voices, multiplayer sync.
+
+## Coil Breacher requires the Laboratory (2026-12-15)
+`FC.BREACHER` prerequisites are now `~fc.infantry, fc.factory, fc.lab` (owner decision). `check_infantry.py`
+refuses to run unless the rules say so, and the lab adds two tech-tree checks (no `fc.lab` before the
+Induction Laboratory; all three prerequisites met once it stands). `Player.Build` ignores prerequisites,
+so the gate is not checked as a refused build. `check_infantry.py --tag breacher-lab-20261215`: 44/44 pass.

@@ -8,4 +8,4 @@ actor-fc-lab =
     .name = Induction Laboratory
     .description =
         Advanced induction research.
-        Required for the Anvil Gunship.
+        Required for the Anvil Gunship and the Coil Breacher.
