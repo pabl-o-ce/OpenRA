@@ -61,3 +61,18 @@ and `fc.lab`.
 Phase C landed (`rules/directorate-buildings.yaml`, v2 art). The Skimmer and Anvil now repair at
 `fc.refit`, and the Anvil requires `~fc.aircraft, fc.lab`. The Lab itself needs Factory + Lift
 Deck + HQ (owner 2026-12-15). Evidence: `docs/validation/directorate-buildings/`.
+
+## Lift Barge (owner ACCEPTED 2026-12-15)
+| | FC.BARGE |
+|---|---|
+| cost | 1200 |
+| HP / armor | 16000, Light |
+| speed / turn | 112 / 16 |
+| cargo | Infantry, MaxWeight 5 (5 soldiers) |
+| weapon | twin chin guns = `FCSkimmerGun` (900, range 4c0) |
+| prerequisites | `~fc.aircraft` |
+| repair | `fc.refit` |
+
+Ramp: no engine code. The `ramp-open` body (last unload step) shows while the Barge is landed with
+soldiers aboard or boarding; otherwise the closed body. Evidence: `docs/validation/aircraft-gameplay/`.
+

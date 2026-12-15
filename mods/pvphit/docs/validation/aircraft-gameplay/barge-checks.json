@@ -1,0 +1,163 @@
+{
+  "complete": true,
+  "passed": [
+    "with the Lift Deck but no Laboratory: fc.aircraft yes, fc.lab no",
+    "Aircraft queue accepts fc.skimmer",
+    "Aircraft queue produces one fc.skimmer",
+    "fc.skimmer costs exactly 1000",
+    "rules cost: Refit Gantry 1000, Induction Laboratory 1500",
+    "Building queue accepts fc.refit with Factory and HQ",
+    "fc.refit production debits exactly 1000 (got 1000)",
+    "no fc.lab before the Laboratory exists",
+    "the Induction Laboratory provides fc.lab",
+    "Aircraft queue accepts fc.anvil",
+    "Aircraft queue produces one fc.anvil",
+    "fc.anvil costs exactly 1800",
+    "Aircraft queue accepts fc.barge",
+    "Aircraft queue produces one fc.barge",
+    "fc.barge costs exactly 1200",
+    "fc.skimmer light hit is 900 (got 900)",
+    "fc.skimmer heavy hit is 225 (got 225)",
+    "fc.skimmer range test starts out of range (7168)",
+    "fc.skimmer closes to range before the first hit (distance 4080 <= 4096)",
+    "fc.anvil light hit is 6000 (got 6000)",
+    "fc.anvil heavy hit is 9200 (got 9200)",
+    "fc.anvil range test starts out of range (8192)",
+    "fc.anvil closes to range before the first hit (distance 5600 <= 5632)",
+    "fc.barge light hit is 900 (got 900)",
+    "fc.barge heavy hit is 225 (got 225)",
+    "fc.barge range test starts out of range (7168)",
+    "fc.barge closes to range before the first hit (distance 4027 <= 4096)",
+    "fc.skimmer dies to flak on hit 12 (expected 12, odd amounts 0)",
+    "fc.skimmer death leaves fc.skimmer.husk",
+    "fc.anvil dies to flak on hit 20 (expected 20, odd amounts 0)",
+    "fc.anvil death leaves fc.anvil.husk",
+    "fc.skimmer is killed by one Flak Stack within 15 s",
+    "fc.barge dies to flak on hit 18 (expected 18, odd amounts 0)",
+    "fc.barge death leaves fc.barge.husk",
+    "fc.anvil is killed by one Flak Stack within 15 s",
+    "fc.barge is killed by one Flak Stack within 15 s",
+    "fc.barge carries 5 troopers and refuses the sixth (aboard 5, outside 1)",
+    "fc.barge unloads all 5 at the drop point (aboard 0, near 5)",
+    "fc.skimmer repairs to full in 5 steps of 1000 (got 5, odd 0)",
+    "fc.anvil repairs to full in 9 steps of 1000 (got 9, odd 0)",
+    "fc.barge repairs to full in 5 steps of 1000 (got 5, odd 0)",
+    "fc.tank (K-6) repairs to full in 10 steps of 1000 (got 10, odd 0)",
+    "suite complete"
+  ],
+  "notes": [
+    "fc.skimmer first hit from 4080 (range 4096)",
+    "fc.anvil first hit from 5600 (range 5632)",
+    "fc.barge first hit from 4027 (range 4096)",
+    "fc.skimmer flak kill took 78 ticks after the first hit",
+    "fc.anvil flak kill took 138 ticks after the first hit",
+    "fc.barge flak kill took 123 ticks after the first hit",
+    "barge-empty-landed: altitude 0, aboard 0",
+    "barge-loaded-landed: altitude 0, aboard 5",
+    "barge-loaded-flying: altitude 1280, aboard 5",
+    "barge-unloading-1: altitude 1280, aboard 5",
+    "barge-unloading-2: altitude 178, aboard 5",
+    "barge-unloading-3: altitude 0, aboard 0",
+    "barge-unloading-4: altitude 0, aboard 0",
+    "barge-unloading-5: altitude 1102, aboard 0",
+    "barge-unloading-6: altitude 1280, aboard 0",
+    "barge-unloaded: altitude 1280, aboard 0",
+    "fc.skimmer repair took 32 ticks from the first step",
+    "fc.anvil repair took 64 ticks from the first step",
+    "fc.barge repair took 32 ticks from the first step",
+    "fc.tank (K-6) repair took 72 ticks from the first step"
+  ],
+  "captures": [
+    {
+      "name": "laboratory",
+      "wall_seconds": 58.636
+    },
+    {
+      "name": "produced",
+      "wall_seconds": 136.7
+    },
+    {
+      "name": "fc.skimmer-firing",
+      "wall_seconds": 141.648
+    },
+    {
+      "name": "fc.anvil-firing",
+      "wall_seconds": 162.819
+    },
+    {
+      "name": "fc.barge-firing",
+      "wall_seconds": 183.788
+    },
+    {
+      "name": "fc.skimmer-under-flak",
+      "wall_seconds": 200.956
+    },
+    {
+      "name": "fc.skimmer-husk",
+      "wall_seconds": 203.504
+    },
+    {
+      "name": "fc.anvil-under-flak",
+      "wall_seconds": 208.46
+    },
+    {
+      "name": "fc.anvil-husk",
+      "wall_seconds": 213.22
+    },
+    {
+      "name": "fc.barge-under-flak",
+      "wall_seconds": 217.964
+    },
+    {
+      "name": "fc.barge-husk",
+      "wall_seconds": 222.308
+    },
+    {
+      "name": "barge-empty-landed",
+      "wall_seconds": 227.232
+    },
+    {
+      "name": "barge-loaded-landed",
+      "wall_seconds": 246.177
+    },
+    {
+      "name": "barge-loaded-flying",
+      "wall_seconds": 250.326
+    },
+    {
+      "name": "barge-unloading-1",
+      "wall_seconds": 253.26
+    },
+    {
+      "name": "barge-unloading-2",
+      "wall_seconds": 254.189
+    },
+    {
+      "name": "barge-unloading-3",
+      "wall_seconds": 255.322
+    },
+    {
+      "name": "barge-unloading-4",
+      "wall_seconds": 256.251
+    },
+    {
+      "name": "barge-unloading-5",
+      "wall_seconds": 257.182
+    },
+    {
+      "name": "barge-unloading-6",
+      "wall_seconds": 258.311
+    },
+    {
+      "name": "barge-unloaded",
+      "wall_seconds": 276.266
+    },
+    {
+      "name": "refit-repairing",
+      "wall_seconds": 279.201
+    }
+  ],
+  "values": "docs/army-expansion/aircraft-values-proposal.md (owner accepted 2026-12-03)",
+  "support_buildings_checked": true,
+  "scope": "Private Linux Xvfb lab; live rules; dummy targets only; no human balance run"
+}

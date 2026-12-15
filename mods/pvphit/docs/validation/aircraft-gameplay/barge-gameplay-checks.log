@@ -1,0 +1,112 @@
+Platform is Linux (X64)
+Engine version is {DEV_VERSION}
+Runtime: .NET CLR 6.0.36
+Using SDL 2 with OpenGL (Modern) renderer
+Desktop resolution: 1280x1000
+Using resolution: 1280x1000
+Using window scale 1.00
+OpenGL renderer: llvmpipe (LLVM 23.1.5, 256 bits)
+OpenGL version: 4.6 (Core Profile) Mesa 26.3.1-arch1.3
+Using default sound device
+Internal mods:
+	cnc ({DEV_VERSION})
+	pvphit-content ({DEV_VERSION})
+	cnc-content ({DEV_VERSION})
+	ra-content ({DEV_VERSION})
+	ts-content ({DEV_VERSION})
+	ra ({DEV_VERSION})
+	d2k-content ({DEV_VERSION})
+	pvphit ({DEV_VERSION})
+	all ({DEV_VERSION})
+	d2k ({DEV_VERSION})
+	ts ({DEV_VERSION})
+External mods:
+Loading mod: pvphit
+PvPHit outcome emitter disabled: PVPHIT_MATCH_ID is not set to a UUID
+[2026-12-15T11:35:58] Game started.
+Lua debug: AIRLAB PASSED: with the Lift Deck but no Laboratory: fc.aircraft yes, fc.lab no
+Lua debug: AIRLAB PASSED: Aircraft queue accepts fc.skimmer
+Lua debug: AIRLAB PASSED: Aircraft queue produces one fc.skimmer
+Lua debug: AIRLAB PASSED: fc.skimmer costs exactly 1000
+Lua debug: AIRLAB PASSED: rules cost: Refit Gantry 1000, Induction Laboratory 1500
+Lua debug: AIRLAB PASSED: Building queue accepts fc.refit with Factory and HQ
+Lua debug: AIRLAB PASSED: fc.refit production debits exactly 1000 (got 1000)
+Lua debug: AIRLAB PASSED: no fc.lab before the Laboratory exists
+Lua debug: AIRLAB PASSED: the Induction Laboratory provides fc.lab
+Lua debug: AIRLAB CAPTURE: laboratory
+Lua debug: AIRLAB PASSED: Aircraft queue accepts fc.anvil
+Lua debug: AIRLAB PASSED: Aircraft queue produces one fc.anvil
+Lua debug: AIRLAB PASSED: fc.anvil costs exactly 1800
+Lua debug: AIRLAB PASSED: Aircraft queue accepts fc.barge
+Lua debug: AIRLAB PASSED: Aircraft queue produces one fc.barge
+Lua debug: AIRLAB PASSED: fc.barge costs exactly 1200
+Lua debug: AIRLAB CAPTURE: produced
+Lua debug: AIRLAB PASSED: fc.skimmer light hit is 900 (got 900)
+Lua debug: AIRLAB CAPTURE: fc.skimmer-firing
+Lua debug: AIRLAB PASSED: fc.skimmer heavy hit is 225 (got 225)
+Lua debug: AIRLAB PASSED: fc.skimmer range test starts out of range (7168)
+Lua debug: AIRLAB PASSED: fc.skimmer closes to range before the first hit (distance 4080 <= 4096)
+Lua debug: AIRLAB NOTE: fc.skimmer first hit from 4080 (range 4096)
+Lua debug: AIRLAB PASSED: fc.anvil light hit is 6000 (got 6000)
+Lua debug: AIRLAB CAPTURE: fc.anvil-firing
+Lua debug: AIRLAB PASSED: fc.anvil heavy hit is 9200 (got 9200)
+Lua debug: AIRLAB PASSED: fc.anvil range test starts out of range (8192)
+Lua debug: AIRLAB PASSED: fc.anvil closes to range before the first hit (distance 5600 <= 5632)
+Lua debug: AIRLAB NOTE: fc.anvil first hit from 5600 (range 5632)
+Lua debug: AIRLAB PASSED: fc.barge light hit is 900 (got 900)
+Lua debug: AIRLAB CAPTURE: fc.barge-firing
+Lua debug: AIRLAB PASSED: fc.barge heavy hit is 225 (got 225)
+Lua debug: AIRLAB PASSED: fc.barge range test starts out of range (7168)
+Lua debug: AIRLAB PASSED: fc.barge closes to range before the first hit (distance 4027 <= 4096)
+Lua debug: AIRLAB NOTE: fc.barge first hit from 4027 (range 4096)
+Lua debug: AIRLAB CAPTURE: fc.skimmer-under-flak
+Lua debug: AIRLAB PASSED: fc.skimmer dies to flak on hit 12 (expected 12, odd amounts 0)
+Lua debug: AIRLAB NOTE: fc.skimmer flak kill took 78 ticks after the first hit
+Lua debug: AIRLAB PASSED: fc.skimmer death leaves fc.skimmer.husk
+Lua debug: AIRLAB CAPTURE: fc.skimmer-husk
+Lua debug: AIRLAB CAPTURE: fc.anvil-under-flak
+Lua debug: AIRLAB PASSED: fc.anvil dies to flak on hit 20 (expected 20, odd amounts 0)
+Lua debug: AIRLAB NOTE: fc.anvil flak kill took 138 ticks after the first hit
+Lua debug: AIRLAB PASSED: fc.anvil death leaves fc.anvil.husk
+Lua debug: AIRLAB CAPTURE: fc.anvil-husk
+Lua debug: AIRLAB PASSED: fc.skimmer is killed by one Flak Stack within 15 s
+Lua debug: AIRLAB CAPTURE: fc.barge-under-flak
+Lua debug: AIRLAB PASSED: fc.barge dies to flak on hit 18 (expected 18, odd amounts 0)
+Lua debug: AIRLAB NOTE: fc.barge flak kill took 123 ticks after the first hit
+Lua debug: AIRLAB PASSED: fc.barge death leaves fc.barge.husk
+Lua debug: AIRLAB CAPTURE: fc.barge-husk
+Lua debug: AIRLAB PASSED: fc.anvil is killed by one Flak Stack within 15 s
+Lua debug: AIRLAB NOTE: barge-empty-landed: altitude 0, aboard 0
+Lua debug: AIRLAB CAPTURE: barge-empty-landed
+Lua debug: AIRLAB PASSED: fc.barge is killed by one Flak Stack within 15 s
+Lua debug: AIRLAB PASSED: fc.barge carries 5 troopers and refuses the sixth (aboard 5, outside 1)
+Lua debug: AIRLAB NOTE: barge-loaded-landed: altitude 0, aboard 5
+Lua debug: AIRLAB CAPTURE: barge-loaded-landed
+Lua debug: AIRLAB NOTE: barge-loaded-flying: altitude 1280, aboard 5
+Lua debug: AIRLAB CAPTURE: barge-loaded-flying
+Lua debug: AIRLAB NOTE: barge-unloading-1: altitude 1280, aboard 5
+Lua debug: AIRLAB CAPTURE: barge-unloading-1
+Lua debug: AIRLAB NOTE: barge-unloading-2: altitude 178, aboard 5
+Lua debug: AIRLAB CAPTURE: barge-unloading-2
+Lua debug: AIRLAB NOTE: barge-unloading-3: altitude 0, aboard 0
+Lua debug: AIRLAB CAPTURE: barge-unloading-3
+Lua debug: AIRLAB NOTE: barge-unloading-4: altitude 0, aboard 0
+Lua debug: AIRLAB CAPTURE: barge-unloading-4
+Lua debug: AIRLAB NOTE: barge-unloading-5: altitude 1102, aboard 0
+Lua debug: AIRLAB CAPTURE: barge-unloading-5
+Lua debug: AIRLAB NOTE: barge-unloading-6: altitude 1280, aboard 0
+Lua debug: AIRLAB CAPTURE: barge-unloading-6
+Lua debug: AIRLAB PASSED: fc.barge unloads all 5 at the drop point (aboard 0, near 5)
+Lua debug: AIRLAB NOTE: barge-unloaded: altitude 1280, aboard 0
+Lua debug: AIRLAB CAPTURE: barge-unloaded
+Lua debug: AIRLAB CAPTURE: refit-repairing
+Lua debug: AIRLAB PASSED: fc.skimmer repairs to full in 5 steps of 1000 (got 5, odd 0)
+Lua debug: AIRLAB NOTE: fc.skimmer repair took 32 ticks from the first step
+Lua debug: AIRLAB PASSED: fc.anvil repairs to full in 9 steps of 1000 (got 9, odd 0)
+Lua debug: AIRLAB NOTE: fc.anvil repair took 64 ticks from the first step
+Lua debug: AIRLAB PASSED: fc.barge repairs to full in 5 steps of 1000 (got 5, odd 0)
+Lua debug: AIRLAB NOTE: fc.barge repair took 32 ticks from the first step
+Lua debug: AIRLAB INPUT: move,628,488 click,1 wait,0.3 move,748,488 wait,0.3 click,3 move,950,700
+Lua debug: AIRLAB PASSED: fc.tank (K-6) repairs to full in 10 steps of 1000 (got 10, odd 0)
+Lua debug: AIRLAB NOTE: fc.tank (K-6) repair took 72 ticks from the first step
+Lua debug: AIRLAB PASSED: suite complete

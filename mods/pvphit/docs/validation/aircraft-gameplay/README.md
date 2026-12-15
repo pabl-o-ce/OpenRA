@@ -43,3 +43,22 @@ approved).
 - Husks reuse the idle body with slow rotors and RA's helicopter fall/explosion.
 - No AI build or usage rules.
 - The Barge is still to come.
+
+## Lift Barge (2026-12-15)
+FC.BARGE uses the owner-accepted values (2026-12-15, `docs/army-expansion/aircraft-values-proposal.md`):
+1200, 16000 HP Light, speed 112, carries 5 soldiers, `~fc.aircraft`, repairs at the Refit Gantry,
+twin chin guns = `FCSkimmerGun`. Sheets: `tools/pack_aircraft.py pack --only barge`
+(Skimmer/Anvil sheets validated unchanged). Fan and gun offsets are the receipt's proposals.
+
+`tools/check_aircraft_gameplay.py --tag barge3-20261215`: all 43 checks pass (`barge-gameplay-checks.log`).
+- Production 1200; one hit 900 Light / 225 Heavy; first hit at 4074 ≤ 4096.
+- Flak: dies on hit 18, 123 ticks after the first; leaves `fc.barge.husk`.
+- Cargo: landed, 6 Line Troopers try to board, 5 fit and 1 stays out. It flies to a drop point,
+  lands and unloads all 5 there.
+- Repair at the Refit Gantry: 5 steps of 1000, 32 ticks.
+- Ramp (no engine code): the `ramp-open` body shows while landed with soldiers aboard or boarding
+  (`barge-ramp-closed-vs-open.png`: empty vs loaded, both at altitude 0). Unloading is quick
+  (all 5 out within about 1 s), so the open ramp shows mostly while waiting to load or loaded on
+  the ground.
+- Captures: `fc.barge-firing.png` (flash at the chin guns, fans on the wings),
+  `barge-empty-landed.png`, `barge-loaded-landed.png`, `barge-unloading-3.png`.

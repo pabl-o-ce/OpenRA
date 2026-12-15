@@ -1,4 +1,4 @@
-# Draft Skimmer and Anvil Gunship: owner-accepted provisional values (2026-12-03),
+# Draft Skimmer, Anvil Gunship and Lift Barge: owner-accepted values (2026-12-03; Barge 2026-12-15),
 # docs/army-expansion/aircraft-values-proposal.md. Offsets lab-verified (docs/validation/aircraft-lab).
 # Unlimited ammo (the Lift Deck cannot rearm). Aircraft repair at the Refit Gantry (fc.refit) and
 # the Anvil requires the Induction Laboratory (fc.lab); both in rules/directorate-buildings.yaml.
@@ -199,4 +199,132 @@ FC.ANVIL.HUSK:
 		Sequence: slow-rotor
 	RenderSprites:
 		Image: fc-anvil
+		PlayerPalette: furnace-player
+
+# Lift Barge: owner-accepted values (2026-12-15), docs/army-expansion/aircraft-values-proposal.md.
+# Fan and gun offsets are the receipt's proposals (art/aircraft-animation/barge/render-status.json).
+# Ramp: no engine code. The ramp-open body (last unload step) shows while landed with soldiers
+# aboard or boarding; otherwise the closed idle body.
+FC.BARGE:
+	Inherits: ^Helicopter
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Inherits@CARGOPIPS: ^CargoPips
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	-EjectOnDeath:
+	Buildable:
+		Queue: Aircraft
+		BuildAtProductionType: Helicopter
+		BuildPaletteOrder: 30
+		Prerequisites: ~fc.aircraft
+		Description: actor-fc-barge.description
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: actor-fc-barge.name
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	Health:
+		HP: 16000
+	Armor:
+		Type: Light
+	RevealsShroud:
+		Range: 7c0
+		Type: GroundPosition
+	Aircraft:
+		Speed: 112
+		TurnSpeed: 16
+		AltitudeVelocity: 0c58
+	Cargo:
+		Types: Infantry
+		MaxWeight: 5
+		AfterUnloadDelay: 40
+		LoadingCondition: loading
+		LoadedCondition: loaded
+	WithFacingSpriteBody:
+		RequiresCondition: airborne || (!loaded && !loading)
+	WithFacingSpriteBody@RAMP:
+		Name: ramp
+		Sequence: ramp-open
+		RequiresCondition: !airborne && (loaded || loading)
+	Armament:
+		Weapon: FCSkimmerGun
+		LocalOffset: 1621,0,154
+		MuzzleSequence: muzzle
+	WithMuzzleOverlay:
+	AttackAircraft:
+		FacingTolerance: 32
+		AttackType: Hover
+		PersistentTargeting: false
+		OpportunityFire: False
+	WithIdleOverlay@ROTOR_FL:
+		Offset: -128,615,801
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_FL_GROUND:
+		Offset: -128,615,801
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_FR:
+		Offset: -128,-615,801
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_FR_GROUND:
+		Offset: -128,-615,801
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_RL:
+		Offset: -269,1141,801
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_RL_GROUND:
+		Offset: -269,1141,801
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_RR:
+		Offset: -269,-1141,801
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_RR_GROUND:
+		Offset: -269,-1141,801
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	Selectable:
+		Bounds: 3072, 2048
+		DecorationBounds: 3328, 2304
+	Repairable:
+		RepairActors: fc.refit
+	RenderSprites:
+		Image: fc-barge
+		PlayerPalette: furnace-player
+	Voiced:
+		VoiceSet: FurnaceVehicle
+	SpawnActorOnDeath:
+		Actor: fc.barge.husk
+
+FC.BARGE.HUSK:
+	Inherits: ^HelicopterHusk
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	Tooltip:
+		Name: actor-fc-barge-husk
+	Aircraft:
+		Speed: 112
+		TurnSpeed: 16
+	WithIdleOverlay@ROTOR_FL:
+		Offset: -128,615,801
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_FR:
+		Offset: -128,-615,801
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_RL:
+		Offset: -269,1141,801
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_RR:
+		Offset: -269,-1141,801
+		Sequence: slow-rotor
+	RenderSprites:
+		Image: fc-barge
 		PlayerPalette: furnace-player

@@ -1,9 +1,12 @@
-"""Pack the accepted Draft Skimmer and Anvil Gunship animations into engine sheets + sequences.
+"""Pack the accepted Draft Skimmer, Anvil Gunship and Lift Barge animations into engine sheets +
+sequences.
 
   pack             validate the accepted frames, write art/aircraft-runtime/<unit>/ sheets (engine
                    PNG metadata via OpenRA.Utility --png-sheet-import), icons, export-manifest.json
                    and sequences/fc-aircraft.yaml
   --validate-only  decode the written sheets and compare every cell; write nothing
+  --only UNIT      write only these units' sheets; the others are validated cell by cell (the
+                   sequences file is always written for all units)
   check            run the engine's --check-missing-sprites and --check-yaml against a scratch copy
                    of the mod in .work that lists sequences/fc-aircraft.yaml (mods/pvphit/mod.yaml
                    is not edited - owner decision 2026-12-03); the result must add no new messages
@@ -30,6 +33,7 @@ import tempfile
 import provenance
 import review_aircraft_animation as skimmer_review
 import review_anvil_animation as anvil_review
+import review_barge_animation as barge_review
 from review_emplacement import sha
 
 MOD = Path(__file__).resolve().parents[1]
@@ -39,7 +43,9 @@ SEQUENCES = MOD / 'sequences/fc-aircraft.yaml'
 WORK = MOD / '.work/aircraft-pack-20261203'
 DIRECTIONS = [*range(16, 32), *range(16)]
 MUZZLE_DIRECTIONS = [DIRECTIONS[i*4]//4 for i in range(8)]   # engine dir j -> source muzzle index
-UNITS = {'skimmer': (skimmer_review, 128), 'anvil': (anvil_review, 192)}
+UNITS = {'skimmer': (skimmer_review, 128), 'anvil': (anvil_review, 192), 'barge': (barge_review, 192)}
+UNLOAD_STEPS = 4      # Barge rear ramp: closed (= idle) -> resting on the ground
+RAMP_OPEN = UNLOAD_STEPS - 1
 ICON_FACING = 4
 
 
@@ -93,6 +99,8 @@ def validate(unit):
         'slow-rotor': [art / f'frames/slow-rotor/{k:02d}.png' for k in range(4)],
         'muzzle': [art / f'frames/muzzle/{f:02d}/{k:02d}.png' for f in range(0, 32, 4) for k in range(3)],
     }
+    if (art / 'frames/unload').is_dir():
+        paths['unload'] = [art / f'frames/unload/{f:02d}/{k:02d}.png' for f in range(32) for k in range(UNLOAD_STEPS)]
     pixels = {layer: [subprocess.check_output(['magick', str(p), '-depth', '8', 'RGBA:-']) for p in ps]
               for layer, ps in paths.items()}   # raw file pixels (unrecoloured) for the cell comparison
     if any(len(x) != size*size*4 for ps in pixels.values() for x in ps):
@@ -105,7 +113,7 @@ def icon(data, destination):
         '-gravity', 'center', '-background', '#20272c', '-extent', '64x48', 'PNG32:' + str(destination))
 
 
-def sequence_lines(unit, size):
+def sequence_lines(unit, size, unloads=()):
     def seq(name, sheet, length, facings, order=None, tick=None):
         lines = [f'\t{name}:', f'\t\tFilename: pvphit|art/aircraft-runtime/{unit}/{sheet}.png',
                  '\t\tScale: 0.5', '\t\tOffset: 0,-7']
@@ -116,10 +124,16 @@ def sequence_lines(unit, size):
         if tick:
             lines.append(f'\t\tTick: {tick}')
         return lines
-    return ['', f'fc-{unit}:', *seq('idle', 'idle', 1, 32, DIRECTIONS),
-            *seq('rotor', 'rotor', 4, 1), *seq('slow-rotor', 'slow-rotor', 4, 1, tick=80),
-            *seq('muzzle', 'muzzle', 3, 8, MUZZLE_DIRECTIONS),
-            '\ticon:', f'\t\tFilename: pvphit|art/aircraft-runtime/{unit}/icon.png']
+    lines = ['', f'fc-{unit}:', *seq('idle', 'idle', 1, 32, DIRECTIONS),
+             *seq('rotor', 'rotor', 4, 1), *seq('slow-rotor', 'slow-rotor', 4, 1, tick=80),
+             *seq('muzzle', 'muzzle', 3, 8, MUZZLE_DIRECTIONS)]
+    if unit in unloads:
+        # unload: the 4-step ramp per facing; ramp-open: its last step only (landed with cargo).
+        lines += seq('unload', 'unload', UNLOAD_STEPS, 32, DIRECTIONS)
+        lines += ['\tramp-open:', f'\t\tFilename: pvphit|art/aircraft-runtime/{unit}/unload.png',
+                  '\t\tScale: 0.5', '\t\tOffset: 0,-7', '\t\tFacings: 32', '\t\tUseClassicFacings: false',
+                  '\t\tFrames: ' + ','.join(str(f*UNLOAD_STEPS + RAMP_OPEN) for f in DIRECTIONS), '\t\tLength: 1']
+    return lines + ['\ticon:', f'\t\tFilename: pvphit|art/aircraft-runtime/{unit}/icon.png']
 
 
 def pack(unit, data, dotnet, validate_only):
@@ -146,7 +160,7 @@ def pack(unit, data, dotnet, validate_only):
         for p in stage.iterdir():
             os.replace(p, out / p.name)
     manifest = {
-        'unit': unit, 'status': 'packed offline; sequences not listed in mod.yaml; no rules; unused images',
+        'unit': unit, 'status': 'packed for gameplay (sequences/fc-aircraft.yaml, rules/fc-aircraft.yaml)',
         'accepted_export': str(data['art'].relative_to(MOD)),
         'accepted_export_manifest_sha256': sha(data['art'] / 'export-manifest.json'),
         'source_sha256': data['receipt']['source_sha256'], 'packer_sha256': sha(Path(__file__)),
@@ -159,6 +173,9 @@ def pack(unit, data, dotnet, validate_only):
                      'icon_source': f'assembled facing {ICON_FACING}'},
         'unverified': ['rotor/muzzle offsets and ZOffsets need an actor in a lab map',
                        'muzzle flash draws over the hull when facing away']}
+    if 'unload' in data['paths']:
+        manifest['contract'].update({'unload': f'32 x {UNLOAD_STEPS}, facing-major',
+                                     'ramp-open': f'unload step {RAMP_OPEN} per facing'})
     (out / 'export-manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
 
@@ -218,18 +235,19 @@ def main():
     p.add_argument('mode', choices=('pack', 'check'))
     p.add_argument('--dotnet', default=str(MOD / '.work/dotnet/dotnet'))
     p.add_argument('--validate-only', action='store_true')
+    p.add_argument('--only', action='append', choices=tuple(UNITS))
     a = p.parse_args()
     if a.mode == 'check':
         print(json.dumps(check(a.dotnet), indent=2))
         return
     lines = ['# Generated by tools/pack_aircraft.py from the accepted aircraft animations.',
-             '# Not listed in mod.yaml yet (owner decision 2026-12-03); no rules use these images.']
+             '# Used by rules/fc-aircraft.yaml (listed in mod.yaml).']
     for unit in UNITS:
         data = validate(unit)
         print(f'{unit}: validated {sum(len(v) for v in data["pixels"].values())} runtime frames against the accepted manifest',
               flush=True)
-        pack(unit, data, a.dotnet, a.validate_only)
-        lines += sequence_lines(unit, data['size'])
+        pack(unit, data, a.dotnet, a.validate_only or (a.only and unit not in a.only))
+        lines += sequence_lines(unit, data['size'], ('barge',) if 'unload' in data['paths'] else ())
     if a.validate_only:
         if SEQUENCES.read_text() != '\n'.join(lines) + '\n':
             raise SystemExit('sequences/fc-aircraft.yaml differs from the generated text')

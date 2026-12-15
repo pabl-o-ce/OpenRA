@@ -34,7 +34,7 @@ regeneration are needed (main plan §2.6).
 |---|---|---|---|---|
 | `FC.SKIMMER` | Draft Skimmer | Fast light gunship, anti-infantry | Chin gun | Two ducted fans, narrow hull |
 | `FC.ANVIL` | Anvil Gunship | Heavy gunship, anti-armor | Induction cannon | Four ducted fans, armored belly |
-| `FC.BARGE` *(optional)* | Lift Barge | Transport, about 5 infantry | None | Wide hull, rear ramp, slung fans |
+| `FC.BARGE` | Lift Barge | Transport, 5 infantry (in game 2026-12-15) | Twin chin guns | Winged VTOL, four wing fans, rear ramp |
 
 These are ducted-fan VTOL aircraft that behave like OpenRA helicopters: they hover, land
 on a pad and rearm there. **Fixed-wing aircraft are deferred**, because they need an

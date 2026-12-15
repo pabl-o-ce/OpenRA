@@ -1,7 +1,7 @@
-# Lift Barge animation (Stage B, awaiting owner review)
+# Lift Barge animation (accepted; in gameplay 2026-12-15)
 
 Offline animation for the accepted v2 winged VTOL dropship with twin chin guns
-(`art/aircraft/barge/`). It is not packed and not in gameplay.
+(`art/aircraft/barge/`). Packed by `tools/pack_aircraft.py` into `art/aircraft-runtime/barge/`; in gameplay since 2026-12-15.
 
 - Tool: `tools/barge_animation.py`, generated from `tools/anvil_animation.py` (not edited).
   It has the Skimmer's orange gun flash, doubled for the twin barrels, and an `unload` ramp clip.
@@ -37,3 +37,18 @@ Boards: `native-flying.gif`, `native-turn.gif`, `native-firing.gif`, `native-pea
 
 **Gate:** the owner accepts the animation. Then come packing, rules and Cargo values (owner
 values), plus an in-engine check of the unload trait and the fan and muzzle offsets.
+
+## Owner acceptance (2026-12-15)
+The owner **ACCEPTED** the Barge animation after a re-review:
+- `review_barge_animation.py --validate-only` still passes against the committed files.
+- Known and accepted: the rear ramp is hardly visible at facings 29–3 (nose toward the
+  camera), because the hull and tail hide it. The change is under 25 px there, against
+  about 250 px when the tail faces the camera.
+
+Next: packing, rules and Cargo values (owner values), plus the in-engine check of the
+unload trait and the fan and muzzle offsets.
+
+## In gameplay (2026-12-15)
+Packed (`unload` 32 × 4 plus a `ramp-open` sequence = unload step 3 per facing) and wired as
+`FC.BARGE` in `rules/fc-aircraft.yaml`. The engine lab confirms the receipt's fan and muzzle
+offsets and the ramp body; evidence in `docs/validation/aircraft-gameplay/` (Lift Barge section).

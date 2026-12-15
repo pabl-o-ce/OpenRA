@@ -1,4 +1,5 @@
-"""Private gameplay lab for FC.SKIMMER and FC.ANVIL (production, cost, damage, range, flak, husks).
+"""Private gameplay lab for FC.SKIMMER, FC.ANVIL and FC.BARGE (production, cost, damage, range, flak,
+husks, Barge cargo, Refit repair, Lab gate).
 
 Uses the live rules (rules/fc-aircraft.yaml, weapons/fc-aircraft.yaml, listed in mod.yaml with
 the owner's approval 2026-12-03) and only adds target dummies in the generated map, under

@@ -1,4 +1,4 @@
-## Draft Skimmer and Anvil Gunship (rules/fc-aircraft.yaml)
+## Draft Skimmer, Anvil Gunship and Lift Barge (rules/fc-aircraft.yaml)
 actor-fc-skimmer =
     .name = Draft Skimmer
     .description =
@@ -11,3 +11,9 @@ actor-fc-anvil =
         Heavy four-fan gunship with an induction cannon.
         Strong against armor; turns to aim.
 actor-fc-anvil-husk = Anvil Gunship Wreck
+actor-fc-barge =
+    .name = Lift Barge
+    .description =
+        Winged dropship with twin chin guns.
+        Carries up to five soldiers; lands to load and unload.
+actor-fc-barge-husk = Lift Barge Wreck

@@ -1,5 +1,5 @@
--- Private generated gameplay laboratory for FC.SKIMMER and FC.ANVIL. Runtime values are not
--- overridden; expected numbers are the owner-accepted table (2026-12-03) and must match the rules.
+-- Private generated gameplay laboratory for FC.SKIMMER, FC.ANVIL and FC.BARGE. Runtime values are not
+-- overridden; expected numbers are the owner-accepted tables (2026-12-03; Barge 2026-12-15).
 -- SUPPORT is set by check_aircraft_gameplay.py: true once FC.REFIT and FC.LAB exist in the rules.
 SUPPORT = SUPPORT or false
 local p, blue
@@ -7,7 +7,9 @@ local failed = false
 local SPEC = {
     ["fc.skimmer"] = { cost = 1000, hp = 10000, light = 900, heavy = 225, range = 4096, far = 7 },
     ["fc.anvil"] = { cost = 1800, hp = 18000, light = 6000, heavy = 9200, range = 5632, far = 8 },
+    ["fc.barge"] = { cost = 1200, hp = 16000, light = 900, heavy = 225, range = 4096, far = 7 },
 }
+local BARGE_CAPACITY = 5
 local FLAK_HIT = 900
 local ORIGIN = CPos.New(8, 40)
 local FLAK = CPos.New(52, 40)
@@ -120,6 +122,56 @@ local function produce(kind, done)
     end), "Aircraft queue accepts " .. kind)
 end
 
+-- Barge cargo: landed, six Line Troopers try to board; five fit. It flies off, lands and unloads
+-- all five. Captures show the ramp-open body (landed with soldiers) and the closed one in flight.
+local function cargo(nextStep)
+    local pickup, drop = CPos.New(30, 40), CPos.New(44, 30)
+    local barge = Actor.Create("fc.barge", true, { Owner = p, Location = pickup, Facing = Angle.North })
+    local troopers = {}
+    for i = 1, BARGE_CAPACITY + 1 do
+        troopers[i] = Actor.Create("fc.trooper", true, { Owner = p, Location = CPos.New(pickup.X - 3 + i, pickup.Y + 3) })
+    end
+    Camera.Position = Map.CenterOfCell(pickup)
+    local function state(label)
+        note(label .. ": altitude " .. barge.CenterPosition.Z .. ", aboard " .. barge.PassengerCount)
+        capture(label)
+    end
+    later(1, function()
+        state("barge-empty-landed")
+        for _, t in ipairs(troopers) do t.EnterTransport(barge) end
+    end)
+    later(20, function()
+        local outside = 0
+        for _, t in ipairs(troopers) do if t.IsInWorld then outside = outside + 1 end end
+        check(barge.PassengerCount == BARGE_CAPACITY and outside == 1,
+            "fc.barge carries " .. BARGE_CAPACITY .. " troopers and refuses the sixth (aboard " ..
+            barge.PassengerCount .. ", outside " .. outside .. ")")
+        state("barge-loaded-landed")
+        barge.Move(drop)
+        later(4, function()
+            Camera.Position = barge.CenterPosition
+            state("barge-loaded-flying")
+        end)
+        later(6, function()
+            Camera.Position = Map.CenterOfCell(drop)
+            barge.UnloadPassengers(drop)
+            for s = 1, 6 do later(s, function() state("barge-unloading-" .. s) end) end
+        end)
+        later(30, function()
+            local near = 0
+            for _, t in ipairs(troopers) do
+                if t.IsInWorld and not t.IsDead and (t.Location - drop).Length <= 3 then near = near + 1 end
+            end
+            check(barge.PassengerCount == 0 and near == BARGE_CAPACITY,
+                "fc.barge unloads all " .. BARGE_CAPACITY .. " at the drop point (aboard " ..
+                barge.PassengerCount .. ", near " .. near .. ")")
+            state("barge-unloaded")
+            remove(barge, unpack(troopers))
+            later(1, nextStep)
+        end)
+    end)
+end
+
 -- Building costs and the Lab gate. Lua cannot place a paid building, so the Refit Gantry is
 -- checked through the real Building queue (exact debit once complete) and the Lab is spawned.
 local REFIT = CPos.New(30, 20)          -- top-left of the 3x3 footprint; repair cell is +1,+1
@@ -185,6 +237,11 @@ local function repairs(nextStep)
         anvil.ReturnToBase(refit)
         healTicks(anvil, "fc.anvil", 9, function()
             anvil.Destroy()
+            local barge = airborne("fc.barge", CPos.New(REFIT.X + 6, REFIT.Y + 1), Angle.West)
+            barge.Health = 11000
+            barge.ReturnToBase(refit)
+            healTicks(barge, "fc.barge", 5, function()
+            barge.Destroy()
             local tankCell = CPos.New(REFIT.X - 4, pad.Y)
             local tank = Actor.Create("fc.tank", true, { Owner = p, Location = tankCell, Facing = Angle.East })
             tank.Health = 36000
@@ -198,6 +255,7 @@ local function repairs(nextStep)
                     refit.Destroy()
                     later(1, nextStep)
                 end)
+            end)
             end)
         end)
     end)
@@ -221,21 +279,29 @@ WorldLoaded = function()
         produce("fc.skimmer", function(skimmer)
             support(function()
                 produce("fc.anvil", function(anvil)
+                  produce("fc.barge", function(barge)
                     later(3, function()
                         capture("produced")
-                        remove(skimmer, anvil)
+                        remove(skimmer, anvil, barge)
                         combat("fc.skimmer", function()
                             combat("fc.anvil", function()
+                              combat("fc.barge", function()
                                 flak("fc.skimmer", function()
                                     flak("fc.anvil", function()
-                                        repair(function()
+                                      flak("fc.barge", function()
+                                        cargo(function()
+                                          repair(function()
                                             print("AIRLAB PASSED: suite complete")
+                                          end)
                                         end)
+                                      end)
                                     end)
                                 end)
+                              end)
                             end)
                         end)
                     end)
+                  end)
                 end)
             end)
         end)
