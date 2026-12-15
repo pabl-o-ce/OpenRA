@@ -994,9 +994,9 @@
     "native-active.gif": "88920eba1cd7d14a68a73a40201793bac57182d99c6dd79a67caaeaa9b89c724",
     "native-make.gif": "ea33d385110ae098bcbd23f29e90974a64875366ee1f1f3845b2d77c3372b6a6",
     "native-damaged.gif": "723f484d741b7c7ad3ca1d182e0b3868024c8461073ca84c88df041240fc7e4e",
-    "native-active-phases.png": "3070c1f7bce6dc5d8b00c7aaf54608afdba7b9045593a4da2ad3e6bbb9a4f107",
-    "native-ownership.png": "86666a35d2a60f81fb73ccfc3d1db00cb13c4ae4d21e91c054af46111bd2d0bf",
-    "native-rest-comparison.png": "c0ff386b83ea850a92c6996aa3aee33a8ef8d6571c89cc7dafa59547ad15ad63"
+    "native-active-phases.png": "4ddb825382f6aa5d8d4aa11cdb7dee8d2ab3c7946114bb2ddfdf9994f68f30a5",
+    "native-ownership.png": "4bb11337b3811b3932d0c4fa11d3512b3d184a6952e3c2530a6f933302853e25",
+    "native-rest-comparison.png": "c573eb7859daf9f302286304ffcfeefdd12398b234d268a42d47baf9d4dc1444"
   },
   "runtime_changed": false,
   "in_game_verified": false,

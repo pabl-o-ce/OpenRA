@@ -34,6 +34,9 @@ SRC = MOD / 'art/source/directorate-expansion-v2'
 STATIC_ART = MOD / 'art/directorate-expansion-v2'
 NAMES = ('refit', 'laboratory')
 CYCLES = {'active': (16, 8), 'make': (12, 16)}  # layer: (steps, GIF delay in 1/100 s)
+# Owner 2026-12-15: the Lab v2 motion was too weak; it is rendered through the stronger
+# wrapper (which loads laboratory_v2_animation.py unchanged), so its sidecar lists it too.
+STRONGER = {'laboratory': {'laboratory_v2_strong_animation.py'}}
 
 
 def load(name):
@@ -51,7 +54,7 @@ def check_sidecar(directory, name):
             or doc['static_source_sha256'] != r.sha(SRC / f'{name}.blend'):
         raise ValueError('v2 source changed: ' + name)
     expected = {f'{name}_v2_animation.py', f'{name}_animation.py', 'support_v2.py',
-                'army_gothic_parts.py', 'army_gothic_parts_b.py'}
+                'army_gothic_parts.py', 'army_gothic_parts_b.py'} | STRONGER.get(name, set())
     if set(doc['v2_scripts']) != expected:
         raise ValueError('Unexpected v2 script set: ' + name)
     for script, digest in doc['v2_scripts'].items():
@@ -130,7 +133,8 @@ def main():
                 products[gif.name] = r.sha(gif)
 
     summary = {'status': 'offline v2 gothic-detail animation candidates beside accepted v1; v1 unchanged',
-               'motion': 'accepted v1 motion; v2 parts join construction only (owner decision 2026-12-03)',
+               'motion': ('Refit: accepted v1 motion; v2 parts join construction only (owner decision 2026-12-03). '
+                          'Laboratory: stronger motion via laboratory_v2_strong_animation.py (owner 2026-12-15).'),
                'sidecars': sidecars, 'v1_frames_compared': inputs, 'products': products,
                'review_scripts': {n: r.sha(HERE / n) for n in (
                    'review_support_v2_animation.py', 'review_refit_animation.py',

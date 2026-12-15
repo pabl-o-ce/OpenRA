@@ -4,10 +4,11 @@
     "laboratory_animation.py": "6f1a3a86d86a9e9ff898e74d186934e9246fbbc39f5a64ef7d9a65f58fdeaf4c",
     "support_v2.py": "f188be1e96a887480dd13248b9e37dcd84d6f0b3cb3cc6c9f822b48e7b8edfba",
     "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
-    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe"
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe",
+    "laboratory_v2_strong_animation.py": "3d0f00c9627acbf1c485010b47e572c2ef3c14bedd0ead54e9603b5623c2fbcf"
   },
-  "render_status_sha256": "192892b72947a605c77917fb39fe00022c10e0545391cd966fc58a4fa31f1ecc",
-  "animated_source_sha256": "92ed131ed7b565fa4ea05216908bbbe89bf1de5d284e7f61bfefbe88eeafee9f",
+  "render_status_sha256": "7e38e1bbe6c6e3071dd2139f81435b6328332d9070dee449269323f641e19fcc",
+  "animated_source_sha256": "9dad2f54322e36c3fac2851b4100f10f4e221fc52443693eafc2c8c5bb7aebe9",
   "static_source_sha256": "bd89f7e8f8bd6eb73d4838e841cee88b78087c62dfc04148f26a106d4724d2e6",
   "make_groups_added": {
     "block": [
@@ -50,5 +51,13 @@
       "rear coolant pipe valve stem",
       "rear coolant pipe valve wheel"
     ]
+  },
+  "motion_gains": {
+    "field_emission": 7.0,
+    "field_bulge": 0.05,
+    "lean": 2.2,
+    "glow": 2.2,
+    "idle": 2.5,
+    "idle_hum": 0.4
   }
 }

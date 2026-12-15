@@ -1,6 +1,6 @@
 {
-  "baseline": "mods/pvphit/.work/support-v2-b-20261203/baseline.json",
-  "baseline_sha256": "e745ca1cd716f9a4af866f899b7a8d0cd30c38a36fa3abd02b0c95d37494ed32",
+  "baseline": "mods/pvphit/.work/lab-strong-20261215/baseline.json",
+  "baseline_sha256": "f83c8a04395cc38aa80f30bc33fcc58112a53baaf324cb65ebac5a3c96fcc230",
   "preexisting_files_checked": 6330,
   "changed": [],
   "runtime_changed": false

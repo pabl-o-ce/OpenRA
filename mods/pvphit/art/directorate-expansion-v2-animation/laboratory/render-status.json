@@ -83,13 +83,13 @@
     "frames/damaged-active/00/15.png"
   ],
   "samples": false,
-  "source_sha256": "92ed131ed7b565fa4ea05216908bbbe89bf1de5d284e7f61bfefbe88eeafee9f",
+  "source_sha256": "9dad2f54322e36c3fac2851b4100f10f4e221fc52443693eafc2c8c5bb7aebe9",
   "static_source_sha256": "bd89f7e8f8bd6eb73d4838e841cee88b78087c62dfc04148f26a106d4724d2e6",
   "scripts": {
     "laboratory_animation.py": "6f1a3a86d86a9e9ff898e74d186934e9246fbbc39f5a64ef7d9a65f58fdeaf4c",
     "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
   },
-  "blender": "5.3.0",
+  "blender": "5.3.1",
   "tick_ms": {
     "rest": null,
     "idle": 80,

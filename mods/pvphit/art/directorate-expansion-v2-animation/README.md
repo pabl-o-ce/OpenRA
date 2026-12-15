@@ -97,3 +97,45 @@ python3 mods/pvphit/tools/review_support_v2_animation.py \
 3. **Comparison GIFs.** It writes the four v1-vs-v2 GIFs and `phase-b-review.json`.
 
 No in-game verification is claimed.
+
+## Owner gate (2026-12-15)
+
+- **Refit Gantry v2 animation: ACCEPTED.**
+- **Induction Laboratory v2 animation: NOT accepted as is.** At native size the motion
+  was too weak:
+  - idle changed under 1 px;
+  - active changed 3–25 px outside the peak steps 7–10 (peak 138 px).
+
+  The owner asked for stronger motion. Candidate wrapper:
+  `tools/laboratory_v2_strong_animation.py`. It loads `laboratory_v2_animation.py`
+  unchanged and raises only the motion globals:
+  - field-band emission 3.2 → 7, and the bands swell with power;
+  - travelling charge at full power;
+  - fin lean ×2.2;
+  - seam/slit glow ×2.2;
+  - idle pulse ×2.5, plus a faint field-band hum in both idle loops;
+  - band emitter kept out of light sampling, so it no longer reshuffles noise across
+    the sprite.
+
+  Draft evidence is in `.work/lab-strong-20261215/` (`draft3`, its reproduction
+  `draft3-repro`, and `compare/native-old-vs-strong-*.gif`):
+  - It passes the accepted `review_laboratory_animation.validate()`. That covers the
+    77-frame reproduction, field only at steps 1–10, damage, construction, and rest = v2
+    static (0 px intact and damaged).
+  - Change from rest: idle 0–81 px, active 24–403 px.
+
+  **Owner ACCEPTED the stronger motion on 2026-12-15, and it is now the Lab v2 art.**
+  - Source: `art/source/directorate-expansion-v2/laboratory-animated.blend` (the
+    draft3 source).
+  - Art: `laboratory/`, rendered with `tools/laboratory_v2_strong_animation.py`.
+  - The previous Lab v2 source and art are kept in
+    `.work/lab-strong-20261215/superseded-v2-weak/`.
+  - `review_support_v2_animation.py` now accepts the stronger wrapper in the Lab
+    sidecar script set.
+  - It passes for both buildings against
+    `.work/lab-strong-20261215/baseline.json` with the Lab reproduction
+    `.work/lab-strong-20261215/reproduction-laboratory`. That baseline is the
+    2026-12-03 one, with only the intended v1 Lab README addendum re-hashed.
+  - The Refit frames are unchanged, and its rewritten boards are pixel-identical.
+  - Next: Phase C integration (Refit + Lab in game), then notify the aircraft session
+    (aircraft repair at fc.refit, Anvil needs fc.lab).
