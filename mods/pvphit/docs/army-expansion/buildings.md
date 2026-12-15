@@ -16,8 +16,8 @@ are already expansion candidates.
 | `FC.MUSTER` | Muster Hall | Trains infantry (`Produces: Infantry`), exit door, rally point | **New** |
 | `FC.LIFTDECK` | Lift Deck | Builds aircraft, aircraft land on it, rearms (`Reservable`, rearm) | **New** |
 | `FC.FLAK` | Flak Stack | Anti-air defense emplacement (turret, air-only targeting) | **New** |
-| `FC.REFIT` | Refit Gantry | Vehicle repair | Art accepted 2026-12-03, offline only |
-| `FC.LAB` | Induction Laboratory | Advanced tech. **Suggested:** prerequisite for the Anvil and Breacher | Animation rendered, **awaiting owner review** |
+| `FC.REFIT` | Refit Gantry | Vehicle and aircraft repair | **In game** 2026-12-15 (v2 art) |
+| `FC.LAB` | Induction Laboratory | Advanced tech, provides `fc.lab` (required by the Anvil) | **In game** 2026-12-15 (v2 art) |
 
 ## Visual rules (inherited)
 
@@ -47,8 +47,8 @@ Queue: Gatewatch is built from the `Building` queue (`Queue: Building`), not Red
 `Defense` queue. The Flak Stack should do the same unless the owner wants a separate
 Defense tab.
 
-`FC.REFIT` and `FC.LAB` are proposed IDs: neither has rules yet; both exist only as
-offline art.
+`FC.REFIT` and `FC.LAB` are in `rules/directorate-buildings.yaml` (2026-12-15); evidence in
+`docs/validation/directorate-buildings/`.
 
 Frame: 256 × 256 RGBA, scale 0.5, offset 0,−14, ortho 9.8, 1 facing (turret overlay
 32 facings). Footprint and dimensions are needed for each building. Ground contact must

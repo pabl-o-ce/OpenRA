@@ -1,0 +1,52 @@
+{
+  "asset": "laboratory",
+  "image": "fc-lab",
+  "status": "packed for gameplay (v2 art; owner values 2026-12-03, Lab prerequisites 2026-12-15)",
+  "accepted_export": "art/directorate-expansion-v2-animation/laboratory",
+  "accepted_export_manifest_sha256": "11b54a564cc28c52b5e93bd1607b324a7d89dde4a31c5f44e3cd95e03569bb6c",
+  "source_sha256": "9dad2f54322e36c3fac2851b4100f10f4e221fc52443693eafc2c8c5bb7aebe9",
+  "packer_sha256": "faee8491e6e7b53489a5b36f1ff947bf3414ca545c66a45efdf3f28795ee2fed",
+  "sheets": {
+    "active.png": "48ff1e6ef42acbb595f76a3c4e676df849d53da8f8527166662fd7b779227325",
+    "damaged-active.png": "c96528067fefb9941cc1e15a5d6f77a65c1b6111e0cfcdac7328db6b79014142",
+    "damaged-idle.png": "de0f3010ea43e8ffce1ae24b633eaafe1e43a9ce63ebe049d6cfd7f455065dce",
+    "icon.png": "a43c71140cbeb49e99cab5baf299b3775e462bad9c4176b397a7d089298cec96",
+    "idle.png": "97bc65c42f1bf4afc0c82d24c47aa763b1442e6fe532df6853cdbcc0e87a026a",
+    "make.png": "cf44bddedf2bac5989972a922a9a8aef5738b0359fa68b777f3cd7702ec7209e"
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "facings": 1,
+    "layers": {
+      "idle": [
+        8,
+        80
+      ],
+      "damaged-idle": [
+        8,
+        80
+      ],
+      "make": [
+        12,
+        160
+      ],
+      "active": [
+        16,
+        80
+      ],
+      "damaged-active": [
+        16,
+        80
+      ]
+    },
+    "icon_source": "rest"
+  }
+}

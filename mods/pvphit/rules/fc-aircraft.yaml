@@ -1,8 +1,7 @@
 # Draft Skimmer and Anvil Gunship: owner-accepted provisional values (2026-12-03),
 # docs/army-expansion/aircraft-values-proposal.md. Offsets lab-verified (docs/validation/aircraft-lab).
-# Unlimited ammo (the Lift Deck cannot rearm). FC.REFIT and FC.LAB are integrated by the buildings
-# session (support Phase C). When they exist: replace -Repairable with Repairable: RepairActors:
-# fc.refit, and give the Anvil Prerequisites: ~fc.aircraft, fc.lab (owner decisions 2026-12-03).
+# Unlimited ammo (the Lift Deck cannot rearm). Aircraft repair at the Refit Gantry (fc.refit) and
+# the Anvil requires the Induction Laboratory (fc.lab); both in rules/directorate-buildings.yaml.
 
 FC.SKIMMER:
 	Inherits: ^Helicopter
@@ -62,7 +61,8 @@ FC.SKIMMER:
 	Selectable:
 		Bounds: 2048, 1536
 		DecorationBounds: 2304, 1792
-	-Repairable:
+	Repairable:
+		RepairActors: fc.refit
 	RenderSprites:
 		Image: fc-skimmer
 		PlayerPalette: furnace-player
@@ -102,7 +102,7 @@ FC.ANVIL:
 		Queue: Aircraft
 		BuildAtProductionType: Helicopter
 		BuildPaletteOrder: 20
-		Prerequisites: ~fc.aircraft
+		Prerequisites: ~fc.aircraft, fc.lab
 		Description: actor-fc-anvil.description
 	Valued:
 		Cost: 1800
@@ -165,7 +165,8 @@ FC.ANVIL:
 	Selectable:
 		Bounds: 2816, 2048
 		DecorationBounds: 3072, 2304
-	-Repairable:
+	Repairable:
+		RepairActors: fc.refit
 	RenderSprites:
 		Image: fc-anvil
 		PlayerPalette: furnace-player

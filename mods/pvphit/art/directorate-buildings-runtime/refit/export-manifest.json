@@ -1,0 +1,52 @@
+{
+  "asset": "refit",
+  "image": "fc-refit",
+  "status": "packed for gameplay (v2 art; owner values 2026-12-03, Lab prerequisites 2026-12-15)",
+  "accepted_export": "art/directorate-expansion-v2-animation/refit",
+  "accepted_export_manifest_sha256": "b8c678f87b928bd3be468b288b8dd5417def45f50975e07c6d11205dfa0e5e0b",
+  "source_sha256": "28b381885bd8fe7d46f4797cee4be11f91f7719c2aa73ed9ff2786550477b853",
+  "packer_sha256": "faee8491e6e7b53489a5b36f1ff947bf3414ca545c66a45efdf3f28795ee2fed",
+  "sheets": {
+    "active.png": "e1b72ed857e7faae6a8524fa7904cf1b3a830184fd470ee08368a9094b41c87b",
+    "damaged-active.png": "0ee48ab2610c459d8011741f2a71a9ad35fc1fc494ea2f2ac7388659a567bedc",
+    "damaged-idle.png": "d489e072788871c68bac1a25e12092796c4f3dec90be34130457ae9a0e7a1ed2",
+    "icon.png": "ec97812826c8a3299417cb0c4d85101dc316475af91b01e4d5ab7f380a823f3e",
+    "idle.png": "7a72c86705fd460f285a30cf09ece10c9f1464181adf7b3f74dda4991bb7c8e3",
+    "make.png": "6ac60e9579817e8b34901ed0700de920cde18974a9d7fd22b75b12ebfad2fe37"
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "facings": 1,
+    "layers": {
+      "idle": [
+        8,
+        80
+      ],
+      "damaged-idle": [
+        8,
+        80
+      ],
+      "make": [
+        12,
+        160
+      ],
+      "active": [
+        16,
+        80
+      ],
+      "damaged-active": [
+        16,
+        80
+      ]
+    },
+    "icon_source": "rest"
+  }
+}

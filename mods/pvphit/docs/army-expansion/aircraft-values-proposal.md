@@ -56,3 +56,8 @@ session, which owns it (support v2 plan, Phase C). It is kept as evidence in
 `.work/aircraft-directorate-buildings-handback-20261204/`. Until Phase C lands, the aircraft keep
 `-Repairable` and the Anvil needs `~fc.aircraft` only. Afterwards, add `RepairActors: fc.refit`
 and `fc.lab`.
+
+## Update (2026-12-15)
+Phase C landed (`rules/directorate-buildings.yaml`, v2 art). The Skimmer and Anvil now repair at
+`fc.refit`, and the Anvil requires `~fc.aircraft, fc.lab`. The Lab itself needs Factory + Lift
+Deck + HQ (owner 2026-12-15). Evidence: `docs/validation/directorate-buildings/`.

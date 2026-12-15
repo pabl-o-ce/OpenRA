@@ -105,6 +105,7 @@ Rules:
 	pvphit|rules/army-buildings.yaml
 	pvphit|rules/fc-infantry.yaml
 	pvphit|rules/fc-aircraft.yaml
+	pvphit|rules/directorate-buildings.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -132,6 +133,7 @@ Sequences:
 	pvphit|sequences/army-buildings.yaml
 	pvphit|sequences/fc-infantry.yaml
 	pvphit|sequences/fc-aircraft.yaml
+	pvphit|sequences/directorate-buildings.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
@@ -221,6 +223,7 @@ FluentMessages:
 	pvphit|fluent/army-buildings.ftl
 	pvphit|fluent/fc-infantry.ftl
 	pvphit|fluent/fc-aircraft.ftl
+	pvphit|fluent/directorate-buildings.ftl
 
 AllowUnusedFluentMessagesInExternalPackages: false
 
