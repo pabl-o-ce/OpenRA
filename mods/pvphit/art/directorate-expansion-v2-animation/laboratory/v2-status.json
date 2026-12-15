@@ -1,0 +1,54 @@
+{
+  "v2_scripts": {
+    "laboratory_v2_animation.py": "19fc6aed7f806cba2c65a260a74e6d9b5acfd8672116a24fa9d25449b3445fcf",
+    "laboratory_animation.py": "6f1a3a86d86a9e9ff898e74d186934e9246fbbc39f5a64ef7d9a65f58fdeaf4c",
+    "support_v2.py": "f188be1e96a887480dd13248b9e37dcd84d6f0b3cb3cc6c9f822b48e7b8edfba",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe"
+  },
+  "render_status_sha256": "192892b72947a605c77917fb39fe00022c10e0545391cd966fc58a4fa31f1ecc",
+  "animated_source_sha256": "92ed131ed7b565fa4ea05216908bbbe89bf1de5d284e7f61bfefbe88eeafee9f",
+  "static_source_sha256": "bd89f7e8f8bd6eb73d4838e841cee88b78087c62dfc04148f26a106d4724d2e6",
+  "make_groups_added": {
+    "block": [
+      "block banner cloth",
+      "block banner hem",
+      "block banner pole",
+      "block banner pole finial",
+      "block banner tail",
+      "block buttress",
+      "block buttress cap",
+      "block rivet",
+      "deck coping merlon"
+    ],
+    "vault": [
+      "vault chapel emblem flame",
+      "vault chapel emblem hearth bar",
+      "vault chapel emblem kiln frame",
+      "vault chapel emblem kiln jamb",
+      "vault chapel gable",
+      "vault chapel gable rib",
+      "vault chapel spire collar",
+      "vault chapel spire finial",
+      "vault chapel spire spike",
+      "vault corner pinnacle collar",
+      "vault corner pinnacle finial",
+      "vault corner pinnacle shaft",
+      "vault corner pinnacle spike",
+      "vault lancet",
+      "vault lancet glow"
+    ],
+    "services": [
+      "block rear tower collar",
+      "block rear tower finial",
+      "block rear tower shaft",
+      "block rear tower spike",
+      "rear cable bundle",
+      "rear coolant pipe",
+      "rear coolant pipe elbow",
+      "rear coolant pipe flange",
+      "rear coolant pipe valve stem",
+      "rear coolant pipe valve wheel"
+    ]
+  }
+}

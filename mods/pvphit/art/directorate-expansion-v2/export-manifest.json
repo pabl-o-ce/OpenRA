@@ -1,0 +1,148 @@
+{
+  "status": "offline v2 gothic-detail candidates beside accepted v1; not wired into the live mod",
+  "assets": {
+    "refit": {
+      "title": "Refit Gantry",
+      "motif": "Forge cloister: pier towers, arched rail trusses, banners, kiln gable",
+      "source": "art/source/directorate-expansion-v2/refit.blend",
+      "source_sha256": "277ec5f987b122f35c93d1d7ad6587fcef33ee88d1d8933f5f802c36f88a8e3f",
+      "frame_size": [
+        256,
+        256
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -14
+      ],
+      "camera_ortho_scale": 9.8
+    },
+    "laboratory": {
+      "title": "Induction Laboratory",
+      "motif": "Coil sanctum: chapel gable and spire, tower skyline, capped shield fins",
+      "source": "art/source/directorate-expansion-v2/laboratory.blend",
+      "source_sha256": "bd89f7e8f8bd6eb73d4838e841cee88b78087c62dfc04148f26a106d4724d2e6",
+      "frame_size": [
+        256,
+        256
+      ],
+      "scale": 0.5,
+      "offset": [
+        0,
+        -14
+      ],
+      "camera_ortho_scale": 9.8
+    }
+  },
+  "renderer_scripts": {
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "v2_scripts": {
+    "support_v2.py": "f188be1e96a887480dd13248b9e37dcd84d6f0b3cb3cc6c9f822b48e7b8edfba",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe"
+  },
+  "review_scripts": {
+    "review_support_v2.py": "291310216c329379985ee4bda47bd68f5670991283d213a2a78229c9ce9966d9",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "v1_reference_frames": {
+    "art/directorate-expansion/refit/intact/00.png": "b661092d924cbc051b21b5469d7a0f55c92db73a3d0059a116f4befd1c3a4478",
+    "art/directorate-expansion/refit/hero.png": "ba70404c54af1da4ae84fc9186c2eb23a8b9ff6581153adc1b2b090a0725d542",
+    "art/directorate-expansion/laboratory/intact/00.png": "73686e360ebea7c3ee60370f835160fa9ec1213b2607d927b783ad22c6c85f4a",
+    "art/directorate-expansion/laboratory/hero.png": "8e5799e455f34aba607c6ecb7382f176159fd2e5f5c9a7f3b35da701bbe4b8dd"
+  },
+  "frames": {
+    "laboratory/damaged/00.png": {
+      "sha256": "fc951157e8eaecd3ef544753f24b25d8e9f1ba0428d194ca5ab685d2ef543bb3",
+      "rgba_sha256": "1d2ca419eca2d3b8a1c0d627d416d5e17ee32f80997662ea10b65a6a3462ddcd",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        67,
+        199,
+        199
+      ]
+    },
+    "laboratory/hero.png": {
+      "sha256": "60e47102dbb8a97b1f340ae14a824e6a4bade28ac016b8e72faa0a8cf03c19d3",
+      "rgba_sha256": "901e846aa37f06e71842357d95739add52bd725a8ae315134fc47ee3e24c4cad",
+      "size": 640,
+      "alpha_bounds": [
+        108,
+        126,
+        531,
+        524
+      ]
+    },
+    "laboratory/intact/00.png": {
+      "sha256": "c778c5c1331ae4c7bc2209093c7886c62f7c4414a6986fa967c25ee20c930221",
+      "rgba_sha256": "48316cc760f987ba46aedfa21003341650f80f522678553a9bc94bb7efc35dc2",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        67,
+        199,
+        199
+      ]
+    },
+    "refit/damaged/00.png": {
+      "sha256": "84153158590c1b7b308d3ccdde2a9701778c09b0f9c19f6e793333004ecc4404",
+      "rgba_sha256": "393bb9f828b408284b32fd31f21945ee4997fa4cd1758651c4b0e0e03d53e73d",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        33,
+        199,
+        199
+      ]
+    },
+    "refit/hero.png": {
+      "sha256": "aee3ed66d9e6e62508e95c21930cc5d6bd798c2e5b1762516a2d4ae41998dfd7",
+      "rgba_sha256": "ee8d1e939d2183aa619c898f0a4f24cd0f21ac1f26fe1beeaf93efbf3e922727",
+      "size": 640,
+      "alpha_bounds": [
+        108,
+        51,
+        531,
+        524
+      ]
+    },
+    "refit/intact/00.png": {
+      "sha256": "f2e2b8ab86d80e84729d7b0a35502da8cb1d98170f79d2f21c808b2169d7985e",
+      "rgba_sha256": "cee62bcb5e31702b9a597ef28b51fdec28987901f2c1ab13498bb860a4c8de14",
+      "size": 256,
+      "alpha_bounds": [
+        56,
+        33,
+        199,
+        199
+      ]
+    }
+  },
+  "ownership_mask_pixels": {
+    "laboratory/damaged/00.png": 562,
+    "laboratory/intact/00.png": 750,
+    "refit/damaged/00.png": 718,
+    "refit/intact/00.png": 776,
+    "refit/v1-intact": 345,
+    "laboratory/v1-intact": 491
+  },
+  "saved_source_samples_reproduced": [
+    "refit/intact/00.png",
+    "refit/damaged/00.png",
+    "laboratory/intact/00.png",
+    "laboratory/damaged/00.png"
+  ],
+  "preserved_files": 6309,
+  "products": {
+    "design-review.png": "5fad20041cfc71a248086af96b94f1cae17541e9e21ec062725b88cc88f6ff5e",
+    "native-ownership.png": "e4221acd4ecfef4c62b63622bf49c8f303eac26d7e3e36e40908d43cbc3d2803",
+    "native-damage.png": "4dc96971f0bba11e8188d875a4e3cdeb1d00bee4ef886dcd7982dfa2fcebe7d5",
+    "v1-v2-support.png": "87cab4265a5213f3a7be49626491c3de29a44f9ffeb64c6be3a6d4598aefa693"
+  },
+  "runtime_changed": false,
+  "in_game_verified": false
+}

@@ -1,0 +1,22 @@
+{
+  "running": false,
+  "done": 6,
+  "total": 6,
+  "error": null,
+  "outputs": [
+    "refit/intact/00.png",
+    "refit/damaged/00.png",
+    "refit/hero.png",
+    "laboratory/intact/00.png",
+    "laboratory/damaged/00.png",
+    "laboratory/hero.png"
+  ],
+  "sources": {
+    "refit": "277ec5f987b122f35c93d1d7ad6587fcef33ee88d1d8933f5f802c36f88a8e3f",
+    "laboratory": "bd89f7e8f8bd6eb73d4838e841cee88b78087c62dfc04148f26a106d4724d2e6"
+  },
+  "scripts": {
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  }
+}

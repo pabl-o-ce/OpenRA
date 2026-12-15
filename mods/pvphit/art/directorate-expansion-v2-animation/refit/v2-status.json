@@ -1,0 +1,54 @@
+{
+  "v2_scripts": {
+    "refit_v2_animation.py": "e52716b9eb54e3b458b500462e00fcebe31e3a907ba14b09b6188b0c1424d12f",
+    "refit_animation.py": "229513f9cc7398deb5cf7c04e78aa633e4d8a5a034629c1040ad2a5126e4f2f3",
+    "support_v2.py": "f188be1e96a887480dd13248b9e37dcd84d6f0b3cb3cc6c9f822b48e7b8edfba",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe"
+  },
+  "render_status_sha256": "d29b504c019f82306188696543a25018795907003a29c79c19a3a28ebc381ec5",
+  "animated_source_sha256": "28b381885bd8fe7d46f4797cee4be11f91f7719c2aa73ed9ff2786550477b853",
+  "static_source_sha256": "277ec5f987b122f35c93d1d7ad6587fcef33ee88d1d8933f5f802c36f88a8e3f",
+  "make_groups_added": {
+    "pods": [
+      "fallen tower spike",
+      "pod pipe",
+      "pod pipe elbow",
+      "pod pipe flange",
+      "pod pipe valve stem",
+      "pod pipe valve wheel",
+      "rear cabinet gable",
+      "rear cabinet gable rib",
+      "rear cabinet pinnacle collar",
+      "rear cabinet pinnacle finial",
+      "rear cabinet pinnacle shaft",
+      "rear cabinet pinnacle spike"
+    ],
+    "piers": [
+      "pier rivet",
+      "pier tower buttress",
+      "pier tower buttress cap",
+      "rail truss arch",
+      "rail truss capital",
+      "rail truss column",
+      "rail truss outer rib"
+    ],
+    "rails": [
+      "rail banner cloth",
+      "rail banner hem",
+      "rail banner pole",
+      "rail banner pole finial",
+      "rail banner tail",
+      "rail banner torn tail",
+      "rail cap merlon",
+      "rail tower pinnacle collar",
+      "rail tower pinnacle finial",
+      "rail tower pinnacle shaft",
+      "rail tower pinnacle spike",
+      "rear cabinet emblem flame",
+      "rear cabinet emblem hearth bar",
+      "rear cabinet emblem kiln frame",
+      "rear cabinet emblem kiln jamb"
+    ]
+  }
+}
