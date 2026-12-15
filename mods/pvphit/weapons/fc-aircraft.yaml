@@ -1,7 +1,9 @@
-# Draft Skimmer and Anvil Gunship weapons: owner-accepted provisional values (2026-12-03),
-# docs/army-expansion/aircraft-values-proposal.md. Sounds are placeholders until S4.
+# Draft Skimmer, Anvil Gunship and Lift Barge weapons: owner-accepted provisional values (2026-12-03),
+# docs/army-expansion/aircraft-values-proposal.md. Sounds: audio/aircraft/ (tools/build_aircraft_audio.py,
+# wired 2026-12-15). The Lift Barge fires FCSkimmerGun.
 FCSkimmerGun:
 	Inherits: FCScoutGun
+	Report: pvphit|audio/aircraft/skimmer-fire.wav
 	Burst: 2
 	BurstDelays: 3
 	ReloadDelay: 12
@@ -17,6 +19,7 @@ FCSkimmerGun:
 
 FCAnvilDriver:
 	Inherits: FCInduction
+	Report: pvphit|audio/aircraft/anvil-fire.wav
 	ReloadDelay: 75
 	Range: 5c512
 	Warhead@damage: SpreadDamage

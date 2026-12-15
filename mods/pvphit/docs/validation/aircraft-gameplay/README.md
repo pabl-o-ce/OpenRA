@@ -62,3 +62,10 @@ twin chin guns = `FCSkimmerGun`. Sheets: `tools/pack_aircraft.py pack --only bar
   the ground.
 - Captures: `fc.barge-firing.png` (flash at the chin guns, fans on the wings),
   `barge-empty-landed.png`, `barge-loaded-landed.png`, `barge-unloading-3.png`.
+
+## Weapon sounds wired (2026-12-15)
+`weapons/fc-aircraft.yaml`: `FCSkimmerGun` reports `audio/aircraft/skimmer-fire.wav` (the Skimmer and the
+Lift Barge), `FCAnvilDriver` reports `audio/aircraft/anvil-fire.wav`. `tools/build_aircraft_audio.py --check`
+rebuilds both byte-identical. `check_aircraft_gameplay.py --tag sounds-20261215`: 43/43 pass, and the
+engine's sound.log is empty (no missing or undecodable files) after all three aircraft fire. The Xvfb lab
+cannot confirm audible output; listening happens in the playtest.
