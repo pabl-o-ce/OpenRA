@@ -1,0 +1,31 @@
+{
+  "baseline": "../.work/aircraft-anvil-20261203/baseline-v3-filtered.json",
+  "baseline_sha256": "f8f5c47fca96dda079998bc5a9ad67da85e8e293e9d9f27740f3ba5a314555b9",
+  "baseline_commit": "6fc12b73e3033ea2ce7348f658de3a8852cda11a",
+  "excluded_prefixes": [
+    "art/army-expansion/",
+    "art/army-expansion-animation/",
+    "art/army-expansion-infantry/",
+    "art/source/army-expansion/",
+    "art/source/army-expansion-infantry/",
+    "docs/army-expansion",
+    "tools/army_buildings_visuals.py",
+    "tools/flak_visuals.py",
+    "tools/infantry_sizing.py",
+    "tools/infantry_visuals.py",
+    "tools/muster_animation.py",
+    "tools/review_army_buildings.py",
+    "tools/review_flak.py",
+    "tools/review_infantry_sizing.py",
+    "tools/review_muster_animation.py",
+    "tools/flak_animation.py",
+    "tools/review_flak_animation.py",
+    "tools/liftdeck",
+    "tools/build_presentation.py",
+    "tools/check_presentation.py",
+    "audio/"
+  ],
+  "preexisting_files_checked": 7937,
+  "changed": [],
+  "runtime_changed": false
+}

@@ -1,0 +1,109 @@
+{
+  "unit": "anvil",
+  "status": "packed offline; sequences not listed in mod.yaml; no rules; unused images",
+  "accepted_export": "art/aircraft-animation/anvil",
+  "accepted_export_manifest_sha256": "67b079f397dc35c13b99936b1f2e13ca4a225050994b6e55d94822d14532e375",
+  "source_sha256": "44fc3e6c347009558e6af7851fbb78228c652d63c89a871422560dae7389f34b",
+  "packer_sha256": "7eb8f1e34e9b82b45c8c58b54ec126180a53a990d0a56a108534407c7c30468c",
+  "sheets": {
+    "icon.png": "fff1515bbf2ab822c9aea70e33938385726b2862ebfc26a22c33e6e798328ba8",
+    "idle.png": "a506b2cd76b1cb299d51ce6f725f0ef393eaa8e7f2d894dd2fde0cb4acfdc8c3",
+    "muzzle.png": "628ff1e7a4c9d6504040ef2f2b96e9e83a7b8f11b3612213759bd93244fb5ced",
+    "rotor.png": "9ebd6035caa9f7c02ce0372a8b9db3728ed2df185f2a3404fb7f57ab9c0b3924",
+    "slow-rotor.png": "f7022cf8f8c03438ed598cb788619ef1814bace1ebfa1f3bbd54ac470a1652cc"
+  },
+  "proposed_offsets": {
+    "WithIdleOverlay@ROTOR_FL Offset": [
+      780,
+      940,
+      759
+    ],
+    "WithIdleOverlay@ROTOR_FR Offset": [
+      780,
+      -940,
+      759
+    ],
+    "WithIdleOverlay@ROTOR_RL Offset": [
+      -780,
+      940,
+      759
+    ],
+    "WithIdleOverlay@ROTOR_RR Offset": [
+      -780,
+      -940,
+      759
+    ],
+    "Armament LocalOffset": [
+      1853,
+      0,
+      279
+    ],
+    "wdist_per_bu": 557.279,
+    "status": "proposed from Blender coordinates; unverified in engine"
+  },
+  "contract": {
+    "frame_size": [
+      192,
+      192
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -7
+    ],
+    "idle_facings": 32,
+    "engine_source_facings": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "muzzle_facings": 8,
+    "engine_source_muzzle_indices": [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2,
+      3
+    ],
+    "ordering": "facing-major",
+    "rotor": "1 x 4, Tick 40 (Red Alert default)",
+    "slow-rotor": "1 x 4, Tick 80",
+    "icon_source": "assembled facing 4"
+  },
+  "unverified": [
+    "rotor/muzzle offsets and ZOffsets need an actor in a lab map",
+    "muzzle flash draws over the hull when facing away"
+  ]
+}

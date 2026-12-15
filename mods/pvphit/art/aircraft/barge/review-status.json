@@ -1,0 +1,38 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 17,
+  "total": 17,
+  "error": null,
+  "outputs": [
+    "frames/assembled/00.png",
+    "frames/assembled/04.png",
+    "frames/assembled/08.png",
+    "frames/assembled/12.png",
+    "frames/assembled/16.png",
+    "frames/assembled/20.png",
+    "frames/assembled/24.png",
+    "frames/assembled/28.png",
+    "frames/body/00.png",
+    "frames/body/04.png",
+    "frames/body/08.png",
+    "frames/body/12.png",
+    "frames/body/16.png",
+    "frames/body/20.png",
+    "frames/body/24.png",
+    "frames/body/28.png",
+    "heroes/assembled/28.png"
+  ],
+  "frame_size": 192,
+  "ortho_scale": 7.349999904632568,
+  "source_sha256": "ff159a92484f47e47b64ffaa02d7f842fe1642236c0d0d94800b11f70d61fec8",
+  "scripts": {
+    "barge_visuals.py": "5e425f075ccec3bc17da19e50468c595d9f9cd54d217fa37f217e1c31208a4f3",
+    "aircraft_visuals.py": "5957141cf94bdf149f12b43e5741aa8eca22fd17df5a64e2b6615c92efe9f9e7",
+    "aircraft_metal.py": "5e8add25ea1daecc43f9aafe9a59d891ae3df5fb1e468f237e6a912a7dc99704",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e"
+  },
+  "blender": "5.3.0"
+}

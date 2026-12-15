@@ -76,3 +76,9 @@ The reviewer refuses a verification directory inside this art directory. It then
 It also records loop change counts. The baseline is a 5,297-file snapshot of the mod, taken before this work. `preservation.json` was written before one intended preexisting-file change: a pointer to this README appended to `../README.md`.
 
 No runtime sequence, rule, weapon, map or gameplay value is changed. No in-game verification is claimed.
+
+## Owner acceptance (2026-12-03)
+
+The owner accepted the v1 Laboratory animation look on 2026-12-03 (asked in the aircraft session).
+Game integration of the Refit Gantry and Laboratory belongs to the buildings session (support v2
+plan, Phase C), which uses the v2 art.

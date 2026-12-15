@@ -1,0 +1,129 @@
+{
+  "complete": true,
+  "passed": [
+    "airlab.skimmer airborne grid holds 32 facings and altitude",
+    "airlab.skimmer landed grid holds 32 facings and altitude",
+    "airlab.anvil airborne grid holds 32 facings and altitude",
+    "airlab.anvil landed grid holds 32 facings and altitude",
+    "airlab.skimmer hits from each of the eight directions (per direction: 15 15 15 15 15 15 15 15)",
+    "airlab.anvil hits from each of the eight directions (per direction: 4 4 4 4 4 4 4 4)",
+    "suite complete"
+  ],
+  "captures": [
+    {
+      "name": "skimmer-facings",
+      "wall_seconds": 8.811
+    },
+    {
+      "name": "anvil-airborne",
+      "wall_seconds": 15.812
+    },
+    {
+      "name": "anvil-landed",
+      "wall_seconds": 22.787
+    },
+    {
+      "name": "airlab.skimmer-firing-0",
+      "wall_seconds": 29.733
+    },
+    {
+      "name": "airlab.skimmer-firing-1",
+      "wall_seconds": 29.883
+    },
+    {
+      "name": "airlab.skimmer-firing-2",
+      "wall_seconds": 30.023
+    },
+    {
+      "name": "airlab.skimmer-firing-3",
+      "wall_seconds": 30.76
+    },
+    {
+      "name": "airlab.skimmer-firing-4",
+      "wall_seconds": 30.899
+    },
+    {
+      "name": "airlab.skimmer-firing-5",
+      "wall_seconds": 31.847
+    },
+    {
+      "name": "airlab.anvil-firing-0",
+      "wall_seconds": 38.802
+    },
+    {
+      "name": "airlab.anvil-firing-1",
+      "wall_seconds": 38.951
+    },
+    {
+      "name": "airlab.anvil-firing-2",
+      "wall_seconds": 39.097
+    },
+    {
+      "name": "airlab.anvil-firing-3",
+      "wall_seconds": 39.844
+    },
+    {
+      "name": "airlab.anvil-firing-4",
+      "wall_seconds": 39.989
+    },
+    {
+      "name": "airlab.anvil-firing-5",
+      "wall_seconds": 40.737
+    }
+  ],
+  "offsets": {
+    "skimmer": {
+      "WithIdleOverlay@ROTOR_L Offset": [
+        0,
+        766,
+        690
+      ],
+      "WithIdleOverlay@ROTOR_R Offset": [
+        0,
+        -766,
+        690
+      ],
+      "Armament LocalOffset": [
+        1254,
+        0,
+        209
+      ],
+      "wdist_per_bu": 557.279,
+      "status": "proposed from Blender coordinates; unverified in engine"
+    },
+    "anvil": {
+      "WithIdleOverlay@ROTOR_FL Offset": [
+        780,
+        940,
+        759
+      ],
+      "WithIdleOverlay@ROTOR_FR Offset": [
+        780,
+        -940,
+        759
+      ],
+      "WithIdleOverlay@ROTOR_RL Offset": [
+        -780,
+        940,
+        759
+      ],
+      "WithIdleOverlay@ROTOR_RR Offset": [
+        -780,
+        -940,
+        759
+      ],
+      "Armament LocalOffset": [
+        1853,
+        0,
+        279
+      ],
+      "wdist_per_bu": 557.279,
+      "status": "proposed from Blender coordinates; unverified in engine"
+    }
+  },
+  "weapons_placeholder": {
+    "skimmer": "FCScoutGun",
+    "anvil": "FCInduction"
+  },
+  "scope": "Private Linux Xvfb lab; lab-only actors and placeholder weapons; muzzle Tick 400 in the lab map only; mod.yaml not edited"
+}

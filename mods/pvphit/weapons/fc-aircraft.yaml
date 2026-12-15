@@ -1,0 +1,29 @@
+# Draft Skimmer and Anvil Gunship weapons: owner-accepted provisional values (2026-12-03),
+# docs/army-expansion/aircraft-values-proposal.md. Sounds are placeholders until S4.
+FCSkimmerGun:
+	Inherits: FCScoutGun
+	Burst: 2
+	BurstDelays: 3
+	ReloadDelay: 12
+	Range: 4c0
+	Warhead@damage: SpreadDamage
+		Damage: 900
+		Versus:
+			None: 120
+			Wood: 65
+			Light: 100
+			Heavy: 25
+			Concrete: 10
+
+FCAnvilDriver:
+	Inherits: FCInduction
+	ReloadDelay: 75
+	Range: 5c512
+	Warhead@damage: SpreadDamage
+		Damage: 8000
+		Versus:
+			None: 30
+			Wood: 65
+			Light: 75
+			Heavy: 115
+			Concrete: 50

@@ -1,0 +1,21 @@
+{
+  "generator": "tools/build_aircraft_audio.py",
+  "generator_sha256": "903f9cefbc4015fae8203ade8c8aceb07a7b579f16233feaec02635e43c46ef2",
+  "format": "mono 16-bit 22050 Hz WAV",
+  "provenance": "Original deterministic synthesis; no external samples.",
+  "status": "awaiting owner listening acceptance",
+  "files": {
+    "skimmer-fire.wav": {
+      "sha256": "0cb606b643a7d7722fa4d1f74b2afac6baca07c08387f6d2cad408b931059667",
+      "seconds": 0.2,
+      "peak": 0.552,
+      "description": "rotary-gun report for FCSkimmerGun (played per shot)"
+    },
+    "anvil-fire.wav": {
+      "sha256": "27958b2d2e4930562de96555e64f3a955d8de3e92077a092a8090eee3d2edef7",
+      "seconds": 0.95,
+      "peak": 0.621,
+      "description": "induction charge and crack for FCAnvilDriver"
+    }
+  }
+}

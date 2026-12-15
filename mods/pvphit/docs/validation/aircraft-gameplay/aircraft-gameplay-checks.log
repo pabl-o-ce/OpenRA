@@ -1,0 +1,31 @@
+Lua debug: AIRLAB PASSED: Aircraft queue accepts fc.skimmer with only the Lift Deck (~fc.aircraft)
+Lua debug: AIRLAB PASSED: Aircraft queue produces one fc.skimmer
+Lua debug: AIRLAB PASSED: fc.skimmer costs exactly 1000
+Lua debug: AIRLAB PASSED: Aircraft queue accepts fc.anvil with only the Lift Deck (~fc.aircraft)
+Lua debug: AIRLAB PASSED: Aircraft queue produces one fc.anvil
+Lua debug: AIRLAB PASSED: fc.anvil costs exactly 1800
+Lua debug: AIRLAB CAPTURE: produced
+Lua debug: AIRLAB PASSED: fc.skimmer light hit is 900 (got 900)
+Lua debug: AIRLAB CAPTURE: fc.skimmer-firing
+Lua debug: AIRLAB PASSED: fc.skimmer heavy hit is 225 (got 225)
+Lua debug: AIRLAB PASSED: fc.skimmer range test starts out of range (7168)
+Lua debug: AIRLAB PASSED: fc.skimmer closes to range before the first hit (distance 4076 <= 4096)
+Lua debug: AIRLAB NOTE: fc.skimmer first hit from 4076 (range 4096)
+Lua debug: AIRLAB PASSED: fc.anvil light hit is 6000 (got 6000)
+Lua debug: AIRLAB CAPTURE: fc.anvil-firing
+Lua debug: AIRLAB PASSED: fc.anvil heavy hit is 9200 (got 9200)
+Lua debug: AIRLAB PASSED: fc.anvil range test starts out of range (8192)
+Lua debug: AIRLAB PASSED: fc.anvil closes to range before the first hit (distance 5601 <= 5632)
+Lua debug: AIRLAB NOTE: fc.anvil first hit from 5601 (range 5632)
+Lua debug: AIRLAB CAPTURE: fc.skimmer-under-flak
+Lua debug: AIRLAB PASSED: fc.skimmer dies to flak on hit 12 (expected 12, odd amounts 0)
+Lua debug: AIRLAB NOTE: fc.skimmer flak kill took 78 ticks after the first hit
+Lua debug: AIRLAB PASSED: fc.skimmer death leaves fc.skimmer.husk
+Lua debug: AIRLAB CAPTURE: fc.skimmer-husk
+Lua debug: AIRLAB CAPTURE: fc.anvil-under-flak
+Lua debug: AIRLAB PASSED: fc.anvil dies to flak on hit 20 (expected 20, odd amounts 0)
+Lua debug: AIRLAB NOTE: fc.anvil flak kill took 138 ticks after the first hit
+Lua debug: AIRLAB PASSED: fc.anvil death leaves fc.anvil.husk
+Lua debug: AIRLAB CAPTURE: fc.anvil-husk
+Lua debug: AIRLAB PASSED: fc.skimmer is killed by one Flak Stack within 15 s
+Lua debug: AIRLAB PASSED: suite complete

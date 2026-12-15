@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "passed": [
+    "Aircraft queue accepts fc.skimmer with only the Lift Deck (~fc.aircraft)",
+    "Aircraft queue produces one fc.skimmer",
+    "fc.skimmer costs exactly 1000",
+    "Aircraft queue accepts fc.anvil with only the Lift Deck (~fc.aircraft)",
+    "Aircraft queue produces one fc.anvil",
+    "fc.anvil costs exactly 1800",
+    "fc.skimmer light hit is 900 (got 900)",
+    "fc.skimmer heavy hit is 225 (got 225)",
+    "fc.skimmer range test starts out of range (7168)",
+    "fc.skimmer closes to range before the first hit (distance 4076 <= 4096)",
+    "fc.anvil light hit is 6000 (got 6000)",
+    "fc.anvil heavy hit is 9200 (got 9200)",
+    "fc.anvil range test starts out of range (8192)",
+    "fc.anvil closes to range before the first hit (distance 5601 <= 5632)",
+    "fc.skimmer dies to flak on hit 12 (expected 12, odd amounts 0)",
+    "fc.skimmer death leaves fc.skimmer.husk",
+    "fc.anvil dies to flak on hit 20 (expected 20, odd amounts 0)",
+    "fc.anvil death leaves fc.anvil.husk",
+    "fc.skimmer is killed by one Flak Stack within 15 s",
+    "suite complete"
+  ],
+  "notes": [
+    "fc.skimmer first hit from 4076 (range 4096)",
+    "fc.anvil first hit from 5601 (range 5632)",
+    "fc.skimmer flak kill took 78 ticks after the first hit",
+    "fc.anvil flak kill took 138 ticks after the first hit"
+  ],
+  "captures": [
+    {
+      "name": "produced",
+      "wall_seconds": 76.677
+    },
+    {
+      "name": "fc.skimmer-firing",
+      "wall_seconds": 81.637
+    },
+    {
+      "name": "fc.anvil-firing",
+      "wall_seconds": 102.621
+    },
+    {
+      "name": "fc.skimmer-under-flak",
+      "wall_seconds": 119.602
+    },
+    {
+      "name": "fc.skimmer-husk",
+      "wall_seconds": 122.164
+    },
+    {
+      "name": "fc.anvil-under-flak",
+      "wall_seconds": 127.126
+    },
+    {
+      "name": "fc.anvil-husk",
+      "wall_seconds": 131.891
+    }
+  ],
+  "values": "docs/army-expansion/aircraft-values-proposal.md (owner accepted 2026-12-03)",
+  "scope": "Private Linux Xvfb lab; live rules; dummy targets only; no human balance run"
+}

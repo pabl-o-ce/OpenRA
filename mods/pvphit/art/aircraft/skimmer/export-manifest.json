@@ -1,0 +1,283 @@
+{
+  "asset": "Draft Skimmer",
+  "version": 2,
+  "model_scale": 1.25,
+  "status": "offline army-expansion aircraft artwork review only",
+  "source": "art/source/aircraft/skimmer.blend",
+  "source_sha256": "6bb5f7f933d95fb2c746a6d3172d1e32d6f50a55706a70233c68fb466bc7f7a1",
+  "renderer_scripts": {
+    "aircraft_visuals.py": "5957141cf94bdf149f12b43e5741aa8eca22fd17df5a64e2b6615c92efe9f9e7",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e"
+  },
+  "blender": "5.3.0",
+  "review_scripts": {
+    "review_aircraft.py": "bdd36623bd104ff95c1c650cbb3e3a531ec4e9eb971a9e2ee4006c24d61e96cd",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "renderer": {
+    "engine": "Cycles CPU",
+    "samples": 24,
+    "seed": 91
+  },
+  "contract": {
+    "frame_size": [
+      128,
+      128
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -7
+    ],
+    "ortho_scale": 4.9,
+    "forward": "-Y",
+    "rotation_axis": "+Z",
+    "sample_source_facings": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "classic_facings": false,
+    "rotor_overlay": "flat disc, 1 direction (fc_layer=rotor)",
+    "hero_frame_size": [
+      640,
+      640
+    ],
+    "hero_source_facing": 28,
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/assembled/00.png": {
+      "sha256": "b9d8a81c3393825e6f11df45dc67dbc3714590dd01e2682b0ad3e41a5ddff6c6",
+      "rgba_sha256": "4da8e6e23e1a306d89e485c8fcabd585576440a9a40f8759d04664fa1fb6d445",
+      "alpha_bounds": [
+        9,
+        9,
+        119,
+        111
+      ]
+    },
+    "frames/assembled/04.png": {
+      "sha256": "c7f1e2286233a7397f4c3fb6e1d7e6583db22b718432c145e60fc122a93bd769",
+      "rgba_sha256": "1e306cb8747f433ecf660a94b9d30a4ca4d6b37cf260ddc70fa8f7f4fc423a72",
+      "alpha_bounds": [
+        19,
+        16,
+        108,
+        101
+      ]
+    },
+    "frames/assembled/08.png": {
+      "sha256": "8ff4336db78c3facb3b4c6faa542f39819858840debe360613f525a6e2f40952",
+      "rgba_sha256": "28e4f037812cfe49221aaffd2cd0ca400820155612af866534303c65807f4cc6",
+      "alpha_bounds": [
+        7,
+        18,
+        122,
+        100
+      ]
+    },
+    "frames/assembled/12.png": {
+      "sha256": "0414893691dae6103c8af6b3205772796f052e0d8499cc4d3c80b9d8525b797e",
+      "rgba_sha256": "9056ec9664618278d60d71124b6b575b8e92ee8b84c818f1cd8d5fd3152ff4e0",
+      "alpha_bounds": [
+        19,
+        25,
+        108,
+        99
+      ]
+    },
+    "frames/assembled/16.png": {
+      "sha256": "da5f5f2ec829c781910ef18d97a0b933bb8180a87868128c51f6b0e16712a81a",
+      "rgba_sha256": "3d0665fd37546a7a9e39d27d11dfbe0616a892b18f4507f1b5c44df6e91e2d2b",
+      "alpha_bounds": [
+        9,
+        21,
+        119,
+        98
+      ]
+    },
+    "frames/assembled/20.png": {
+      "sha256": "483846637f96100dda36b8bd3969088ba938697a8f5c7891f6ac14f1b0c2df24",
+      "rgba_sha256": "5b8bc4ae164f202ef4372ed980040b0c4e1d84309f2c41d687f27cb3371c3bb5",
+      "alpha_bounds": [
+        19,
+        25,
+        108,
+        99
+      ]
+    },
+    "frames/assembled/24.png": {
+      "sha256": "81ef9e8a449f44f4447d3f729bb9711b213dc3c851714840daed7e44758c515a",
+      "rgba_sha256": "97ba2623b4724a76175de4b4e65ebf725d13b762a45d26bd493cfe9d4a857000",
+      "alpha_bounds": [
+        5,
+        18,
+        120,
+        100
+      ]
+    },
+    "frames/assembled/28.png": {
+      "sha256": "e5706882092419f9cf486df4192daa92639eece2a9a3d5bbbe33044f40a6654a",
+      "rgba_sha256": "36d8cc8c8829035371fe86d00c66931a379d5be627d413102d60dafcd0ad5b0d",
+      "alpha_bounds": [
+        19,
+        16,
+        108,
+        101
+      ]
+    },
+    "frames/body/00.png": {
+      "sha256": "2bb3101fdde84bdf8cd148d61c71a3bd469974d15053de50dfdcee8a1eb4de64",
+      "rgba_sha256": "7d7c4dcf3f826c806a89bc5ca2acac13b4a10532ac16d9b7e1cae9058417c4e5",
+      "alpha_bounds": [
+        9,
+        9,
+        119,
+        111
+      ]
+    },
+    "frames/body/04.png": {
+      "sha256": "6dada52ac5c6e595a8ebf2a58e0b84c494cf0b6dba932066349f7646278422ac",
+      "rgba_sha256": "fc5f8119e162fbfc940d9af9da9562281914bf3bf786d0ca512f9a14d814341e",
+      "alpha_bounds": [
+        19,
+        16,
+        108,
+        101
+      ]
+    },
+    "frames/body/08.png": {
+      "sha256": "4b5da90b64e515c90788353d337abfa048d7403e9b9dd5c15ae21983f5d55890",
+      "rgba_sha256": "949f43a45dc2ecf0b22e1db673dc7a6b5da37b93f0990d609afed36838a3cec9",
+      "alpha_bounds": [
+        7,
+        18,
+        122,
+        100
+      ]
+    },
+    "frames/body/12.png": {
+      "sha256": "01e8a821d7113ba0dfc708aeada21740e4bf505a0229bb5d0168da638378fabc",
+      "rgba_sha256": "c815639aa432f0ec4072301aae73c44242974d9908a26bd2e2a8c2d00ea943ba",
+      "alpha_bounds": [
+        19,
+        25,
+        108,
+        99
+      ]
+    },
+    "frames/body/16.png": {
+      "sha256": "47f6c1199b40c60dafabf31548f69c0d5c01215b9a8f0aa78f3b31ea0eddaa83",
+      "rgba_sha256": "adda63bf1196219afb10cd233f4d74531666e2661fffc3a1414d7943207eb353",
+      "alpha_bounds": [
+        9,
+        21,
+        119,
+        98
+      ]
+    },
+    "frames/body/20.png": {
+      "sha256": "4d423ff4fdcbf866971886566ccd997fa8c749ee915216f049cc6a6e84f79ae4",
+      "rgba_sha256": "b3f7bb9f6da98a8e8ad89c38e6ccb0b484572f5454515265d6deab416ee5eb2f",
+      "alpha_bounds": [
+        19,
+        25,
+        108,
+        99
+      ]
+    },
+    "frames/body/24.png": {
+      "sha256": "88858c294c0c4a6a925bd4a67fdfb89dfe5f330019b9a321eb857d704d279765",
+      "rgba_sha256": "a9d6a0f1cbbef5b2a6b3f79c0a06f4af603e85544f779f7e52959c832ba5b854",
+      "alpha_bounds": [
+        5,
+        18,
+        120,
+        100
+      ]
+    },
+    "frames/body/28.png": {
+      "sha256": "2f4b87557e3040697335fa28dbaf620d445223fb3d5c2abca146fa6049e06f5d",
+      "rgba_sha256": "fccc10d8f5b0e971af51c5f71fd25ce79695337889d8da7737d3c3c325a6fd23",
+      "alpha_bounds": [
+        19,
+        16,
+        108,
+        101
+      ]
+    },
+    "heroes/assembled/28.png": {
+      "sha256": "3a7e7a743ece86f015219b8f40cf5c336c471cba204558c491bc7a42de95b1da",
+      "rgba_sha256": "b79c24ad7efd31b8ca9b200d5f8f2ba6dee16b1889eca1a85a55a2f45da6e7e3",
+      "alpha_bounds": [
+        99,
+        83,
+        540,
+        505
+      ]
+    }
+  },
+  "boards": {
+    "design-review.png": "e5ec6396f3dbb37b4fbc40c588600a160ccda258766e57087adc9d2956b6169b",
+    "native-ownership.png": "38a06b72b989eef4fd6a3d97889a42f87f1b90a342e0aed37748ad7950963381",
+    "native-altitude.png": "f4c5c0f2a8ef5a3f9289d29ad744b7280b58feb5e0fb4bcbc26c9b2f2042d8f8",
+    "native-roster-comparison.png": "e5e8abf2b62be10feebbe137310d78feccc965fee2bbd9f2244ca828c79bbca0"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/directorate-expansion/cinder/intact/04.png": "d2b7b9aeaced9951772ba8355dd77163150250c7814d7152e0251dd2b2105837",
+    "art/directorate-expansion/lance/intact/04.png": "3bc175a49f7410a4e004b930010a44b2326aafa085157de885441bf2e1a1d957",
+    "art/directorate-expansion/refit/intact/00.png": "b661092d924cbc051b21b5469d7a0f55c92db73a3d0059a116f4befd1c3a4478",
+    "art/army-expansion/muster/intact/00.png": "d32233bdcdff5894dcd227d744a2361e39be62953fad4d3c1b2cc7286de70bba",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "eight_distinct_facings_per_state": true,
+    "fan_discs_visible_every_facing": true,
+    "mask_only_recoloring": true,
+    "mask_pixel_counts": {
+      "frames/assembled/00.png": 525,
+      "frames/assembled/04.png": 538,
+      "frames/assembled/08.png": 511,
+      "frames/assembled/12.png": 579,
+      "frames/assembled/16.png": 540,
+      "frames/assembled/20.png": 534,
+      "frames/assembled/24.png": 517,
+      "frames/assembled/28.png": 544,
+      "frames/body/00.png": 515,
+      "frames/body/04.png": 530,
+      "frames/body/08.png": 508,
+      "frames/body/12.png": 568,
+      "frames/body/16.png": 552,
+      "frames/body/20.png": 523,
+      "frames/body/24.png": 511,
+      "frames/body/28.png": 540
+    },
+    "saved_source_rgba_matches": [
+      "frames/assembled/00.png",
+      "frames/assembled/08.png",
+      "frames/assembled/16.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false,
+  "limitations": [
+    "No in-game evidence or engine palette acceptance",
+    "Ownership boards use illustrative HSV recoloring, not engine PlayerColorShift",
+    "Altitude board uses Red Alert CruiseAltitude as an illustration only",
+    "No rotor, muzzle or flight animation yet; no runtime packing",
+    "No gameplay, balance or release acceptance"
+  ]
+}

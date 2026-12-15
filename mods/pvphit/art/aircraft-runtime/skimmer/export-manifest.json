@@ -1,0 +1,99 @@
+{
+  "unit": "skimmer",
+  "status": "packed offline; sequences not listed in mod.yaml; no rules; unused images",
+  "accepted_export": "art/aircraft-animation/skimmer",
+  "accepted_export_manifest_sha256": "51543110a63b29a07417f63c722938178d50ae287d41d59df1ccc1c570a7e816",
+  "source_sha256": "349f7a226e60d7c9f4fcb222135dab0fb81919a1a58ca18a137105cf62e0c16b",
+  "packer_sha256": "7eb8f1e34e9b82b45c8c58b54ec126180a53a990d0a56a108534407c7c30468c",
+  "sheets": {
+    "icon.png": "d8d10f4283ac71ea35892177a6e299b618f189fe086ab795b38ff7ac6c690fa0",
+    "idle.png": "9442e982d921e6508faa2fd7cddbb70c93b0e0e402f98a7291b9556c05cc1924",
+    "muzzle.png": "bc52a4c8e1c54f96adb3ce9cc76b3f3537d28a7cad8e5f78c94b77a6599e04c4",
+    "rotor.png": "51e2926bbf8eef749a85756224e2189751745669dc425bebfd92e464b26679a8",
+    "slow-rotor.png": "26e92559e2febb5cc3740bfae6d266d317649eb94afbcb36635b88cf9b164ec4"
+  },
+  "proposed_offsets": {
+    "WithIdleOverlay@ROTOR_L Offset": [
+      0,
+      766,
+      690
+    ],
+    "WithIdleOverlay@ROTOR_R Offset": [
+      0,
+      -766,
+      690
+    ],
+    "Armament LocalOffset": [
+      1254,
+      0,
+      209
+    ],
+    "wdist_per_bu": 557.279,
+    "status": "proposed from Blender coordinates; unverified in engine"
+  },
+  "contract": {
+    "frame_size": [
+      128,
+      128
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -7
+    ],
+    "idle_facings": 32,
+    "engine_source_facings": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "muzzle_facings": 8,
+    "engine_source_muzzle_indices": [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2,
+      3
+    ],
+    "ordering": "facing-major",
+    "rotor": "1 x 4, Tick 40 (Red Alert default)",
+    "slow-rotor": "1 x 4, Tick 80",
+    "icon_source": "assembled facing 4"
+  },
+  "unverified": [
+    "rotor/muzzle offsets and ZOffsets need an actor in a lab map",
+    "muzzle flash draws over the hull when facing away"
+  ]
+}

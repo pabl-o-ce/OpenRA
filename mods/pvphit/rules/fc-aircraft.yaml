@@ -1,0 +1,201 @@
+# Draft Skimmer and Anvil Gunship: owner-accepted provisional values (2026-12-03),
+# docs/army-expansion/aircraft-values-proposal.md. Offsets lab-verified (docs/validation/aircraft-lab).
+# Unlimited ammo (the Lift Deck cannot rearm). FC.REFIT and FC.LAB are integrated by the buildings
+# session (support Phase C). When they exist: replace -Repairable with Repairable: RepairActors:
+# fc.refit, and give the Anvil Prerequisites: ~fc.aircraft, fc.lab (owner decisions 2026-12-03).
+
+FC.SKIMMER:
+	Inherits: ^Helicopter
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	-EjectOnDeath:
+	Buildable:
+		Queue: Aircraft
+		BuildAtProductionType: Helicopter
+		BuildPaletteOrder: 10
+		Prerequisites: ~fc.aircraft
+		Description: actor-fc-skimmer.description
+	Valued:
+		Cost: 1000
+	Tooltip:
+		Name: actor-fc-skimmer.name
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	Health:
+		HP: 10000
+	Armor:
+		Type: Light
+	RevealsShroud:
+		Range: 8c0
+		Type: GroundPosition
+	Aircraft:
+		Speed: 128
+		TurnSpeed: 20
+	Armament:
+		Weapon: FCSkimmerGun
+		LocalOffset: 1254,0,209
+		MuzzleSequence: muzzle
+	WithMuzzleOverlay:
+	AttackAircraft:
+		FacingTolerance: 32
+		AttackType: Hover
+		PersistentTargeting: false
+		OpportunityFire: False
+	WithIdleOverlay@ROTOR_L:
+		Offset: 0,766,690
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_L_GROUND:
+		Offset: 0,766,690
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_R:
+		Offset: 0,-766,690
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_R_GROUND:
+		Offset: 0,-766,690
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	Selectable:
+		Bounds: 2048, 1536
+		DecorationBounds: 2304, 1792
+	-Repairable:
+	RenderSprites:
+		Image: fc-skimmer
+		PlayerPalette: furnace-player
+	Voiced:
+		VoiceSet: FurnaceVehicle
+	SpawnActorOnDeath:
+		Actor: fc.skimmer.husk
+
+FC.SKIMMER.HUSK:
+	Inherits: ^HelicopterHusk
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	Tooltip:
+		Name: actor-fc-skimmer-husk
+	Aircraft:
+		Speed: 128
+		TurnSpeed: 20
+	WithIdleOverlay@ROTOR_L:
+		Offset: 0,766,690
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_R:
+		Offset: 0,-766,690
+		Sequence: slow-rotor
+	RenderSprites:
+		Image: fc-skimmer
+		PlayerPalette: furnace-player
+
+FC.ANVIL:
+	Inherits: ^Helicopter
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	-EjectOnDeath:
+	Buildable:
+		Queue: Aircraft
+		BuildAtProductionType: Helicopter
+		BuildPaletteOrder: 20
+		Prerequisites: ~fc.aircraft
+		Description: actor-fc-anvil.description
+	Valued:
+		Cost: 1800
+	Tooltip:
+		Name: actor-fc-anvil.name
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	Health:
+		HP: 18000
+	Armor:
+		Type: Light
+	RevealsShroud:
+		Range: 7c0
+		Type: GroundPosition
+	Aircraft:
+		Speed: 96
+		TurnSpeed: 12
+	Armament:
+		Weapon: FCAnvilDriver
+		LocalOffset: 1853,0,279
+		MuzzleSequence: muzzle
+	WithMuzzleOverlay:
+	AttackAircraft:
+		FacingTolerance: 8
+		AttackType: Hover
+		PersistentTargeting: false
+		OpportunityFire: False
+	WithIdleOverlay@ROTOR_FL:
+		Offset: 780,940,759
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_FL_GROUND:
+		Offset: 780,940,759
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_FR:
+		Offset: 780,-940,759
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_FR_GROUND:
+		Offset: 780,-940,759
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_RL:
+		Offset: -780,940,759
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_RL_GROUND:
+		Offset: -780,940,759
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	WithIdleOverlay@ROTOR_RR:
+		Offset: -780,-940,759
+		Sequence: rotor
+		RequiresCondition: airborne
+	WithIdleOverlay@ROTOR_RR_GROUND:
+		Offset: -780,-940,759
+		Sequence: slow-rotor
+		RequiresCondition: !airborne
+	Selectable:
+		Bounds: 2816, 2048
+		DecorationBounds: 3072, 2304
+	-Repairable:
+	RenderSprites:
+		Image: fc-anvil
+		PlayerPalette: furnace-player
+	Voiced:
+		VoiceSet: FurnaceVehicle
+	SpawnActorOnDeath:
+		Actor: fc.anvil.husk
+
+FC.ANVIL.HUSK:
+	Inherits: ^HelicopterHusk
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	Tooltip:
+		Name: actor-fc-anvil-husk
+	Aircraft:
+		Speed: 96
+		TurnSpeed: 12
+	WithIdleOverlay@ROTOR_FL:
+		Offset: 780,940,759
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_FR:
+		Offset: 780,-940,759
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_RL:
+		Offset: -780,940,759
+		Sequence: slow-rotor
+	WithIdleOverlay@ROTOR_RR:
+		Offset: -780,-940,759
+		Sequence: slow-rotor
+	RenderSprites:
+		Image: fc-anvil
+		PlayerPalette: furnace-player

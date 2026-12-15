@@ -1,0 +1,1172 @@
+{
+  "running": false,
+  "done": 224,
+  "total": 224,
+  "error": null,
+  "outputs": [
+    "frames/idle/00/00.png",
+    "frames/idle/01/00.png",
+    "frames/idle/02/00.png",
+    "frames/idle/03/00.png",
+    "frames/idle/04/00.png",
+    "frames/idle/05/00.png",
+    "frames/idle/06/00.png",
+    "frames/idle/07/00.png",
+    "frames/idle/08/00.png",
+    "frames/idle/09/00.png",
+    "frames/idle/10/00.png",
+    "frames/idle/11/00.png",
+    "frames/idle/12/00.png",
+    "frames/idle/13/00.png",
+    "frames/idle/14/00.png",
+    "frames/idle/15/00.png",
+    "frames/idle/16/00.png",
+    "frames/idle/17/00.png",
+    "frames/idle/18/00.png",
+    "frames/idle/19/00.png",
+    "frames/idle/20/00.png",
+    "frames/idle/21/00.png",
+    "frames/idle/22/00.png",
+    "frames/idle/23/00.png",
+    "frames/idle/24/00.png",
+    "frames/idle/25/00.png",
+    "frames/idle/26/00.png",
+    "frames/idle/27/00.png",
+    "frames/idle/28/00.png",
+    "frames/idle/29/00.png",
+    "frames/idle/30/00.png",
+    "frames/idle/31/00.png",
+    "frames/assembled/00/00.png",
+    "frames/assembled/01/00.png",
+    "frames/assembled/02/00.png",
+    "frames/assembled/03/00.png",
+    "frames/assembled/04/00.png",
+    "frames/assembled/05/00.png",
+    "frames/assembled/06/00.png",
+    "frames/assembled/07/00.png",
+    "frames/assembled/08/00.png",
+    "frames/assembled/09/00.png",
+    "frames/assembled/10/00.png",
+    "frames/assembled/11/00.png",
+    "frames/assembled/12/00.png",
+    "frames/assembled/13/00.png",
+    "frames/assembled/14/00.png",
+    "frames/assembled/15/00.png",
+    "frames/assembled/16/00.png",
+    "frames/assembled/17/00.png",
+    "frames/assembled/18/00.png",
+    "frames/assembled/19/00.png",
+    "frames/assembled/20/00.png",
+    "frames/assembled/21/00.png",
+    "frames/assembled/22/00.png",
+    "frames/assembled/23/00.png",
+    "frames/assembled/24/00.png",
+    "frames/assembled/25/00.png",
+    "frames/assembled/26/00.png",
+    "frames/assembled/27/00.png",
+    "frames/assembled/28/00.png",
+    "frames/assembled/29/00.png",
+    "frames/assembled/30/00.png",
+    "frames/assembled/31/00.png",
+    "frames/rotor/00.png",
+    "frames/rotor/01.png",
+    "frames/rotor/02.png",
+    "frames/rotor/03.png",
+    "frames/slow-rotor/00.png",
+    "frames/slow-rotor/01.png",
+    "frames/slow-rotor/02.png",
+    "frames/slow-rotor/03.png",
+    "frames/muzzle/00/00.png",
+    "frames/muzzle/00/01.png",
+    "frames/muzzle/00/02.png",
+    "frames/muzzle/04/00.png",
+    "frames/muzzle/04/01.png",
+    "frames/muzzle/04/02.png",
+    "frames/muzzle/08/00.png",
+    "frames/muzzle/08/01.png",
+    "frames/muzzle/08/02.png",
+    "frames/muzzle/12/00.png",
+    "frames/muzzle/12/01.png",
+    "frames/muzzle/12/02.png",
+    "frames/muzzle/16/00.png",
+    "frames/muzzle/16/01.png",
+    "frames/muzzle/16/02.png",
+    "frames/muzzle/20/00.png",
+    "frames/muzzle/20/01.png",
+    "frames/muzzle/20/02.png",
+    "frames/muzzle/24/00.png",
+    "frames/muzzle/24/01.png",
+    "frames/muzzle/24/02.png",
+    "frames/muzzle/28/00.png",
+    "frames/muzzle/28/01.png",
+    "frames/muzzle/28/02.png",
+    "frames/unload/00/00.png",
+    "frames/unload/00/01.png",
+    "frames/unload/00/02.png",
+    "frames/unload/00/03.png",
+    "frames/unload/01/00.png",
+    "frames/unload/01/01.png",
+    "frames/unload/01/02.png",
+    "frames/unload/01/03.png",
+    "frames/unload/02/00.png",
+    "frames/unload/02/01.png",
+    "frames/unload/02/02.png",
+    "frames/unload/02/03.png",
+    "frames/unload/03/00.png",
+    "frames/unload/03/01.png",
+    "frames/unload/03/02.png",
+    "frames/unload/03/03.png",
+    "frames/unload/04/00.png",
+    "frames/unload/04/01.png",
+    "frames/unload/04/02.png",
+    "frames/unload/04/03.png",
+    "frames/unload/05/00.png",
+    "frames/unload/05/01.png",
+    "frames/unload/05/02.png",
+    "frames/unload/05/03.png",
+    "frames/unload/06/00.png",
+    "frames/unload/06/01.png",
+    "frames/unload/06/02.png",
+    "frames/unload/06/03.png",
+    "frames/unload/07/00.png",
+    "frames/unload/07/01.png",
+    "frames/unload/07/02.png",
+    "frames/unload/07/03.png",
+    "frames/unload/08/00.png",
+    "frames/unload/08/01.png",
+    "frames/unload/08/02.png",
+    "frames/unload/08/03.png",
+    "frames/unload/09/00.png",
+    "frames/unload/09/01.png",
+    "frames/unload/09/02.png",
+    "frames/unload/09/03.png",
+    "frames/unload/10/00.png",
+    "frames/unload/10/01.png",
+    "frames/unload/10/02.png",
+    "frames/unload/10/03.png",
+    "frames/unload/11/00.png",
+    "frames/unload/11/01.png",
+    "frames/unload/11/02.png",
+    "frames/unload/11/03.png",
+    "frames/unload/12/00.png",
+    "frames/unload/12/01.png",
+    "frames/unload/12/02.png",
+    "frames/unload/12/03.png",
+    "frames/unload/13/00.png",
+    "frames/unload/13/01.png",
+    "frames/unload/13/02.png",
+    "frames/unload/13/03.png",
+    "frames/unload/14/00.png",
+    "frames/unload/14/01.png",
+    "frames/unload/14/02.png",
+    "frames/unload/14/03.png",
+    "frames/unload/15/00.png",
+    "frames/unload/15/01.png",
+    "frames/unload/15/02.png",
+    "frames/unload/15/03.png",
+    "frames/unload/16/00.png",
+    "frames/unload/16/01.png",
+    "frames/unload/16/02.png",
+    "frames/unload/16/03.png",
+    "frames/unload/17/00.png",
+    "frames/unload/17/01.png",
+    "frames/unload/17/02.png",
+    "frames/unload/17/03.png",
+    "frames/unload/18/00.png",
+    "frames/unload/18/01.png",
+    "frames/unload/18/02.png",
+    "frames/unload/18/03.png",
+    "frames/unload/19/00.png",
+    "frames/unload/19/01.png",
+    "frames/unload/19/02.png",
+    "frames/unload/19/03.png",
+    "frames/unload/20/00.png",
+    "frames/unload/20/01.png",
+    "frames/unload/20/02.png",
+    "frames/unload/20/03.png",
+    "frames/unload/21/00.png",
+    "frames/unload/21/01.png",
+    "frames/unload/21/02.png",
+    "frames/unload/21/03.png",
+    "frames/unload/22/00.png",
+    "frames/unload/22/01.png",
+    "frames/unload/22/02.png",
+    "frames/unload/22/03.png",
+    "frames/unload/23/00.png",
+    "frames/unload/23/01.png",
+    "frames/unload/23/02.png",
+    "frames/unload/23/03.png",
+    "frames/unload/24/00.png",
+    "frames/unload/24/01.png",
+    "frames/unload/24/02.png",
+    "frames/unload/24/03.png",
+    "frames/unload/25/00.png",
+    "frames/unload/25/01.png",
+    "frames/unload/25/02.png",
+    "frames/unload/25/03.png",
+    "frames/unload/26/00.png",
+    "frames/unload/26/01.png",
+    "frames/unload/26/02.png",
+    "frames/unload/26/03.png",
+    "frames/unload/27/00.png",
+    "frames/unload/27/01.png",
+    "frames/unload/27/02.png",
+    "frames/unload/27/03.png",
+    "frames/unload/28/00.png",
+    "frames/unload/28/01.png",
+    "frames/unload/28/02.png",
+    "frames/unload/28/03.png",
+    "frames/unload/29/00.png",
+    "frames/unload/29/01.png",
+    "frames/unload/29/02.png",
+    "frames/unload/29/03.png",
+    "frames/unload/30/00.png",
+    "frames/unload/30/01.png",
+    "frames/unload/30/02.png",
+    "frames/unload/30/03.png",
+    "frames/unload/31/00.png",
+    "frames/unload/31/01.png",
+    "frames/unload/31/02.png",
+    "frames/unload/31/03.png"
+  ],
+  "samples": false,
+  "source_sha256": "630b2f89a1c2f66c10f55bf89c1d21486d4d4c2e6c9fadc58aee0dabc534923e",
+  "static_source_sha256": "ff159a92484f47e47b64ffaa02d7f842fe1642236c0d0d94800b11f70d61fec8",
+  "scripts": {
+    "barge_animation.py": "830b0994f7b4468531af725c285733838c55718f59774278ff832579d515457b",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "blender": "5.3.0",
+  "frame_ms": 40,
+  "facings": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "muzzle_facings": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "rotor_phases": [
+    0,
+    22.5,
+    45,
+    67.5
+  ],
+  "muzzle_frames": [
+    21,
+    22,
+    23
+  ],
+  "ramp_angles": [
+    0,
+    -46,
+    -92,
+    -138
+  ],
+  "frame_size": 192,
+  "fans": [
+    "fl",
+    "fr",
+    "rl",
+    "rr"
+  ],
+  "projection": {
+    "00": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -28.839,
+        -31.859
+      ],
+      "fan_fr": [
+        28.839,
+        -31.859
+      ],
+      "fan_rl": [
+        -53.473,
+        -36.297
+      ],
+      "fan_rr": [
+        53.473,
+        -36.297
+      ],
+      "muzzle": [
+        0.0,
+        45.696
+      ]
+    },
+    "01": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -29.457,
+        -28.003
+      ],
+      "fan_fr": [
+        27.113,
+        -35.56
+      ],
+      "fan_rl": [
+        -54.907,
+        -29.129
+      ],
+      "fan_rr": [
+        49.984,
+        -43.14
+      ],
+      "muzzle": [
+        14.828,
+        44.715
+      ]
+    },
+    "02": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -28.943,
+        -24.141
+      ],
+      "fan_fr": [
+        24.345,
+        -38.963
+      ],
+      "fan_rl": [
+        -54.231,
+        -21.911
+      ],
+      "fan_rr": [
+        44.574,
+        -49.394
+      ],
+      "muzzle": [
+        29.085,
+        41.811
+      ]
+    },
+    "03": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -27.317,
+        -20.42
+      ],
+      "fan_fr": [
+        20.641,
+        -41.938
+      ],
+      "fan_rl": [
+        -51.471,
+        -14.92
+      ],
+      "fan_rr": [
+        37.451,
+        -54.819
+      ],
+      "muzzle": [
+        42.225,
+        37.094
+      ]
+    },
+    "04": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -24.641,
+        -16.984
+      ],
+      "fan_fr": [
+        16.144,
+        -44.371
+      ],
+      "fan_rl": [
+        -46.733,
+        -8.425
+      ],
+      "fan_rr": [
+        28.889,
+        -59.206
+      ],
+      "muzzle": [
+        53.742,
+        30.747
+      ]
+    },
+    "05": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -21.018,
+        -13.964
+      ],
+      "fan_fr": [
+        11.027,
+        -46.168
+      ],
+      "fan_rl": [
+        -40.199,
+        -2.675
+      ],
+      "fan_rr": [
+        19.217,
+        -62.388
+      ],
+      "muzzle": [
+        63.194,
+        23.013
+      ]
+    },
+    "06": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -16.587,
+        -11.477
+      ],
+      "fan_fr": [
+        5.485,
+        -47.26
+      ],
+      "fan_rl": [
+        -32.12,
+        2.108
+      ],
+      "fan_rr": [
+        8.806,
+        -64.241
+      ],
+      "muzzle": [
+        70.218,
+        14.189
+      ]
+    },
+    "07": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -11.519,
+        -9.618
+      ],
+      "fan_fr": [
+        -0.266,
+        -47.606
+      ],
+      "fan_rl": [
+        -22.807,
+        5.741
+      ],
+      "fan_rr": [
+        -1.943,
+        -64.695
+      ],
+      "muzzle": [
+        74.543,
+        4.615
+      ]
+    },
+    "08": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -6.008,
+        -8.458
+      ],
+      "fan_fr": [
+        -6.008,
+        -47.191
+      ],
+      "fan_rl": [
+        -12.617,
+        8.083
+      ],
+      "fan_rr": [
+        -12.617,
+        -63.732
+      ],
+      "muzzle": [
+        76.003,
+        -5.342
+      ]
+    },
+    "09": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -0.266,
+        -8.043
+      ],
+      "fan_fr": [
+        -11.519,
+        -46.031
+      ],
+      "fan_rl": [
+        -1.943,
+        9.046
+      ],
+      "fan_rr": [
+        -22.807,
+        -61.39
+      ],
+      "muzzle": [
+        74.543,
+        -15.299
+      ]
+    },
+    "10": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        5.485,
+        -8.389
+      ],
+      "fan_fr": [
+        -16.587,
+        -44.172
+      ],
+      "fan_rl": [
+        8.806,
+        8.592
+      ],
+      "fan_rr": [
+        -32.12,
+        -57.757
+      ],
+      "muzzle": [
+        70.218,
+        -24.873
+      ]
+    },
+    "11": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        11.027,
+        -9.481
+      ],
+      "fan_fr": [
+        -21.018,
+        -41.685
+      ],
+      "fan_rl": [
+        19.217,
+        6.739
+      ],
+      "fan_rr": [
+        -40.199,
+        -52.974
+      ],
+      "muzzle": [
+        63.194,
+        -33.697
+      ]
+    },
+    "12": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        16.144,
+        -11.278
+      ],
+      "fan_fr": [
+        -24.641,
+        -38.665
+      ],
+      "fan_rl": [
+        28.889,
+        3.557
+      ],
+      "fan_rr": [
+        -46.733,
+        -47.224
+      ],
+      "muzzle": [
+        53.742,
+        -41.431
+      ]
+    },
+    "13": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        20.641,
+        -13.711
+      ],
+      "fan_fr": [
+        -27.317,
+        -35.229
+      ],
+      "fan_rl": [
+        37.451,
+        -0.83
+      ],
+      "fan_rr": [
+        -51.471,
+        -40.729
+      ],
+      "muzzle": [
+        42.225,
+        -47.778
+      ]
+    },
+    "14": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        24.345,
+        -16.686
+      ],
+      "fan_fr": [
+        -28.943,
+        -31.508
+      ],
+      "fan_rl": [
+        44.574,
+        -6.255
+      ],
+      "fan_rr": [
+        -54.231,
+        -33.738
+      ],
+      "muzzle": [
+        29.085,
+        -52.495
+      ]
+    },
+    "15": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        27.113,
+        -20.089
+      ],
+      "fan_fr": [
+        -29.457,
+        -27.646
+      ],
+      "fan_rl": [
+        49.984,
+        -12.509
+      ],
+      "fan_rr": [
+        -54.907,
+        -26.52
+      ],
+      "muzzle": [
+        14.828,
+        -55.399
+      ]
+    },
+    "16": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        28.839,
+        -23.79
+      ],
+      "fan_fr": [
+        -28.839,
+        -23.79
+      ],
+      "fan_rl": [
+        53.473,
+        -19.352
+      ],
+      "fan_rr": [
+        -53.473,
+        -19.352
+      ],
+      "muzzle": [
+        0.0,
+        -56.38
+      ]
+    },
+    "17": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        29.457,
+        -27.646
+      ],
+      "fan_fr": [
+        -27.113,
+        -20.089
+      ],
+      "fan_rl": [
+        54.907,
+        -26.52
+      ],
+      "fan_rr": [
+        -49.984,
+        -12.509
+      ],
+      "muzzle": [
+        -14.827,
+        -55.399
+      ]
+    },
+    "18": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        28.943,
+        -31.508
+      ],
+      "fan_fr": [
+        -24.345,
+        -16.686
+      ],
+      "fan_rl": [
+        54.231,
+        -33.738
+      ],
+      "fan_rr": [
+        -44.574,
+        -6.255
+      ],
+      "muzzle": [
+        -29.085,
+        -52.495
+      ]
+    },
+    "19": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        27.317,
+        -35.229
+      ],
+      "fan_fr": [
+        -20.641,
+        -13.711
+      ],
+      "fan_rl": [
+        51.471,
+        -40.729
+      ],
+      "fan_rr": [
+        -37.451,
+        -0.83
+      ],
+      "muzzle": [
+        -42.225,
+        -47.778
+      ]
+    },
+    "20": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        24.641,
+        -38.665
+      ],
+      "fan_fr": [
+        -16.144,
+        -11.278
+      ],
+      "fan_rl": [
+        46.733,
+        -47.224
+      ],
+      "fan_rr": [
+        -28.889,
+        3.557
+      ],
+      "muzzle": [
+        -53.742,
+        -41.431
+      ]
+    },
+    "21": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        21.018,
+        -41.685
+      ],
+      "fan_fr": [
+        -11.027,
+        -9.481
+      ],
+      "fan_rl": [
+        40.199,
+        -52.974
+      ],
+      "fan_rr": [
+        -19.217,
+        6.739
+      ],
+      "muzzle": [
+        -63.194,
+        -33.697
+      ]
+    },
+    "22": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        16.587,
+        -44.172
+      ],
+      "fan_fr": [
+        -5.485,
+        -8.389
+      ],
+      "fan_rl": [
+        32.12,
+        -57.757
+      ],
+      "fan_rr": [
+        -8.806,
+        8.592
+      ],
+      "muzzle": [
+        -70.218,
+        -24.873
+      ]
+    },
+    "23": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        11.519,
+        -46.031
+      ],
+      "fan_fr": [
+        0.266,
+        -8.043
+      ],
+      "fan_rl": [
+        22.807,
+        -61.39
+      ],
+      "fan_rr": [
+        1.943,
+        9.046
+      ],
+      "muzzle": [
+        -74.543,
+        -15.299
+      ]
+    },
+    "24": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        6.008,
+        -47.191
+      ],
+      "fan_fr": [
+        6.008,
+        -8.458
+      ],
+      "fan_rl": [
+        12.617,
+        -63.732
+      ],
+      "fan_rr": [
+        12.617,
+        8.083
+      ],
+      "muzzle": [
+        -76.003,
+        -5.342
+      ]
+    },
+    "25": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        0.266,
+        -47.606
+      ],
+      "fan_fr": [
+        11.519,
+        -9.618
+      ],
+      "fan_rl": [
+        1.943,
+        -64.695
+      ],
+      "fan_rr": [
+        22.807,
+        5.741
+      ],
+      "muzzle": [
+        -74.543,
+        4.615
+      ]
+    },
+    "26": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -5.485,
+        -47.26
+      ],
+      "fan_fr": [
+        16.587,
+        -11.477
+      ],
+      "fan_rl": [
+        -8.806,
+        -64.241
+      ],
+      "fan_rr": [
+        32.12,
+        2.108
+      ],
+      "muzzle": [
+        -70.218,
+        14.189
+      ]
+    },
+    "27": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -11.027,
+        -46.168
+      ],
+      "fan_fr": [
+        21.018,
+        -13.964
+      ],
+      "fan_rl": [
+        -19.217,
+        -62.388
+      ],
+      "fan_rr": [
+        40.199,
+        -2.675
+      ],
+      "muzzle": [
+        -63.194,
+        23.013
+      ]
+    },
+    "28": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -16.144,
+        -44.371
+      ],
+      "fan_fr": [
+        24.641,
+        -16.984
+      ],
+      "fan_rl": [
+        -28.889,
+        -59.206
+      ],
+      "fan_rr": [
+        46.733,
+        -8.425
+      ],
+      "muzzle": [
+        -53.742,
+        30.747
+      ]
+    },
+    "29": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -20.641,
+        -41.938
+      ],
+      "fan_fr": [
+        27.317,
+        -20.42
+      ],
+      "fan_rl": [
+        -37.451,
+        -54.819
+      ],
+      "fan_rr": [
+        51.471,
+        -14.92
+      ],
+      "muzzle": [
+        -42.225,
+        37.094
+      ]
+    },
+    "30": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -24.345,
+        -38.963
+      ],
+      "fan_fr": [
+        28.943,
+        -24.141
+      ],
+      "fan_rl": [
+        -44.574,
+        -49.394
+      ],
+      "fan_rr": [
+        54.231,
+        -21.911
+      ],
+      "muzzle": [
+        -29.085,
+        41.811
+      ]
+    },
+    "31": {
+      "origin": [
+        96.0,
+        110.517
+      ],
+      "fan_fl": [
+        -27.113,
+        -35.56
+      ],
+      "fan_fr": [
+        29.457,
+        -28.003
+      ],
+      "fan_rl": [
+        -49.984,
+        -43.14
+      ],
+      "fan_rr": [
+        54.907,
+        -29.129
+      ],
+      "muzzle": [
+        -14.827,
+        44.715
+      ]
+    }
+  },
+  "proposed_offsets": {
+    "WithIdleOverlay@ROTOR_FL Offset": [
+      -128,
+      615,
+      801
+    ],
+    "WithIdleOverlay@ROTOR_FR Offset": [
+      -128,
+      -615,
+      801
+    ],
+    "WithIdleOverlay@ROTOR_RL Offset": [
+      -269,
+      1141,
+      801
+    ],
+    "WithIdleOverlay@ROTOR_RR Offset": [
+      -269,
+      -1141,
+      801
+    ],
+    "Armament LocalOffset": [
+      1621,
+      0,
+      154
+    ],
+    "wdist_per_bu": 557.279,
+    "status": "proposed from Blender coordinates; unverified in engine"
+  }
+}
