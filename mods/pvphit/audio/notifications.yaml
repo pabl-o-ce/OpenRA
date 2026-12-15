@@ -13,9 +13,10 @@ Speech:
 		AbombReady:
 			Group: furnace-announcements
 			Priority: 0
-		AirUnitLost:
+		AirUnitLost: pvphit|audio/presentation/air-unit-lost.wav
+			UseFullPath: true
 			Group: furnace-announcements
-			Priority: 0
+			Priority: 1
 		AlliedForcesApproaching:
 			Group: furnace-announcements
 			Priority: 0
@@ -299,7 +300,8 @@ Speech:
 		TimerStopped:
 			Group: furnace-announcements
 			Priority: 0
-		Training:
+		Training: pvphit|audio/presentation/training.wav
+			UseFullPath: true
 			Group: furnace-announcements
 			Priority: 0
 		TwentyMinutesRemaining:
@@ -314,9 +316,10 @@ Speech:
 		UnitFull:
 			Group: furnace-announcements
 			Priority: 0
-		UnitLost:
+		UnitLost: pvphit|audio/presentation/unit-lost.wav
+			UseFullPath: true
 			Group: furnace-announcements
-			Priority: 0
+			Priority: 1
 		UnitReady: pvphit|audio/presentation/unit-ready.wav
 			UseFullPath: true
 			Group: furnace-announcements

@@ -1,8 +1,8 @@
 {
   "source": "tools/build_presentation.py",
-  "source_sha256": "c073a7801073ebe07ea181c94935cd2cda8b4da94a89a6d0b5e79f1b3bfbac12",
+  "source_sha256": "e8334a910eb5240983db30d5ca946d58d84c743a5c53047ff2c816e41836a5fe",
   "provenance": "Original synthesis and procedural SVG; repository FreeSans font; no external samples or artwork.",
-  "budget": 56,
+  "budget": 59,
   "sample_clips_preserved": 12,
   "new_clips": [
     {
@@ -532,6 +532,42 @@
       "seconds": 0.3,
       "peak_dbfs": -16.66,
       "sha256": "b8bdb6dde6196d5c34df58fcdfc484fc854dcdf0f60588a5cb8a4fb947c326ae"
+    },
+    {
+      "name": "unit-lost",
+      "category": "alert",
+      "event": "UnitLost",
+      "role": "",
+      "kind": "unit-lost",
+      "variant": 0,
+      "path": "audio/presentation/unit-lost.wav",
+      "seconds": 0.31,
+      "peak_dbfs": -16.71,
+      "sha256": "6e15d564567db4671e45ffe818ec138cbf5556d3ead036c7844d02d219377af0"
+    },
+    {
+      "name": "air-unit-lost",
+      "category": "alert",
+      "event": "AirUnitLost",
+      "role": "",
+      "kind": "air-unit-lost",
+      "variant": 0,
+      "path": "audio/presentation/air-unit-lost.wav",
+      "seconds": 0.5,
+      "peak_dbfs": -16.66,
+      "sha256": "27d9237579af268333e3da62ee6d32dec0911200ce89ae6731684a188ee1f0aa"
+    },
+    {
+      "name": "training",
+      "category": "alert",
+      "event": "Training",
+      "role": "",
+      "kind": "training",
+      "variant": 0,
+      "path": "audio/presentation/training.wav",
+      "seconds": 0.22,
+      "peak_dbfs": -15.51,
+      "sha256": "c868c238170944685a6254e65c7d3dcf5443c1d07878a6c67bf03ff6d3892bb2"
     }
   ],
   "sample_only": "k6-action is retained without a new gameplay action",

@@ -23,7 +23,7 @@ def main():
     result = {'baseline': '300a7643ec', 'clips': {}, 'limits': 'Technical checks only; human acceptance pending.'}
     counts = Counter(e['category'] for e in manifest['new_clips'])
     counts.update({'weapon-impact': 6, 'command': 5, 'alert': 1})
-    assert dict(counts) == {'weapon-impact': 18, 'destruction': 6, 'machinery': 7, 'command': 19, 'alert': 6}
+    assert dict(counts) == {'weapon-impact': 18, 'destruction': 6, 'machinery': 7, 'command': 19, 'alert': 9}
     result['inventory'] = dict(counts)
     for entry in manifest['new_clips']:
         path = MOD/entry['path']

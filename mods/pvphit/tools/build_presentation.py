@@ -19,7 +19,9 @@ ROOT = MOD.parents[1]
 RATE = 44100
 PREFIX = 'pvphit|audio/presentation/'
 ALERTS = {'BaseAttack': 'base-attack', 'InsufficientFunds': 'funds', 'SilosNeeded': 'storage',
-          'ConstructionComplete': 'construction-complete', 'UnitReady': 'unit-ready'}
+          'ConstructionComplete': 'construction-complete', 'UnitReady': 'unit-ready',
+          # Previously silent inherited notifications (2026-12-03): original synthesized tones.
+          'UnitLost': 'unit-lost', 'AirUnitLost': 'air-unit-lost', 'Training': 'training'}
 
 
 def inventory():
@@ -47,7 +49,7 @@ def inventory():
                     f'{role} {kind} order/selection', role, kind, i)
     for event, name in ALERTS.items():
         add(name, 'alert', event, '', name)
-    assert len(entries) == 44
+    assert len(entries) == 47
     return entries
 
 
@@ -62,6 +64,9 @@ def synth(entry):
         'funds': [(0, 520), (.18, 420)], 'storage': [(0, 430), (.11, 430), (.32, 620)],
         'construction-complete': [(0, 480), (.16, 640), (.32, 960)],
         'unit-ready': [(0, 640), (.14, 960)],
+        'unit-lost': [(0, 760), (.15, 540)],
+        'air-unit-lost': [(0, 860), (.17, 640), (.34, 470)],
+        'training': [(0, 700), (.06, 880)],
     }
     if kind in tones:
         duration = max(t for t, _ in tones[kind]) + .16
@@ -171,7 +176,7 @@ def build(root):
     for name in names:
         clip = ALERTS.get(name)
         path = PREFIX+clip+'.wav' if clip else 'pvphit|audio/presentation-sample/low-power.wav' if name == 'LowPower' else ''
-        priority = 3 if name in ('Win', 'Lose', 'Leave', 'MissionAccomplished', 'MissionFailed') else 2 if name == 'BaseAttack' else 1 if name in ('LowPower', 'InsufficientFunds', 'SilosNeeded') else 0
+        priority = 3 if name in ('Win', 'Lose', 'Leave', 'MissionAccomplished', 'MissionFailed') else 2 if name == 'BaseAttack' else 1 if name in ('LowPower', 'InsufficientFunds', 'SilosNeeded', 'UnitLost', 'AirUnitLost') else 0
         notifications += f'\t\t{name}:' + (' '+path if path else '') + '\n'
         if path:
             notifications += '\t\t\tUseFullPath: true\n'
@@ -182,7 +187,7 @@ def build(root):
     branding(root)
     receipt = {'source': 'tools/build_presentation.py', 'source_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                'provenance': 'Original synthesis and procedural SVG; repository FreeSans font; no external samples or artwork.',
-               'budget': 56, 'sample_clips_preserved': 12, 'new_clips': entries,
+               'budget': 59, 'sample_clips_preserved': 12, 'new_clips': entries,
                'sample_only': 'k6-action is retained without a new gameplay action',
                'dependencies': {'font_sha256': hashlib.sha256((ROOT/'mods/common/FreeSansBold.ttf').read_bytes()).hexdigest(),
                                 'inherited_notifications_sha256': hashlib.sha256((ROOT/'mods/ra/audio/notifications.yaml').read_bytes()).hexdigest()}}
