@@ -1,0 +1,21 @@
+{
+  "baseline": ".work/infantry-warden-anim-20261203/baseline.json",
+  "scope": "git-tracked files under mods/pvphit",
+  "preexisting_files_changed": [
+    "art/directorate-expansion-runtime/cinder/icon.png",
+    "art/directorate-expansion-runtime/lance/icon.png",
+    "fluent/furnace.ftl",
+    "mod.yaml"
+  ],
+  "shared_products": {
+    "roster-run.gif": "acc470ddd0baa341be43091a6746da607a6aa8a2d9870a245c747960f4930f21",
+    "native-roster.png": "ef2cf6341c1f452d0781ab317fc94e3afdbd1e2961ee40c9606dd562e8411243"
+  },
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/scout/body.png": "07eb15915cb68be4c9647f53d4983e69fba74d8266edf9fc9cd6aaed3525d6f9",
+    "art/vehicles/scout/turret.png": "7943fecefa1e28734fc482129557a2c0d10c4f8abf9ee249b06cc406e851aec7",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d"
+  }
+}

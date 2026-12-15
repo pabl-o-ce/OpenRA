@@ -1,0 +1,627 @@
+{
+  "status": "offline infantry still design candidates (Phase 1); not wired into the live mod",
+  "decisions": "2.2 BU soldier, 64x64 frame, scale 0.5 (owner, 2026-12-03)",
+  "assets": {
+    "trooper": {
+      "title": "Line Trooper",
+      "proposed_role": "Basic anti-infantry / short carbine, rebreather, compact cell",
+      "source": "art/source/army-expansion-infantry/trooper.blend",
+      "source_sha256": "c5b503bb5b427d955eddf1601bcad46722a400662b56f7f424a46a7233f6e8e8",
+      "anchor_px": [
+        32.0,
+        51.94
+      ],
+      "fit": {
+        "stride-2": {
+          "bounds": [
+            13,
+            8,
+            54,
+            54
+          ],
+          "margin_px": 8
+        },
+        "stride-0": {
+          "bounds": [
+            20,
+            10,
+            42,
+            60
+          ],
+          "margin_px": 3
+        },
+        "lying-0": {
+          "bounds": [
+            3,
+            30,
+            60,
+            60
+          ],
+          "margin_px": 3
+        },
+        "rest": {
+          "bounds": [
+            9,
+            7,
+            53,
+            57
+          ],
+          "margin_px": 6
+        },
+        "stand_px_tall_native": 25.5
+      }
+    },
+    "breacher": {
+      "title": "Coil Breacher",
+      "proposed_role": "Anti-armor and anti-air / shoulder induction tube, cyan coils",
+      "source": "art/source/army-expansion-infantry/breacher.blend",
+      "source_sha256": "dc2c39c090b616de3d0e388087c5ba2b2f517b02299af33354976308ee1226f4",
+      "anchor_px": [
+        32.0,
+        51.94
+      ],
+      "fit": {
+        "stride-2": {
+          "bounds": [
+            13,
+            8,
+            55,
+            54
+          ],
+          "margin_px": 8
+        },
+        "stride-0": {
+          "bounds": [
+            19,
+            4,
+            44,
+            60
+          ],
+          "margin_px": 3
+        },
+        "lying-0": {
+          "bounds": [
+            3,
+            30,
+            58,
+            56
+          ],
+          "margin_px": 3
+        },
+        "rest": {
+          "bounds": [
+            9,
+            2,
+            54,
+            57
+          ],
+          "margin_px": 2
+        },
+        "stand_px_tall_native": 27.5
+      }
+    },
+    "engineer": {
+      "title": "Foundry Engineer",
+      "proposed_role": "Capture and repair / tool rig with crane arm, amber work lamp",
+      "source": "art/source/army-expansion-infantry/engineer.blend",
+      "source_sha256": "917974ad7f4f90a4177ca018ae9d7160251a088e4315baf35677c819227b1868",
+      "anchor_px": [
+        32.0,
+        51.94
+      ],
+      "fit": {
+        "stride-2": {
+          "bounds": [
+            13,
+            2,
+            46,
+            54
+          ],
+          "margin_px": 2
+        },
+        "stride-0": {
+          "bounds": [
+            21,
+            9,
+            49,
+            60
+          ],
+          "margin_px": 3
+        },
+        "lying-0": {
+          "bounds": [
+            3,
+            30,
+            59,
+            56
+          ],
+          "margin_px": 3
+        },
+        "rest": {
+          "bounds": [
+            14,
+            2,
+            49,
+            57
+          ],
+          "margin_px": 2
+        },
+        "stand_px_tall_native": 27.0
+      }
+    }
+  },
+  "frame_size": [
+    64,
+    64
+  ],
+  "scale": 0.5,
+  "ortho_scale": 2.45,
+  "camera_target_z": 1.03,
+  "renderer_scripts": {
+    "infantry_visuals.py": "5de4b5842b3889efc2643177130ca8bb6fd22cd0beb86afdcd6c81a9bc34e5b2",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "blender": "5.3.0",
+  "review_scripts": {
+    "review_infantry_visuals.py": "1bcd6784e44ff457ad3b86fa2a80ff55ef1c5389fd63515004abe97246d07157",
+    "review_infantry_sizing.py": "7e80b91bc3460552b216cb90a063f739054616b7938eeba30a8a9c7b96fae139",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97"
+  },
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/scout/body.png": "07eb15915cb68be4c9647f53d4983e69fba74d8266edf9fc9cd6aaed3525d6f9",
+    "art/vehicles/scout/turret.png": "7943fecefa1e28734fc482129557a2c0d10c4f8abf9ee249b06cc406e851aec7",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d",
+    "art/directorate-expansion/cinder/intact/00.png": "bf42002afd1ca5505689cdfb2cb7d453cb16b4a42f5e55bbc833e1fb925d28dc",
+    "art/core-buildings/hq/idle.png": "2aa58d59c5c43aead03c3bc91aca238936fe5b21b9a93d9678e9dc9518299070"
+  },
+  "frames": {
+    "breacher/hero.png": {
+      "sha256": "d74f544457ab6ce4c14c658caa718e5b94a5b7f9924d1225efd2b203e96480c9",
+      "rgba_sha256": "78638be4fb625104eea6a047fb96feefc09d725bab26d9494e8e838d761fa713",
+      "size": 320,
+      "alpha_bounds": [
+        102,
+        18,
+        270,
+        286
+      ]
+    },
+    "breacher/probe/lying-0.png": {
+      "sha256": "86ef281b9524017287348d03ac25a6a7991b4edc639d89cf3da1e156496a4611",
+      "rgba_sha256": "3ae35b8e64291b8d34e183f68cf601dd56696cb001d9b74d9bfe38337402db8d",
+      "size": 64,
+      "alpha_bounds": [
+        3,
+        30,
+        58,
+        56
+      ]
+    },
+    "breacher/probe/stride-0.png": {
+      "sha256": "bf0ea83032122e75df8c4c57a65ea6daba491c6e5b2448c24cc1e1d272cefe04",
+      "rgba_sha256": "c017efb71e53925851d1c60c8577971e8545715f8e560835a074226f9bd3480f",
+      "size": 64,
+      "alpha_bounds": [
+        19,
+        4,
+        44,
+        60
+      ]
+    },
+    "breacher/probe/stride-2.png": {
+      "sha256": "7bdb66b85785483edff6c36384ac3a51979fffa68f57082f49af25d0cf3a6e53",
+      "rgba_sha256": "d86845322a70df490d87dd3a68fd3814ab8ee7a323b2db13fc7fdeb77507fb6b",
+      "size": 64,
+      "alpha_bounds": [
+        13,
+        8,
+        55,
+        54
+      ]
+    },
+    "breacher/rest/0.png": {
+      "sha256": "8a135ea27cc14dbead56f3459596305278317c40fab90731020539344d780b43",
+      "rgba_sha256": "3067ebc0edbfd821aac0489819e6829fe305d06939d419b3b6339ef55005654d",
+      "size": 64,
+      "alpha_bounds": [
+        18,
+        4,
+        44,
+        56
+      ]
+    },
+    "breacher/rest/1.png": {
+      "sha256": "efabbf981d68de89d5ab8b05e633dfa6880283e476d36b3c2dc95358059e3229",
+      "rgba_sha256": "74064a9570e3bd086fd7063a5ac1d4a6533f046daa6f3d782f32c41a3de6120e",
+      "size": 64,
+      "alpha_bounds": [
+        20,
+        3,
+        54,
+        57
+      ]
+    },
+    "breacher/rest/2.png": {
+      "sha256": "f01e96dbfe0eb45c180b98b441777c12c1cdb26454faada1e9c28433dcd382e0",
+      "rgba_sha256": "eb5ee2b6a413f8895fae8281f520992b4b5bac1c61f411720cec48b0f5df3253",
+      "size": 64,
+      "alpha_bounds": [
+        13,
+        8,
+        52,
+        56
+      ]
+    },
+    "breacher/rest/3.png": {
+      "sha256": "b1ea828a816124813035e04ca90c11cc3fe862be3f23c7ef64a51c432a7382a3",
+      "rgba_sha256": "88e86df32bfee161380e3a75e2968b5e7b8ce4888e04417d3366c8b32d39db1d",
+      "size": 64,
+      "alpha_bounds": [
+        11,
+        2,
+        44,
+        55
+      ]
+    },
+    "breacher/rest/4.png": {
+      "sha256": "7255e67082f5585b4ed9c5affb861df9c32f141ea8456559bc88c39277011018",
+      "rgba_sha256": "952cbd4848c925ca09b2302c837414ff6e61d9c1d1b4753df905d1eb38358394",
+      "size": 64,
+      "alpha_bounds": [
+        18,
+        2,
+        44,
+        54
+      ]
+    },
+    "breacher/rest/5.png": {
+      "sha256": "ae6d4a8aa79259fc8044f985e45aa59a2048a2e12662305517b9673a50a92895",
+      "rgba_sha256": "644011837dea8ce92d799efff89fba4d7d0e9f9fb62c49be0c4aadc55971b8ff",
+      "size": 64,
+      "alpha_bounds": [
+        9,
+        7,
+        43,
+        55
+      ]
+    },
+    "breacher/rest/6.png": {
+      "sha256": "6d180549b2067642143d0c5012cf9ec1aa9fbcd53eb5ce267bc7059975e14462",
+      "rgba_sha256": "66376e89b1717725f4c22757b81f7c24d7833eac39d8ff191888a23271a3dbc8",
+      "size": 64,
+      "alpha_bounds": [
+        11,
+        8,
+        50,
+        56
+      ]
+    },
+    "breacher/rest/7.png": {
+      "sha256": "bc83695c8d045bce9dda6e36fd263a17a34c5d145e4cc798fa2281d9f4c16231",
+      "rgba_sha256": "11160aab7950d06417d97a2ad295f5adc651c0f47949b7e8d5cb74d917a09c9e",
+      "size": 64,
+      "alpha_bounds": [
+        20,
+        7,
+        52,
+        57
+      ]
+    },
+    "engineer/hero.png": {
+      "sha256": "5ba389029ca810dc9d8c0864b5fc5f7535c46401b146d8fdd56ea1e56bd0428f",
+      "rgba_sha256": "8fd869b880bce301a2f58f9a4e63f9212c8cab0c48f6c444288a0fc7efb20a0c",
+      "size": 320,
+      "alpha_bounds": [
+        113,
+        21,
+        219,
+        286
+      ]
+    },
+    "engineer/probe/lying-0.png": {
+      "sha256": "c40a2d4d930aec59bf58a6ff3127318d6818d4cb2387969486f10e93e6bc49d2",
+      "rgba_sha256": "824b23aca843016df094bdb91b02eb0c87b07d60dffc84f3c38e1ec227248ea4",
+      "size": 64,
+      "alpha_bounds": [
+        3,
+        30,
+        59,
+        56
+      ]
+    },
+    "engineer/probe/stride-0.png": {
+      "sha256": "3364023cd1ed5381bac32bfbd33f5c27ec8e429e5d30b05ff26986a3fb49b373",
+      "rgba_sha256": "b42a84ba44e93c6231f93182491755dceb47763242fb8c3ec10ce35c9e669115",
+      "size": 64,
+      "alpha_bounds": [
+        21,
+        9,
+        49,
+        60
+      ]
+    },
+    "engineer/probe/stride-2.png": {
+      "sha256": "f6b9cff3674e75859a06146af65bb633128db92b6dceff1f1a8d529fdf4b27aa",
+      "rgba_sha256": "0bee2f46d33e678b5f3cd828ff9e3c68901a8f48223d11b68784db0c15b6470f",
+      "size": 64,
+      "alpha_bounds": [
+        13,
+        2,
+        46,
+        54
+      ]
+    },
+    "engineer/rest/0.png": {
+      "sha256": "4138f4add3d94a04b7056cbfcdfb33db19b998bccadf5a5261c8fb2bd9621c02",
+      "rgba_sha256": "f532ae2df3ccb347300866d6b7a3ba964f46e9caaf561cd0673f2fc8294a0094",
+      "size": 64,
+      "alpha_bounds": [
+        21,
+        6,
+        49,
+        56
+      ]
+    },
+    "engineer/rest/1.png": {
+      "sha256": "fa31dce1f80ff788e3a416793a0315bf985bb17896942a8aa8d68da99c11105c",
+      "rgba_sha256": "ed6bbaa373bcca0b58e13e166e9c9ae44c2d5e08570da99fcaae19711c671368",
+      "size": 64,
+      "alpha_bounds": [
+        22,
+        4,
+        44,
+        57
+      ]
+    },
+    "engineer/rest/2.png": {
+      "sha256": "cd1e60bc7544e4a6fc12ad9fcc0981f8bb1320d8eeed6ef2cfe26e8b7679fc62",
+      "rgba_sha256": "b1fd077a1494022696e73271130cd9ff966dfc578e096321570c4138b12a88fc",
+      "size": 64,
+      "alpha_bounds": [
+        24,
+        2,
+        40,
+        56
+      ]
+    },
+    "engineer/rest/3.png": {
+      "sha256": "8223e5adfd86b9b553122f1e5c95f66c474db47c1571b58ee18cc73da9aeb33c",
+      "rgba_sha256": "b7eaaeb5c4bb435b95734cb31a143fcaca2c634a08b6b88563e95a1c29ed2733",
+      "size": 64,
+      "alpha_bounds": [
+        17,
+        6,
+        44,
+        55
+      ]
+    },
+    "engineer/rest/4.png": {
+      "sha256": "e03c5ef0ecf82e2b0b937163b001b4f32b71f3566b68a8078573802f1e3c7b8e",
+      "rgba_sha256": "50ba46a576557fdebcb6b442a8b27647e6e50cbf169271b0d101c46ed0ae1028",
+      "size": 64,
+      "alpha_bounds": [
+        14,
+        7,
+        42,
+        54
+      ]
+    },
+    "engineer/rest/5.png": {
+      "sha256": "d4933bc2a9773ff6b8736769feae6c53830e85b5db54ea5a64a4fa5c5237e2e4",
+      "rgba_sha256": "747acecd81ec42c07aa7dd8f6c3e7a1bbb817521bc4bf9f7177f8f2223cf9e08",
+      "size": 64,
+      "alpha_bounds": [
+        19,
+        7,
+        41,
+        55
+      ]
+    },
+    "engineer/rest/6.png": {
+      "sha256": "58e7a3847ead04a86c2f1366b062c5ba2b2ba76d5c50583d5fba7b76a82d6fbe",
+      "rgba_sha256": "4d8c72d652fd2f0959893da8ab0fc56afa3d5e989101bcdf7765d22573a107f6",
+      "size": 64,
+      "alpha_bounds": [
+        23,
+        8,
+        39,
+        56
+      ]
+    },
+    "engineer/rest/7.png": {
+      "sha256": "1a0dda39603a2fe631276689d011cfbeff352320f1a8162a20d387a1102099b8",
+      "rgba_sha256": "422c90d703fa4b9cb62b9188ccb281c70fb018517c1444959331a15673070ef2",
+      "size": 64,
+      "alpha_bounds": [
+        19,
+        6,
+        47,
+        57
+      ]
+    },
+    "trooper/hero.png": {
+      "sha256": "ce1a936a6199d62ffc43a2cdc0e45b61706bbf357dd93d124969c512ac3375b4",
+      "rgba_sha256": "4f843aac5880db1d8dd4b07e2046d31f5e19ca6af849b97064fc62759b6e4d7b",
+      "size": 320,
+      "alpha_bounds": [
+        110,
+        39,
+        244,
+        286
+      ]
+    },
+    "trooper/probe/lying-0.png": {
+      "sha256": "44f86c9d9f5a268656e431ba52274e2cc092a8054b970fcb3c7552fb1f35130e",
+      "rgba_sha256": "f39ac8dd6d84d74247ef35500e6d7599a980bf328ceec352ee0de3c9f57fbcda",
+      "size": 64,
+      "alpha_bounds": [
+        3,
+        30,
+        60,
+        60
+      ]
+    },
+    "trooper/probe/stride-0.png": {
+      "sha256": "19f416f844d9f555e48db3d8f0b102c9c45f165f17e022ee13a623d4267f7e75",
+      "rgba_sha256": "2d829bd6b1c61d83df114237fbdf7b6c8114112f9eab8f35de21982fa2773a23",
+      "size": 64,
+      "alpha_bounds": [
+        20,
+        10,
+        42,
+        60
+      ]
+    },
+    "trooper/probe/stride-2.png": {
+      "sha256": "6d67c2c8fe0563debafe92328b72ccb9302b00e2258d09b72b14c58442f32bef",
+      "rgba_sha256": "8f3a373a4fa09741d2cb5cefd02fc38732a153c212d509224ce02f22a3028535",
+      "size": 64,
+      "alpha_bounds": [
+        13,
+        8,
+        54,
+        54
+      ]
+    },
+    "trooper/rest/0.png": {
+      "sha256": "4e678dfd1ac2c227ea8f86517e1781b66af0762e7c8ba46f931f59e1684de013",
+      "rgba_sha256": "37695aaf76473c7eae8428f3c0cbd553b8e86a9e61b0afc64c08aa228b51791c",
+      "size": 64,
+      "alpha_bounds": [
+        20,
+        7,
+        42,
+        56
+      ]
+    },
+    "trooper/rest/1.png": {
+      "sha256": "ff7dce6ef6217ec4137358e02ed8fd61080042787a4e52d0ed624d27fc828264",
+      "rgba_sha256": "9d31e95c549b363307dcd0438b8a34bc6b2492752e462f53dbfb39e6a33570c7",
+      "size": 64,
+      "alpha_bounds": [
+        21,
+        7,
+        49,
+        57
+      ]
+    },
+    "trooper/rest/2.png": {
+      "sha256": "3b943c53c025c0536811b9b37dc916b5431d61dfbe97cd0573b21462d71e8511",
+      "rgba_sha256": "b29491ffd3c2fa2a7199b27fbdaf8dfba57c751848be2e90ad0459aba7d8f57b",
+      "size": 64,
+      "alpha_bounds": [
+        24,
+        8,
+        53,
+        56
+      ]
+    },
+    "trooper/rest/3.png": {
+      "sha256": "548d8d784711c41861b3259303a6b4e432c825cad20d5e367edb9fe91140c0cc",
+      "rgba_sha256": "5a7f480355fecd9acb7c326878bdbe59df83b6027a7a654a8209509b65a4e5a4",
+      "size": 64,
+      "alpha_bounds": [
+        21,
+        7,
+        47,
+        55
+      ]
+    },
+    "trooper/rest/4.png": {
+      "sha256": "0106f4297ca198db1b8ae37a46105cd3bcef2ee98fc00a29420dcea84b60bc2f",
+      "rgba_sha256": "e6fbcfaf6bde15ab4d9f3c8164e510f9ef95e91ce48f3e185975ee1b759ad27a",
+      "size": 64,
+      "alpha_bounds": [
+        20,
+        7,
+        42,
+        54
+      ]
+    },
+    "trooper/rest/5.png": {
+      "sha256": "eb030c1c7220c94b7286b140861113e5ac22a752a66abc1c1ca4b2e29af74405",
+      "rgba_sha256": "589ac1f8d5c7f654796651868d6e29a9faa06ec8c466497df740a6bdd9319cfb",
+      "size": 64,
+      "alpha_bounds": [
+        14,
+        7,
+        42,
+        55
+      ]
+    },
+    "trooper/rest/6.png": {
+      "sha256": "ca16cdd8aa3dbdd61d1d1dc6f92bbf43196fbbdec800646623b230ed5589d87d",
+      "rgba_sha256": "48ad4543a4a73cbe1b8049eb11c4b1d5361517ee451049b245b5c3d542226465",
+      "size": 64,
+      "alpha_bounds": [
+        9,
+        8,
+        39,
+        56
+      ]
+    },
+    "trooper/rest/7.png": {
+      "sha256": "1897bb0930c93d64295900338fe2688968bc08d1b0c413435e249b9dfd08632a",
+      "rgba_sha256": "b8b884838b168569340f507345af1c568b682a15a2ef9d91cf64dd6243010d82",
+      "size": 64,
+      "alpha_bounds": [
+        17,
+        7,
+        42,
+        57
+      ]
+    }
+  },
+  "ownership_mask_pixels": {
+    "breacher/rest/0.png": 129,
+    "breacher/rest/1.png": 102,
+    "breacher/rest/2.png": 121,
+    "breacher/rest/3.png": 135,
+    "breacher/rest/4.png": 137,
+    "breacher/rest/5.png": 128,
+    "breacher/rest/6.png": 89,
+    "breacher/rest/7.png": 134,
+    "engineer/rest/0.png": 175,
+    "engineer/rest/1.png": 156,
+    "engineer/rest/2.png": 118,
+    "engineer/rest/3.png": 122,
+    "engineer/rest/4.png": 115,
+    "engineer/rest/5.png": 84,
+    "engineer/rest/6.png": 68,
+    "engineer/rest/7.png": 128,
+    "trooper/rest/0.png": 102,
+    "trooper/rest/1.png": 92,
+    "trooper/rest/2.png": 55,
+    "trooper/rest/3.png": 92,
+    "trooper/rest/4.png": 101,
+    "trooper/rest/5.png": 97,
+    "trooper/rest/6.png": 52,
+    "trooper/rest/7.png": 95
+  },
+  "saved_source_samples_reproduced": [
+    "trooper/rest/0.png",
+    "trooper/rest/3.png",
+    "trooper/probe/stride-2.png",
+    "breacher/rest/0.png",
+    "breacher/rest/3.png",
+    "breacher/probe/stride-2.png",
+    "engineer/rest/0.png",
+    "engineer/rest/3.png",
+    "engineer/probe/stride-2.png"
+  ],
+  "products": {
+    "design-review.png": "8fa30bbfbad43e47042cc7481ba1f4f06697341ac5edb7455f639c338a26d487",
+    "native-roster-comparison.png": "322b0a7118fbd70860d7fcf1cbb00fc8e36561cbe15cd6a7923b0aec9688fc36",
+    "native-silhouettes.png": "56c08db5bcebfd1298146ca374cdc0407476b2f6bf64a8986af983ad5e5241c4",
+    "native-ownership.png": "26cf5d2b26436facc0ac117ef2c35f687eb3420f6d100e1a801b3c0ea94cc435",
+    "native-directions.png": "1322233ced89f206b3b472bcb72885090d54ade078d7b1c9f240b2bdb1914eb9",
+    "fit-probes.png": "072d0ff9f8a75889c12dd9d71517d8d538e691a8d1f1abaa8fbbfd65b826107a"
+  },
+  "preexisting_files_changed": [],
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false
+}

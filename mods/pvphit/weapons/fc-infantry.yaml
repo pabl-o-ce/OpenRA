@@ -1,0 +1,73 @@
+# Kiln Warden infantry weapons. Values: docs/army-expansion/soldier-values-proposal.md,
+# accepted by the owner 2026-12-03. Fire sounds and impact images are placeholders until an audio/effects pass.
+
+FCWardenCarbine:
+	ReloadDelay: 20
+	Range: 5c0
+	Report: pvphit|audio/scout.wav
+	ValidTargets: Ground, GroundActor
+	Projectile: InstantHit
+	Warhead@damage: SpreadDamage
+		Spread: 64
+		Damage: 1100
+		ValidTargets: GroundActor
+		Versus:
+			None: 150
+			Wood: 20
+			Light: 40
+			Heavy: 10
+			Concrete: 10
+		DamageTypes: BulletDeath
+	Warhead@effect: CreateEffect
+		Explosions: piffs
+		ValidTargets: Ground, GroundActor
+
+FCCoilLauncher:
+	ReloadDelay: 55
+	Range: 5c512
+	Report: pvphit|audio/induction.wav
+	ValidTargets: Ground, GroundActor
+	Projectile: Bullet
+		Speed: 700
+		Image: fc-bolt
+		Palette: effect
+		Shadow: false
+	Warhead@damage: SpreadDamage
+		Spread: 128
+		Damage: 5000
+		ValidTargets: GroundActor
+		Versus:
+			None: 25
+			Wood: 70
+			Light: 85
+			Heavy: 100
+			Concrete: 60
+		DamageTypes: ElectricityDeath
+	Warhead@effect: CreateEffect
+		Image: fc-impact
+		Explosions: idle
+		ImpactSounds: pvphit|audio/impact.wav
+		ValidTargets: Ground, GroundActor
+
+# Death types (owner decision 2026-12-03): Cinder weapons burn, Lance and induction/coil weapons
+# electrocute. Only DamageTypes change here; damage numbers stay in their own files.
+FCCinderProjector:
+	Warhead@damage: SpreadDamage
+		DamageTypes: FireDeath
+
+FCLanceDriver:
+	Warhead@damage: SpreadDamage
+		DamageTypes: ElectricityDeath
+
+FCInduction:
+	Warhead@damage: SpreadDamage
+		DamageTypes: ElectricityDeath
+
+# These inherit FCInduction but are not coil weapons: keep their explosion deaths.
+FCScoutGun:
+	Warhead@damage: SpreadDamage
+		DamageTypes: ExplosionDeath
+
+FCMortar:
+	Warhead@damage: SpreadDamage
+		DamageTypes: ExplosionDeath

@@ -1,0 +1,492 @@
+{
+  "status": "Kiln Warden metal (gunmetal + brass) revision of all three Wardens; not wired into the live mod",
+  "decisions": "Kiln Warden style, 80x80 frame at scale 0.5, real rig (owner, 2026-12-03); Trooper and roster looks accepted, then gunmetal + brass requested (owner, 2026-12-03)",
+  "sources": {
+    "trooper": "art/source/army-expansion-infantry/warden-metal/trooper.blend",
+    "breacher": "art/source/army-expansion-infantry/warden-metal/breacher.blend",
+    "engineer": "art/source/army-expansion-infantry/warden-metal/engineer.blend"
+  },
+  "source_sha256": {
+    "trooper": "a86da4abad56e5e386294405bb487656af70701ef028eb9ddadce7189e264f44",
+    "breacher": "b395fc1fb5c5aec4ed15db10c2511c2748658f32a99cd06143b4d2880ffce67f",
+    "engineer": "20057caef3f6881800733984b9cb14e3181d4e0cb762a098c5a81bc604909557"
+  },
+  "blender": "5.3.0",
+  "renderer_scripts": {
+    "infantry_warden_visuals.py": "0f39ca99cc08ab6a09d1b25efb597ce223dd31f610a23d597dc5ffb867977f6f",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "infantry_warden_metal.py": "a96cd93cf1a4e78078d4f4d715b7c634743d21484a4a4a82c98b73a58cc14b42",
+    "infantry_warden_roster.py": "3a8d643d42f2de91a32f5be62f6d5222d32eca6ce76e5c3e733707b5da2e6e91"
+  },
+  "review_scripts": {
+    "review_infantry_warden_metal.py": "32d0c3cf806a66cc5a8cae6c463c75ea2bf4d94143ff4d08bc2d24d2b5333c30",
+    "review_infantry_sizing.py": "7e80b91bc3460552b216cb90a063f739054616b7938eeba30a8a9c7b96fae139",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97"
+  },
+  "render": {
+    "frame": 80,
+    "supersample": 4,
+    "samples": 64,
+    "ortho_scale": 3.0625,
+    "camera_target_z": 1.3
+  },
+  "anchor_px": {
+    "trooper": [
+      40.0,
+      64.01
+    ],
+    "breacher": [
+      40.0,
+      64.01
+    ],
+    "engineer": [
+      40.0,
+      64.01
+    ]
+  },
+  "standing_height_px": {
+    "trooper": 55,
+    "breacher": 56,
+    "engineer": 63
+  },
+  "alpha_identical_to_accepted_ceramic": [
+    "trooper/rest/0.png",
+    "trooper/rest/1.png",
+    "trooper/rest/2.png",
+    "trooper/rest/3.png",
+    "trooper/rest/4.png",
+    "trooper/rest/5.png",
+    "trooper/rest/6.png",
+    "trooper/rest/7.png",
+    "breacher/rest/0.png",
+    "breacher/rest/1.png",
+    "breacher/rest/2.png",
+    "breacher/rest/3.png",
+    "breacher/rest/4.png",
+    "breacher/rest/5.png",
+    "breacher/rest/6.png",
+    "breacher/rest/7.png",
+    "engineer/rest/0.png",
+    "engineer/rest/1.png",
+    "engineer/rest/2.png",
+    "engineer/rest/3.png",
+    "engineer/rest/4.png",
+    "engineer/rest/5.png",
+    "engineer/rest/6.png",
+    "engineer/rest/7.png",
+    "trooper/probe/stride-2.png",
+    "trooper/probe/stride-0.png",
+    "trooper/probe/lying-0.png",
+    "breacher/probe/stride-2.png",
+    "breacher/probe/stride-0.png",
+    "breacher/probe/lying-0.png",
+    "engineer/probe/stride-2.png",
+    "engineer/probe/stride-0.png",
+    "engineer/probe/lying-0.png"
+  ],
+  "frames": {
+    "trooper/rest/0.png": {
+      "sha256": "cb82996257ef4ac7ee0960da298a1992a0196409184a0437ed52d708be30aa66",
+      "alpha_bounds": [
+        19,
+        15,
+        60,
+        70
+      ],
+      "ownership_mask_pixels": 247
+    },
+    "trooper/rest/1.png": {
+      "sha256": "a24d48f63f6886c7587fc3bea9e3a895d1b95c77308b4be27dcedf167d101f37",
+      "alpha_bounds": [
+        22,
+        18,
+        59,
+        73
+      ],
+      "ownership_mask_pixels": 257
+    },
+    "trooper/rest/2.png": {
+      "sha256": "534aa587ea9df7fdd92c3f206e4a5b84295b04e21692a3136d45cc82da975921",
+      "alpha_bounds": [
+        26,
+        20,
+        66,
+        72
+      ],
+      "ownership_mask_pixels": 204
+    },
+    "trooper/rest/3.png": {
+      "sha256": "139d942cbb5fe48d0e65465d128022dbb457126e6bf59b663f8da724b530be0d",
+      "alpha_bounds": [
+        22,
+        20,
+        59,
+        71
+      ],
+      "ownership_mask_pixels": 231
+    },
+    "trooper/rest/4.png": {
+      "sha256": "6f3d3d352b36d5e3f26bf94da4593af2806a6dd6a515396ded26d9bd2fa059a9",
+      "alpha_bounds": [
+        19,
+        19,
+        60,
+        69
+      ],
+      "ownership_mask_pixels": 232
+    },
+    "trooper/rest/5.png": {
+      "sha256": "291ddf194595b42823da2744bc91842e5921f86fea39e8ee19da4af0d7774013",
+      "alpha_bounds": [
+        20,
+        20,
+        57,
+        72
+      ],
+      "ownership_mask_pixels": 219
+    },
+    "trooper/rest/6.png": {
+      "sha256": "d8f945548cf42c33f9b38c9cd22eeed4e36e64b4788b01a264c088ce0aa15a42",
+      "alpha_bounds": [
+        13,
+        18,
+        53,
+        71
+      ],
+      "ownership_mask_pixels": 208
+    },
+    "trooper/rest/7.png": {
+      "sha256": "1b0bd7ee2df18746c11a895cf65cf1947dcc1fe3c8863945196e758120cb4d9e",
+      "alpha_bounds": [
+        19,
+        14,
+        57,
+        71
+      ],
+      "ownership_mask_pixels": 247
+    },
+    "breacher/rest/0.png": {
+      "sha256": "676d6161562fe096d223bc6f33de8ac82a17cf11f006fb881dc25458a23616f0",
+      "alpha_bounds": [
+        18,
+        14,
+        59,
+        70
+      ],
+      "ownership_mask_pixels": 241
+    },
+    "breacher/rest/1.png": {
+      "sha256": "8b5662c21dead7703801e48d5f9a0000aa5da8035e4a560bec6592fed9bfc411",
+      "alpha_bounds": [
+        21,
+        12,
+        67,
+        73
+      ],
+      "ownership_mask_pixels": 266
+    },
+    "breacher/rest/2.png": {
+      "sha256": "c8025787039961f460f2d3023632e68d270bfe03ae0f505150f6c3f21e9d249a",
+      "alpha_bounds": [
+        22,
+        15,
+        65,
+        72
+      ],
+      "ownership_mask_pixels": 271
+    },
+    "breacher/rest/3.png": {
+      "sha256": "582607dc564fcf1b81a93dfbc95e031b398fd2df2b501f796094d512a97bf589",
+      "alpha_bounds": [
+        18,
+        7,
+        58,
+        71
+      ],
+      "ownership_mask_pixels": 258
+    },
+    "breacher/rest/4.png": {
+      "sha256": "e6d8438b6af7c2c9913d2c9e91a3792f8e553e7de3d7d22c1cbba5b2d462deae",
+      "alpha_bounds": [
+        20,
+        8,
+        61,
+        69
+      ],
+      "ownership_mask_pixels": 212
+    },
+    "breacher/rest/5.png": {
+      "sha256": "8ac9510a64c75fbfd889b5d8b47c57d14b0e7fa199e8e10d8db674db6fc796da",
+      "alpha_bounds": [
+        12,
+        17,
+        58,
+        72
+      ],
+      "ownership_mask_pixels": 187
+    },
+    "breacher/rest/6.png": {
+      "sha256": "faaa0cc4cb9a7b36497638d0f49efc3ce7aaab4895348bc7021c1ca7d2a1e53f",
+      "alpha_bounds": [
+        14,
+        18,
+        57,
+        71
+      ],
+      "ownership_mask_pixels": 159
+    },
+    "breacher/rest/7.png": {
+      "sha256": "e1d1bdc2d501fb17044d1cacf3a29a913dc0a4a282db82c54278cf52fb52cae3",
+      "alpha_bounds": [
+        21,
+        15,
+        61,
+        71
+      ],
+      "ownership_mask_pixels": 199
+    },
+    "engineer/rest/0.png": {
+      "sha256": "cb169bdbcf5174201e253f922d1377954258c3bc847e297447854d51f135702d",
+      "alpha_bounds": [
+        22,
+        7,
+        61,
+        70
+      ],
+      "ownership_mask_pixels": 193
+    },
+    "engineer/rest/1.png": {
+      "sha256": "fbb7205196af3bc768a9505707557f865284429b57dc0f1b2665b787f0e091cb",
+      "alpha_bounds": [
+        25,
+        7,
+        62,
+        73
+      ],
+      "ownership_mask_pixels": 212
+    },
+    "engineer/rest/2.png": {
+      "sha256": "29ce10ceb60d612bdb3ddac476a60045a5eef9ff1c4f0e08002c95f816142b37",
+      "alpha_bounds": [
+        22,
+        7,
+        60,
+        72
+      ],
+      "ownership_mask_pixels": 207
+    },
+    "engineer/rest/3.png": {
+      "sha256": "c2c295bce8595e97907b2fd763de350b2bd17f660b7996aa347289a2adf564e8",
+      "alpha_bounds": [
+        21,
+        7,
+        54,
+        71
+      ],
+      "ownership_mask_pixels": 181
+    },
+    "engineer/rest/4.png": {
+      "sha256": "c6e91d6d7b9ba7612244c050e25ead41f70840f933a5c4f7c7fb3db6c920e28f",
+      "alpha_bounds": [
+        18,
+        13,
+        57,
+        69
+      ],
+      "ownership_mask_pixels": 161
+    },
+    "engineer/rest/5.png": {
+      "sha256": "1672a00b5ddaebeeafa27daa33858f6b264749e21e4b7fd13eb3e2a022cc9b94",
+      "alpha_bounds": [
+        17,
+        20,
+        54,
+        72
+      ],
+      "ownership_mask_pixels": 160
+    },
+    "engineer/rest/6.png": {
+      "sha256": "353aa8aa7a744c091f40f81901f4e82edcedcc7be2ab41342a1b26cad3ae3d32",
+      "alpha_bounds": [
+        19,
+        20,
+        57,
+        71
+      ],
+      "ownership_mask_pixels": 154
+    },
+    "engineer/rest/7.png": {
+      "sha256": "a63cb92a93caf556fdd86354c87a84c045cc9e1f210e2e65b0d641b83f1967d7",
+      "alpha_bounds": [
+        25,
+        12,
+        58,
+        71
+      ],
+      "ownership_mask_pixels": 159
+    },
+    "trooper/probe/stride-2.png": {
+      "sha256": "a1fc242d1adfba6058f86665dd546bd3f62e054e77d12862fed5897ef4ffefb1",
+      "alpha_bounds": [
+        22,
+        20,
+        65,
+        72
+      ],
+      "ownership_mask_pixels": 213
+    },
+    "trooper/probe/stride-0.png": {
+      "sha256": "5f503a658128eabb6c8fd3e306d4ff0d9f113fd63b6c215300af19bc1947fb49",
+      "alpha_bounds": [
+        19,
+        13,
+        60,
+        73
+      ],
+      "ownership_mask_pixels": 235
+    },
+    "trooper/probe/lying-0.png": {
+      "sha256": "963da8ae4f7a03fced1c627c23fc5a0fec0676882b28872ad9075534abadbe58",
+      "alpha_bounds": [
+        8,
+        38,
+        70,
+        75
+      ],
+      "ownership_mask_pixels": 159
+    },
+    "breacher/probe/stride-2.png": {
+      "sha256": "83dd02b6772b26dcfcf3edbc5e13c7cb0fb121e13e374c94335a1371ab196864",
+      "alpha_bounds": [
+        19,
+        14,
+        62,
+        73
+      ],
+      "ownership_mask_pixels": 275
+    },
+    "breacher/probe/stride-0.png": {
+      "sha256": "a3bdd22e7f7f626e4fd77da38e58f27ba05f0fab3cbfb4bd3dd775e7efc73c66",
+      "alpha_bounds": [
+        18,
+        13,
+        59,
+        73
+      ],
+      "ownership_mask_pixels": 185
+    },
+    "breacher/probe/lying-0.png": {
+      "sha256": "86030e198baaa93ea65058ff0985b3f6166da08b8757b2cab3f3e21375414c4f",
+      "alpha_bounds": [
+        9,
+        34,
+        71,
+        73
+      ],
+      "ownership_mask_pixels": 135
+    },
+    "engineer/probe/stride-2.png": {
+      "sha256": "623dd34226db872fd1dcb5bad50678f0d5da94eb31d3277680bc1e94e8652e23",
+      "alpha_bounds": [
+        17,
+        7,
+        61,
+        72
+      ],
+      "ownership_mask_pixels": 217
+    },
+    "engineer/probe/stride-0.png": {
+      "sha256": "0bf6c9845a950dbc68be0b419eacca608a180c705fbc01adf6beb9a266d0509f",
+      "alpha_bounds": [
+        22,
+        5,
+        61,
+        73
+      ],
+      "ownership_mask_pixels": 172
+    },
+    "engineer/probe/lying-0.png": {
+      "sha256": "723b64e2646cb065c22f268e11f23af7ba3ae0f6742bddb7935c4ab865bf194f",
+      "alpha_bounds": [
+        8,
+        40,
+        75,
+        77
+      ],
+      "ownership_mask_pixels": 133
+    },
+    "trooper/hero.png": {
+      "sha256": "30efb978f84237b14afbaae433eb2c54847cae9c97da560d24d3f37d82c09ed6"
+    },
+    "trooper/turn/0.png": {
+      "sha256": "afd28774387989f84ab7ab9ed99efcfb38b07a05cacd34132b07eb425ea27614"
+    },
+    "trooper/turn/2.png": {
+      "sha256": "153727c7aed8cce7756a9696672d8646033ac2d6e93365063e701c4e237cbaac"
+    },
+    "trooper/turn/4.png": {
+      "sha256": "3d898fad04c373d4270798a033f4b7ee9a5b209dd421efdbc57edb84b4fe47a2"
+    },
+    "breacher/hero.png": {
+      "sha256": "d2a3b9a0cd3df6018ace3975d1e3bc091dc134877519ded8fbbb2f595e0f9b2a"
+    },
+    "breacher/turn/0.png": {
+      "sha256": "ef933e714eb9ac572d3d109edfc9c881931d626b8300d23cacec9ffcfca9539d"
+    },
+    "breacher/turn/2.png": {
+      "sha256": "03c0cba75bcbcd7056bd418d38c3bc6134da3e8c7354832524ea5293371416fa"
+    },
+    "breacher/turn/4.png": {
+      "sha256": "83b522f8637db7b3e20d26ba48ab0304ba8a2476f59e09aacdad841fd63f186e"
+    },
+    "engineer/hero.png": {
+      "sha256": "27509c1ec69a0ec46fd5eb6560311bed8ada7c6a054540e06bc9108fe8c5b68f"
+    },
+    "engineer/turn/0.png": {
+      "sha256": "d72fa7257d0e45fbec7857f81cc62432818e019a4b54f89a6620d0232b6f994d"
+    },
+    "engineer/turn/2.png": {
+      "sha256": "ee7ed870c40e06fef86040021dd1d61e16b22b0a4662e6e55a6801ac662af064"
+    },
+    "engineer/turn/4.png": {
+      "sha256": "5a7c19efa01821c163d9ac09cb055174d4d233286ed878fc4eee6d6b9e4c6fb0"
+    }
+  },
+  "saved_source_samples_reproduced": [
+    "trooper/rest/0.png",
+    "trooper/rest/3.png",
+    "trooper/probe/stride-2.png",
+    "breacher/rest/0.png",
+    "breacher/rest/3.png",
+    "breacher/probe/stride-2.png",
+    "engineer/rest/0.png",
+    "engineer/rest/3.png",
+    "engineer/probe/stride-2.png"
+  ],
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/scout/body.png": "07eb15915cb68be4c9647f53d4983e69fba74d8266edf9fc9cd6aaed3525d6f9",
+    "art/vehicles/scout/turret.png": "7943fecefa1e28734fc482129557a2c0d10c4f8abf9ee249b06cc406e851aec7",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d",
+    "art/directorate-expansion/cinder/intact/00.png": "bf42002afd1ca5505689cdfb2cb7d453cb16b4a42f5e55bbc833e1fb925d28dc",
+    "art/core-buildings/hq/idle.png": "2aa58d59c5c43aead03c3bc91aca238936fe5b21b9a93d9678e9dc9518299070"
+  },
+  "products": {
+    "ceramic-vs-metal.png": "8aec49336f156387125247bafd08785e78ec1f537544aacf0e3ae0c59a07140c",
+    "trooper-hero-turnaround.png": "baf20f812837ba9d739b3b7f21dcbcd888995710e49716f8de0c9b5f0be30a8c",
+    "breacher-hero-turnaround.png": "f521d893c62465371c9a05f217fc26ae0122252c5b186f983b75b3a3a4a43d69",
+    "engineer-hero-turnaround.png": "d11c29aa6aa4f5243c58f1922aa8b76b33498d55f01a8c5eb34879a6e6a42cbe",
+    "roster-lineup.png": "e6a2ad471e5c2e323484ec1b0e1160b85fe3e97f3a7c7368bf3e6078dd2c4835",
+    "native-silhouettes.png": "0c8f12aa055656fd9baefc728c43a95e64b1f8ce07c0083c186099de4a4f079d",
+    "native-roster-comparison.png": "98322d525fe49151c1b40557e6b46b043f6e42331cacc686e71a5b062be4e805",
+    "native-directions.png": "3d8c8954ae0e7d5462be9978af8442a5aa7e1486dc7bcc2528f186bd54b5ecdc",
+    "native-ownership.png": "fccd277db14dee6be3123319d5e03eb08fc92afdbc49e37d8e1fe0fdb4139511",
+    "fit-probes.png": "2baae10b5011190c1c057e5cf58c83a3a7fce666c581760e6df49b8277692fea"
+  },
+  "preexisting_files_changed": [],
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false
+}

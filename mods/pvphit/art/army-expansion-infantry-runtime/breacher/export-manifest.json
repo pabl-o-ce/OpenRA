@@ -1,0 +1,136 @@
+{
+  "unit": "breacher",
+  "status": "runtime sheets packed from the accepted animation; loaded via sequences/fc-infantry.yaml",
+  "accepted_manifest_sha256": "3a9fbb4501af8d9d88f30178f9e5eb364c341d97fa438cd33dedf5c02c127085",
+  "source_sha256": "97b8c8ba1eb55b9fa6a4e20089cf15f048cfe6bde0803ebc148517fe412dd76d",
+  "packer_sha256": "51150773c3e039fdd578b8100d15175ee85347918de57d1de4532e685f6e0181",
+  "sheets": {
+    "die-crushed.png": "e5ec36e220a27741d6cb087857abc1b4c4ab72562afcbcab21d5856e74cbeef8",
+    "die1.png": "68c9e5ac2181f072f7942b5c8a3da5753b7d6d4cbed9ba78b1b538185ecdbfed",
+    "die2.png": "0bfae002bcacb736cbece839d487fbf590c762df958bb2cdaf67602fedb2b824",
+    "die3.png": "ff39b77a0c85d59b8d0d983e0d501ddf445ac05d07fbb46c391cdd7eb49630f3",
+    "icon.png": "9809dd48ff70d52280adb59ca1661af62c64bff64eac938272839edf2db4a551",
+    "idle1.png": "bad655f5ef3dc1de2bf388bc06e88ac5cd7bf80affb6171d534fb95e209fb4c0",
+    "idle2.png": "63128cd05f4dcdc7d5d66519e8ead2f83006a88bb2870986b5e55ef442e512b8",
+    "run.png": "95e9d014583b00e8d2fcbeb52bf03b9c0ad690ffd0c17ae6361327db02df2581",
+    "shoot.png": "0d02e19dddf8f339db29ee6d1cf9408bbe1c460bb2c2d757a40363360c8216f0",
+    "stand.png": "decb75d36abe5d3051d4d11bce0d43b3d239f9499f42f005f2ec83f1770eb9fe"
+  },
+  "contract": {
+    "frame_size": [
+      80,
+      80
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -12
+    ],
+    "facings": 8,
+    "engine_source_facings": [
+      4,
+      5,
+      6,
+      7,
+      0,
+      1,
+      2,
+      3
+    ],
+    "ordering": "facing-major, 8 columns",
+    "anchor_px": [
+      40.0,
+      64.01
+    ],
+    "sequences": {
+      "stand": {
+        "sheet": "stand",
+        "length": 1,
+        "facings": 8,
+        "tick_ms": null
+      },
+      "stand2": {
+        "sheet": "stand",
+        "length": 1,
+        "facings": 8,
+        "tick_ms": null
+      },
+      "run": {
+        "sheet": "run",
+        "length": 6,
+        "facings": 8,
+        "tick_ms": 100
+      },
+      "shoot": {
+        "sheet": "shoot",
+        "length": 6,
+        "facings": 8,
+        "tick_ms": 80
+      },
+      "idle1": {
+        "sheet": "idle1",
+        "length": 14,
+        "facings": 1,
+        "tick_ms": 120
+      },
+      "idle2": {
+        "sheet": "idle2",
+        "length": 14,
+        "facings": 1,
+        "tick_ms": 120
+      },
+      "die1": {
+        "sheet": "die1",
+        "length": 10,
+        "facings": 1,
+        "tick_ms": 80
+      },
+      "die2": {
+        "sheet": "die1",
+        "length": 10,
+        "facings": 1,
+        "tick_ms": 80
+      },
+      "die3": {
+        "sheet": "die1",
+        "length": 10,
+        "facings": 1,
+        "tick_ms": 80
+      },
+      "die4": {
+        "sheet": "die1",
+        "length": 10,
+        "facings": 1,
+        "tick_ms": 80
+      },
+      "die5": {
+        "sheet": "die2",
+        "length": 12,
+        "facings": 1,
+        "tick_ms": 80
+      },
+      "die6": {
+        "sheet": "die3",
+        "length": 12,
+        "facings": 1,
+        "tick_ms": 80
+      },
+      "die-crushed": {
+        "sheet": "die-crushed",
+        "length": 6,
+        "facings": 1,
+        "tick_ms": 80
+      }
+    },
+    "death_art": {
+      "die1": "shot / explosion",
+      "die2": "shot / explosion",
+      "die3": "shot / explosion",
+      "die4": "shot / explosion",
+      "die5": "burned",
+      "die6": "electrocuted",
+      "die-crushed": "die-crushed"
+    }
+  },
+  "in_game_verified": false
+}

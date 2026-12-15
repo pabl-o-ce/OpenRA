@@ -1,0 +1,134 @@
+# Kiln Warden infantry (Line Trooper, Coil Breacher, Foundry Engineer).
+# Values: docs/army-expansion/soldier-values-proposal.md, accepted by the owner 2026-12-03.
+# Behaviour inherits Red Alert's ^Soldier; art, voices and weapons are Furnace-only.
+
+^FCSOLDIER:
+	Inherits: ^Soldier
+	-TakeCover:
+	-Parachutable:
+	-WithParachute:
+	# No paradrops: drop the parachute condition that ^Infantry's targeting checks.
+	Targetable:
+		-RequiresCondition:
+	Targetable@HEAL:
+		RequiresCondition: damaged
+	BodyOrientation:
+		CameraPitch: 120
+	Mobile:
+		Voice: Move
+	AttackMove:
+		Voice: Move
+	AttackFrontal:
+		Voice: Attack
+	Buildable:
+		Queue: Infantry
+		BuildAtProductionType: Soldier
+		Prerequisites: ~fc.infantry
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Armor:
+		Type: None
+	RevealsShroud:
+		Range: 5c0
+	Selectable:
+		Bounds: 896, 1152, 0, -512
+		DecorationBounds: 768, 1280, 0, -608
+	RenderSprites:
+		PlayerPalette: furnace-player
+	# Death and crushed art carry the green ownership enamel too, so they need the Furnace player palette.
+	WithDeathAnimation:
+		DeathSequencePalette: furnace-player
+		CrushedSequencePalette: furnace-player
+		CrushedPaletteIsPlayerPalette: true
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+
+FC.TROOPER:
+	Inherits: ^FCSOLDIER
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Buildable:
+		BuildPaletteOrder: 10
+		Description: actor-fc-trooper.description
+	Valued:
+		Cost: 150
+	Tooltip:
+		Name: actor-fc-trooper.name
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 50
+	Armament@PRIMARY:
+		Weapon: FCWardenCarbine
+		LocalOffset: 0,0,420
+	WithInfantryBody:
+		DefaultAttackSequence: shoot
+	RenderSprites:
+		Image: fc-trooper
+	Voiced:
+		VoiceSet: FurnaceTrooper
+
+FC.BREACHER:
+	Inherits: ^FCSOLDIER
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Buildable:
+		BuildPaletteOrder: 20
+		Prerequisites: ~fc.infantry, fc.factory
+		Description: actor-fc-breacher.description
+	Valued:
+		Cost: 400
+	Tooltip:
+		Name: actor-fc-breacher.name
+	Health:
+		HP: 5500
+	Mobile:
+		Speed: 46
+	Armament@PRIMARY:
+		Weapon: FCCoilLauncher
+		LocalOffset: 0,0,600
+	WithInfantryBody:
+		DefaultAttackSequence: shoot
+	RenderSprites:
+		Image: fc-breacher
+	Voiced:
+		VoiceSet: FurnaceBreacher
+
+FC.ENGINEER:
+	Inherits: ^FCSOLDIER
+	Inherits@selection: ^SelectableSupportUnit
+	-AttackFrontal:
+	Buildable:
+		BuildPaletteOrder: 30
+		Description: actor-fc-engineer.description
+	Valued:
+		Cost: 500
+	Tooltip:
+		Name: actor-fc-engineer.name
+	Health:
+		HP: 3000
+	Mobile:
+		Speed: 50
+	RevealsShroud:
+		Range: 4c0
+	CaptureManager:
+	# Consumed on capture (Red Alert style, owner decision 2026-12-03).
+	Captures@BUILDING:
+		CaptureTypes: furnace-building
+		CaptureDelay: 200
+		PlayerExperience: 10
+	Captures@FACILITY:
+		CaptureTypes: furnace-facility
+		CaptureDelay: 125
+	InstantlyRepairs:
+	RenderSprites:
+		Image: fc-engineer
+	Voiced:
+		VoiceSet: FurnaceEngineer
+
+# Owner decision 2026-12-03: only the Foundry Engineer captures Furnace buildings
+# (^FCBUILDING removes the inherited Red Alert Capturable; this adds a Furnace-only one).
+^FCBUILDING:
+	Capturable@ENGINEER:
+		Types: furnace-building
+		RequiresCondition: !build-incomplete
+	CapturableProgressBar@ENGINEER:
+	CapturableProgressBlink@ENGINEER:

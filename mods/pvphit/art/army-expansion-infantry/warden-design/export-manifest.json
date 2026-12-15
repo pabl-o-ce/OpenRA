@@ -1,0 +1,179 @@
+{
+  "status": "Kiln Warden Line Trooper look-dev candidate (Phase A); not wired into the live mod",
+  "decisions": "Kiln Warden style, 80x80 frame at scale 0.5, full rebuild (owner, 2026-12-03)",
+  "source": "art/source/army-expansion-infantry/warden/trooper.blend",
+  "source_sha256": "062607855c12c0684404cd20811b9812ea076cef26d1b4cf8433ba19369e64fa",
+  "blender": "5.3.0",
+  "renderer_scripts": {
+    "infantry_warden_visuals.py": "0f39ca99cc08ab6a09d1b25efb597ce223dd31f610a23d597dc5ffb867977f6f",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96"
+  },
+  "review_scripts": {
+    "review_infantry_warden.py": "1972f419a0f19311767265ee7df69227677ed8ba6407bea62ae58bed01d75d6f",
+    "review_infantry_sizing.py": "7e80b91bc3460552b216cb90a063f739054616b7938eeba30a8a9c7b96fae139",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97"
+  },
+  "render": {
+    "frame": 80,
+    "supersample": 4,
+    "samples": 64,
+    "ortho_scale": 3.0625,
+    "camera_target_z": 1.3
+  },
+  "anchor_px": [
+    40.0,
+    64.01
+  ],
+  "standing_height_px": 55,
+  "frames": {
+    "trooper/rest/0.png": {
+      "sha256": "9253864d5d3a8561d1b547e0d40532e4c6b8b7e06afa8566ad6dd40ce5444b63",
+      "alpha_bounds": [
+        19,
+        15,
+        60,
+        70
+      ],
+      "ownership_mask_pixels": 256
+    },
+    "trooper/rest/1.png": {
+      "sha256": "43bf3adfe80f87ed65e2624c409e3fab2d2ad585cbd3392c71fb99b7a0b36143",
+      "alpha_bounds": [
+        22,
+        18,
+        59,
+        73
+      ],
+      "ownership_mask_pixels": 252
+    },
+    "trooper/rest/2.png": {
+      "sha256": "15e3210e058001b25c0343d9991a4d68af72ae41ea6d0086ab76feaeb07e24bd",
+      "alpha_bounds": [
+        26,
+        20,
+        66,
+        72
+      ],
+      "ownership_mask_pixels": 207
+    },
+    "trooper/rest/3.png": {
+      "sha256": "dca0f886ba7210dc6fb0319c8f8b1601a114c7ada14c30a07b3e9a5a293c5b28",
+      "alpha_bounds": [
+        22,
+        20,
+        59,
+        71
+      ],
+      "ownership_mask_pixels": 233
+    },
+    "trooper/rest/4.png": {
+      "sha256": "2f8c560b43a22efe36afac7196f379b81c67d7f3e0555864e7dadbdcfff60239",
+      "alpha_bounds": [
+        19,
+        19,
+        60,
+        69
+      ],
+      "ownership_mask_pixels": 235
+    },
+    "trooper/rest/5.png": {
+      "sha256": "4526699e5dec43a7ebc209bb83b4c53613b575b0d6921e9fb82937a8655b5ac9",
+      "alpha_bounds": [
+        20,
+        20,
+        57,
+        72
+      ],
+      "ownership_mask_pixels": 214
+    },
+    "trooper/rest/6.png": {
+      "sha256": "2268fc7988dd7b65e37f93d23fb66c21f02c2669b84b19c64511b78ff7c3d6a3",
+      "alpha_bounds": [
+        13,
+        18,
+        53,
+        71
+      ],
+      "ownership_mask_pixels": 203
+    },
+    "trooper/rest/7.png": {
+      "sha256": "1082cb97fb8e804712ed0a7b92ccf75b251e8f37b80842acc1a41c61107489f8",
+      "alpha_bounds": [
+        19,
+        14,
+        57,
+        71
+      ],
+      "ownership_mask_pixels": 245
+    },
+    "trooper/probe/stride-2.png": {
+      "sha256": "5e27dac3fb2fa8ba661c2e16476e9e682e77d1bf8cd9bf912e10a7cd23e097b2",
+      "alpha_bounds": [
+        22,
+        20,
+        65,
+        72
+      ],
+      "ownership_mask_pixels": 215
+    },
+    "trooper/probe/stride-0.png": {
+      "sha256": "b8cee6df663d2d0fa06713776ad1d89afad0cd302eae639d6475f783863274ea",
+      "alpha_bounds": [
+        19,
+        13,
+        60,
+        73
+      ],
+      "ownership_mask_pixels": 235
+    },
+    "trooper/probe/lying-0.png": {
+      "sha256": "9e90c279a8d5dbe36a8c0ef3f7e8160e025fe381c6f795a5802037c2437d0684",
+      "alpha_bounds": [
+        8,
+        38,
+        70,
+        75
+      ],
+      "ownership_mask_pixels": 163
+    },
+    "trooper/hero.png": {
+      "sha256": "84ab03ca470491f84b76b8308113026aa838d53c10a8cbc821f634dd2c833ad9"
+    },
+    "trooper/turn/0.png": {
+      "sha256": "098ee5948418903ff32fe518a0a191f57c2978c85ce6cf09e9d0d15fca176808"
+    },
+    "trooper/turn/2.png": {
+      "sha256": "fa564b5334bbeb4bec3556fe47b7b4c4de197708bde2020f994150549f82d294"
+    },
+    "trooper/turn/4.png": {
+      "sha256": "58cb00b4ce443875c84339bfb3c1549530d640fcc6c5eaaf31d83ccb5d1b728a"
+    }
+  },
+  "saved_source_samples_reproduced": [
+    "trooper/rest/0.png",
+    "trooper/rest/3.png",
+    "trooper/probe/stride-2.png"
+  ],
+  "reference_inputs": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/motion/scout/body.png": "07eb15915cb68be4c9647f53d4983e69fba74d8266edf9fc9cd6aaed3525d6f9",
+    "art/vehicles/scout/turret.png": "7943fecefa1e28734fc482129557a2c0d10c4f8abf9ee249b06cc406e851aec7",
+    "art/motion/tank/body.png": "073be25eb82ebdb326429a313dc0749c8402a6b0ebbb73b2f813764097faba8b",
+    "art/motion/tank/turret.png": "0e2c2809e16d713194f8d5a9c7274220c54b95aff25dc48a993d808ccc9a389d",
+    "art/directorate-expansion/cinder/intact/00.png": "bf42002afd1ca5505689cdfb2cb7d453cb16b4a42f5e55bbc833e1fb925d28dc",
+    "art/core-buildings/hq/idle.png": "2aa58d59c5c43aead03c3bc91aca238936fe5b21b9a93d9678e9dc9518299070",
+    ".work/infantry-design-20261203/render-r2/trooper/rest/1.png": "ff7dce6ef6217ec4137358e02ed8fd61080042787a4e52d0ed624d27fc828264"
+  },
+  "products": {
+    "hero-turnaround.png": "290b8c23d2a9fbe4f1aea34b4e82155772bea127a5e46e778b8ec6a6d584133c",
+    "native-roster-comparison.png": "71f904336063c831702901306efae8aef7983bf06d12796e9ace752c6e20fed3",
+    "native-directions.png": "909d25e4a191d0a87d653b2eb02528e29c0c35d43553a831c012e2cc7f9e74f8",
+    "native-ownership.png": "a5e8b772b31ce2a8d76e96b6a16e762590c603d9654efebf8b1b8e3bcd81a35d",
+    "fit-probes.png": "27ea9bcdc92986c397be64be4aa8560cd72e9e6ca11dda1b989bda89d3bb74de"
+  },
+  "preexisting_files_changed": [],
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": false
+}

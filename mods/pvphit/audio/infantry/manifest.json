@@ -1,0 +1,162 @@
+{
+  "source": "tools/build_infantry_voices.py",
+  "source_sha256": "50c5b6b825b3568b08ce99ca78ac53a16d7715fda5b177da3a229d64d7106e1d",
+  "provenance": "Original Python standard-library synthesis; no speech, recordings or external samples.",
+  "status": "accepted with the infantry values (owner, 2026-12-03); registered in mod.yaml Voices",
+  "preview": "art/army-expansion-infantry-animation/warden/voices-preview.wav plays every clip in the order listed, 0.35 s apart",
+  "clips": [
+    {
+      "name": "trooper-select-1",
+      "category": "command",
+      "unit": "trooper",
+      "kind": "select-1",
+      "seconds": 0.255,
+      "peak_dbfs": -16.2,
+      "sha256": "727893c344d88f22ce417ca8b7381280ff7cd9e4effdb3657be1f5ffa959f6a3"
+    },
+    {
+      "name": "trooper-select-2",
+      "category": "command",
+      "unit": "trooper",
+      "kind": "select-2",
+      "seconds": 0.31,
+      "peak_dbfs": -16.2,
+      "sha256": "8a3bd2d1a73ed5f837b044f1ed22e6ee59f0d17e36e4766286c8799ceec2ae32"
+    },
+    {
+      "name": "trooper-move",
+      "category": "command",
+      "unit": "trooper",
+      "kind": "move",
+      "seconds": 0.245,
+      "peak_dbfs": -16.2,
+      "sha256": "7fd533c81322469f41afdae68a62e9bed9297889de1c07837ac61dd2fe6f0078"
+    },
+    {
+      "name": "trooper-attack",
+      "category": "command",
+      "unit": "trooper",
+      "kind": "attack",
+      "seconds": 0.29,
+      "peak_dbfs": -16.2,
+      "sha256": "0e62bea5d9e1e90c467e14359c1c52984eafdd4cce6d50a104a7d96759308274"
+    },
+    {
+      "name": "breacher-select-1",
+      "category": "command",
+      "unit": "breacher",
+      "kind": "select-1",
+      "seconds": 0.255,
+      "peak_dbfs": -16.2,
+      "sha256": "5b5873f62e4f78d607ead0cb31314ea593d4c6dc88aed34765d447ac2fe7a7c8"
+    },
+    {
+      "name": "breacher-select-2",
+      "category": "command",
+      "unit": "breacher",
+      "kind": "select-2",
+      "seconds": 0.31,
+      "peak_dbfs": -16.2,
+      "sha256": "98851b8dc01890d22f17e3c449c3a2e4e41ab71df5b457669cddc4aa7197aeb0"
+    },
+    {
+      "name": "breacher-move",
+      "category": "command",
+      "unit": "breacher",
+      "kind": "move",
+      "seconds": 0.245,
+      "peak_dbfs": -16.2,
+      "sha256": "d72395409a1fd2cab7904788c906e069f6d6a97effc236470cd546a51c6f72b7"
+    },
+    {
+      "name": "breacher-attack",
+      "category": "command",
+      "unit": "breacher",
+      "kind": "attack",
+      "seconds": 0.29,
+      "peak_dbfs": -16.2,
+      "sha256": "2a30a5161abb8cf0aa059d30e71d697acc456c36384c304e6ec4d0c62ed8bfac"
+    },
+    {
+      "name": "engineer-select-1",
+      "category": "command",
+      "unit": "engineer",
+      "kind": "select-1",
+      "seconds": 0.255,
+      "peak_dbfs": -16.2,
+      "sha256": "2d42a4233cb852424f15f7fe7de3f35a14ddee000035a7927c043d3900f2ab93"
+    },
+    {
+      "name": "engineer-select-2",
+      "category": "command",
+      "unit": "engineer",
+      "kind": "select-2",
+      "seconds": 0.31,
+      "peak_dbfs": -16.2,
+      "sha256": "1acc9e8a06e1823de987c1324a16176955e7df21443935c552e2aeb5f522ed37"
+    },
+    {
+      "name": "engineer-move",
+      "category": "command",
+      "unit": "engineer",
+      "kind": "move",
+      "seconds": 0.245,
+      "peak_dbfs": -16.2,
+      "sha256": "cbed0afe74501d01e302b55a7a2d48c4a73ea32e46eb0d4ce5a49a89e799c97f"
+    },
+    {
+      "name": "engineer-action",
+      "category": "command",
+      "unit": "engineer",
+      "kind": "action",
+      "seconds": 0.33,
+      "peak_dbfs": -16.2,
+      "sha256": "46e5a672f64fe4ffb523b155da7a10ccb1cd5272f8c2fd84438486ffdba4561e"
+    },
+    {
+      "name": "warden-die-1",
+      "category": "death",
+      "unit": "all",
+      "kind": "die-1",
+      "seconds": 1.0,
+      "peak_dbfs": -6.6,
+      "sha256": "d7565b0ac2c6fe662fd752af249ac9851b1ba0add700ead974499f23f7edc4bb"
+    },
+    {
+      "name": "warden-die-2",
+      "category": "death",
+      "unit": "all",
+      "kind": "die-2",
+      "seconds": 1.0,
+      "peak_dbfs": -6.6,
+      "sha256": "7ad1171de01770add18ded8715574338ea0ed48bdad58307c0b404250cecd2d6"
+    },
+    {
+      "name": "warden-die-3",
+      "category": "death",
+      "unit": "all",
+      "kind": "die-3",
+      "seconds": 1.0,
+      "peak_dbfs": -6.6,
+      "sha256": "119bbaa1e64bbcff8cba97b5b1667e0dcbfbc2cc51116c339faeffd1f797a7fe"
+    },
+    {
+      "name": "warden-burned",
+      "category": "death",
+      "unit": "all",
+      "kind": "burned",
+      "seconds": 1.3,
+      "peak_dbfs": -6.6,
+      "sha256": "e69c8bfde5c705fdb012b73f84dab818dc5d9778b949fff172a40741b41c6117"
+    },
+    {
+      "name": "warden-zapped",
+      "category": "death",
+      "unit": "all",
+      "kind": "zapped",
+      "seconds": 1.1,
+      "peak_dbfs": -6.6,
+      "sha256": "ca69d63bc4d9a98c51387a43b0d05bac9e85922e1700abb8fb03093df1abb1e8"
+    }
+  ]
+}

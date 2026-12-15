@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "captures": [
+    {
+      "name": "directions",
+      "wall_seconds": 10.44
+    },
+    {
+      "name": "produced",
+      "wall_seconds": 37.74
+    },
+    {
+      "name": "running",
+      "wall_seconds": 39.803
+    },
+    {
+      "name": "fc.trooper-firing",
+      "wall_seconds": 52.863
+    },
+    {
+      "name": "fc.breacher-firing",
+      "wall_seconds": 71.942
+    },
+    {
+      "name": "deaths-mid",
+      "wall_seconds": 86.186
+    },
+    {
+      "name": "deaths-end",
+      "wall_seconds": 87.805
+    },
+    {
+      "name": "kill-crushed",
+      "wall_seconds": 90.424
+    },
+    {
+      "name": "kill-cinder",
+      "wall_seconds": 90.642
+    },
+    {
+      "name": "kill-k6",
+      "wall_seconds": 95.265
+    },
+    {
+      "name": "kill-lance",
+      "wall_seconds": 98.286
+    },
+    {
+      "name": "engineer-capturing",
+      "wall_seconds": 111.943
+    },
+    {
+      "name": "engineer-done",
+      "wall_seconds": 124.797
+    }
+  ],
+  "scope": "Private Linux Xvfb lab; owner-accepted values (2026-12-03); no human balance or listening acceptance"
+}

@@ -103,6 +103,7 @@ Rules:
 	pvphit|rules/emplacement.yaml
 	pvphit|rules/expansion-vehicles.yaml
 	pvphit|rules/army-buildings.yaml
+	pvphit|rules/fc-infantry.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -128,6 +129,7 @@ Sequences:
 	pvphit|sequences/slag.yaml
 	pvphit|sequences/expansion-vehicles.yaml
 	pvphit|sequences/army-buildings.yaml
+	pvphit|sequences/fc-infantry.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
@@ -215,6 +217,7 @@ FluentMessages:
 	pvphit|fluent/pvphit.ftl
 	pvphit|fluent/furnace.ftl
 	pvphit|fluent/army-buildings.ftl
+	pvphit|fluent/fc-infantry.ftl
 
 AllowUnusedFluentMessagesInExternalPackages: false
 
@@ -232,12 +235,14 @@ Weapons:
 	pvphit|weapons/emplacement.yaml
 	pvphit|weapons/expansion-vehicles.yaml
 	pvphit|weapons/army-buildings.yaml
+	pvphit|weapons/fc-infantry.yaml
 
 Voices:
 	ra|audio/voices.yaml
 	pvphit|audio/voices.yaml
 	pvphit|audio/presentation-sample.yaml
 	pvphit|audio/presentation.yaml
+	pvphit|audio/infantry-voices.yaml
 
 Notifications:
 	ra|audio/notifications.yaml
