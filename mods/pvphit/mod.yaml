@@ -101,6 +101,7 @@ Rules:
 	pvphit|rules/presentation-sample.yaml
 	pvphit|rules/presentation.yaml
 	pvphit|rules/emplacement.yaml
+	pvphit|rules/expansion-vehicles.yaml
 	pvphit|rules/army-buildings.yaml
 
 Sequences:
@@ -125,6 +126,7 @@ Sequences:
 	pvphit|sequences/emplacement.yaml
 	pvphit|sequences/station.yaml
 	pvphit|sequences/slag.yaml
+	pvphit|sequences/expansion-vehicles.yaml
 	pvphit|sequences/army-buildings.yaml
 
 TileSets:
@@ -228,6 +230,7 @@ Weapons:
 	pvphit|weapons/presentation-sample.yaml
 	pvphit|weapons/presentation.yaml
 	pvphit|weapons/emplacement.yaml
+	pvphit|weapons/expansion-vehicles.yaml
 	pvphit|weapons/army-buildings.yaml
 
 Voices:

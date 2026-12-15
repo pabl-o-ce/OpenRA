@@ -29,6 +29,18 @@ actor-fc-siege =
     .description =
         Deploy to bombard structures.
         Two-second setup and withdrawal; cannot fire while moving.
+actor-fc-cinder =
+    .name = Cinder Assault Carrier
+    .description =
+        Close-range pressure projector.
+        Strong against light targets; weak against armor.
+actor-fc-cinder-husk = Cinder Carrier Wreck
+actor-fc-lance =
+    .name = L-9 Lance Destroyer
+    .description =
+        Long-range anti-armor driver with a brief charge.
+        Fixed casemate: turns the hull to aim.
+actor-fc-lance-husk = Lance Destroyer Wreck
 actor-fc-hq =
     .name = Foundry Headquarters
 actor-fc-generator =

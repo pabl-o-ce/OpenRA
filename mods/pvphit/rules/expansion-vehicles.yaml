@@ -1,0 +1,102 @@
+# Cinder Assault Carrier and L-9 Lance Destroyer (step 2).
+# Values: provisional table accepted by the owner 2026-12-03, scaled from the K-6; tune in playtest.
+# Both inherit the K-6 chassis traits but aim with the hull (AttackFrontal): no turret.
+
+FC.CINDER:
+	Inherits: FC.TANK
+	Buildable:
+		BuildPaletteOrder: 50
+		Prerequisites: ~fc.vehicles
+		Description: actor-fc-cinder.description
+	Valued:
+		Cost: 1100
+	Tooltip:
+		Name: actor-fc-cinder.name
+		GenericName: actor-fc-cinder.name
+	Health:
+		HP: 38000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Speed: 80
+		TurnSpeed: 24
+	RevealsShroud:
+		Range: 5c0
+	-Turreted:
+	-WithSpriteTurret:
+	-AttackTurreted:
+	-WithMuzzleOverlay:
+	Armament:
+		Weapon: FCCinderProjector
+		-MuzzleSequence:
+		Recoil: 0
+		RecoilRecovery: 0
+		LocalOffset: 900,0,350
+	AttackFrontal:
+		FacingTolerance: 32
+	WithAttackAnimation:
+		Sequence: fire
+		DelayRelativeTo: Attack
+	RenderSprites:
+		Image: fc-cinder
+	Voiced:
+		VoiceSet: FurnaceVehicle
+	SpawnActorOnDeath:
+		Actor: fc.cinder.husk
+
+FC.LANCE:
+	Inherits: FC.TANK
+	Buildable:
+		BuildPaletteOrder: 60
+		Prerequisites: ~fc.vehicles
+		Description: actor-fc-lance.description
+	Valued:
+		Cost: 1600
+	Tooltip:
+		Name: actor-fc-lance.name
+		GenericName: actor-fc-lance.name
+	Health:
+		HP: 40000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Speed: 56
+		TurnSpeed: 12
+	RevealsShroud:
+		Range: 7c0
+	-Turreted:
+	-WithSpriteTurret:
+	-AttackTurreted:
+	-WithMuzzleOverlay:
+	Armament:
+		Weapon: FCLanceDriver
+		-MuzzleSequence:
+		Recoil: 0
+		RecoilRecovery: 0
+		LocalOffset: 1200,0,450
+		FireDelay: 8
+	AttackFrontal:
+		FacingTolerance: 8
+	WithAttackAnimation:
+		Sequence: attack
+		DelayRelativeTo: Preparation
+	RenderSprites:
+		Image: fc-lance
+	Voiced:
+		VoiceSet: FurnaceVehicle
+	SpawnActorOnDeath:
+		Actor: fc.lance.husk
+
+FC.CINDER.HUSK:
+	Inherits: FC.TANK.HUSK
+	Tooltip:
+		Name: actor-fc-cinder-husk
+	RenderSprites:
+		Image: fc-cinder-wreck
+
+FC.LANCE.HUSK:
+	Inherits: FC.TANK.HUSK
+	Tooltip:
+		Name: actor-fc-lance-husk
+	RenderSprites:
+		Image: fc-lance-wreck

@@ -1,0 +1,51 @@
+Lua debug: EXPVEH CAPTURE: directions
+Lua debug: EXPVEH PASSED: Vehicle queue accepts fc.cinder with ~fc.vehicles
+Lua debug: EXPVEH PASSED: Vehicle queue produces one fc.cinder
+Lua debug: EXPVEH PASSED: fc.cinder costs exactly 1100
+Lua debug: EXPVEH PASSED: Vehicle queue accepts fc.lance with ~fc.vehicles
+Lua debug: EXPVEH PASSED: Vehicle queue produces one fc.lance
+Lua debug: EXPVEH PASSED: fc.lance costs exactly 1600
+Lua debug: EXPVEH CAPTURE: produced
+Lua debug: EXPVEH CAPTURE: moving
+Lua debug: EXPVEH PASSED: fc.cinder moves on order
+Lua debug: EXPVEH PASSED: fc.lance moves on order
+Lua debug: EXPVEH CAPTURE: husks
+Lua debug: EXPVEH PASSED: Cinder death leaves an FC.CINDER.HUSK
+Lua debug: EXPVEH PASSED: Lance death leaves an FC.LANCE.HUSK
+Lua debug: EXPVEH PASSED: fc.cinder duel actors spawn on their cells
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-light 2880 tick 11 facing 784
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-light 2880 tick 41 facing 784
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-light 2880 tick 71 facing 784
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-light 2880 tick 101 facing 784
+Lua debug: EXPVEH PASSED: fc.cinder hits a light target after turning
+Lua debug: EXPVEH PASSED: fc.cinder aim test starts outside the firing arc
+Lua debug: EXPVEH PASSED: fc.cinder first hit only inside FacingTolerance 32 (facing 784, target bearing 768)
+Lua debug: EXPVEH PASSED: fc.cinder light hit is 2880 (got 2880)
+Lua debug: EXPVEH CAPTURE: fc.cinder-aim
+Lua debug: EXPVEH PASSED: fc.cinder duel actors spawn on their cells
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-heavy 960 tick 2 facing 768
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-heavy 960 tick 32 facing 768
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-heavy 960 tick 62 facing 768
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-heavy 960 tick 92 facing 768
+Lua debug: EXPVEH DAMAGE: fc.cinder -> expveh.target-heavy 960 tick 122 facing 768
+Lua debug: EXPVEH PASSED: fc.cinder heavy hit is 960 (got 960)
+Lua debug: EXPVEH CAPTURE: fc.cinder-firing
+Lua debug: EXPVEH PASSED: fc.cinder duel actors spawn on their cells
+Lua debug: EXPVEH PASSED: fc.cinder cannot hit a target 6 cells away
+Lua debug: EXPVEH PASSED: fc.cinder duel actors were removed before the next step
+Lua debug: EXPVEH PASSED: fc.lance duel actors spawn on their cells
+Lua debug: EXPVEH DAMAGE: fc.lance -> expveh.target-light 8400 tick 31 facing 772
+Lua debug: EXPVEH PASSED: fc.lance hits a light target after turning
+Lua debug: EXPVEH PASSED: fc.lance aim test starts outside the firing arc
+Lua debug: EXPVEH PASSED: fc.lance first hit only inside FacingTolerance 8 (facing 772, target bearing 768)
+Lua debug: EXPVEH PASSED: fc.lance light hit is 8400 (got 8400)
+Lua debug: EXPVEH CAPTURE: fc.lance-aim
+Lua debug: EXPVEH PASSED: fc.lance duel actors spawn on their cells
+Lua debug: EXPVEH DAMAGE: fc.lance -> expveh.target-heavy 18200 tick 11 facing 768
+Lua debug: EXPVEH PASSED: fc.lance heavy hit is 18200 (got 18200)
+Lua debug: EXPVEH PASSED: fc.lance hit lands 11 ticks after creation: order 1 + FireDelay 8 + travel 2 (allowed 11-13)
+Lua debug: EXPVEH CAPTURE: fc.lance-firing
+Lua debug: EXPVEH PASSED: fc.lance duel actors spawn on their cells
+Lua debug: EXPVEH PASSED: fc.lance cannot hit a target 10 cells away
+Lua debug: EXPVEH PASSED: fc.lance duel actors were removed before the next step
+Lua debug: EXPVEH PASSED: suite complete

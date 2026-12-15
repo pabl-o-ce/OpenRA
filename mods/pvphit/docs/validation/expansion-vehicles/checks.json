@@ -1,0 +1,91 @@
+{
+  "recorded_at_utc": "2026-12-03T19:10:57.316496+00:00",
+  "base_commit": "6fc12b73e3033ea2ce7348f658de3a8852cda11a",
+  "local_run": ".work/expansion-vehicles-review-20261203d",
+  "run_checks": {
+    "complete": true,
+    "captures": [
+      {
+        "name": "directions",
+        "wall_seconds": 17.526
+      },
+      {
+        "name": "produced",
+        "wall_seconds": 115.845
+      },
+      {
+        "name": "moving",
+        "wall_seconds": 118.43
+      },
+      {
+        "name": "husks",
+        "wall_seconds": 128.066
+      },
+      {
+        "name": "fc.cinder-aim",
+        "wall_seconds": 134.464
+      },
+      {
+        "name": "fc.cinder-firing",
+        "wall_seconds": 140.88
+      },
+      {
+        "name": "fc.lance-aim",
+        "wall_seconds": 153.311
+      },
+      {
+        "name": "fc.lance-firing",
+        "wall_seconds": 159.944
+      }
+    ],
+    "scope": "Private Linux Xvfb lab; provisional values; no human balance or listening acceptance"
+  },
+  "raw_log_sha256": "2b2b22a3cb31b8728440df13b3ff378581f8142a00b98dccbb1c2c225d260ed5",
+  "recording_sha256": "4694def4f79bdc34e080737b739faddbdf87e5e45469e5b2d419f5baeed0050d",
+  "values": "Owner-accepted provisional table (2026-12-03), scaled from the K-6; playtest tunes it",
+  "export_manifests": {
+    "art/directorate-expansion-runtime/cinder/export-manifest.json": "7eb50414ba4782f6306cd19f2bb04525605ab29b8d1940ba45909455329c93c3",
+    "art/directorate-expansion-runtime/lance/export-manifest.json": "2c9e031420b89567e35a03be5d51df02412572e5b73f3ab3de6617281e794d2e"
+  },
+  "runtime_definition_hashes": {
+    "rules/expansion-vehicles.yaml": "01b3c07ee3d614f2d2826a1892067d86660f1e6ed9c4cbf3407ce359c55b80bf",
+    "weapons/expansion-vehicles.yaml": "c05c4ae1014071a4c66d830fb07b9e6c72fe4ccc5b4b2fe79f32f00b46733134",
+    "sequences/expansion-vehicles.yaml": "701e8b7c28bc303b2e504e009ecade4fba0a22af7e006069806f8101167e99f9",
+    "fluent/furnace.ftl": "3059791a21df7dd300ffe8ff58edc0cee522387003b8c697b968bd8aa87cec7c",
+    "mod.yaml": "2c2283a7e9dd4101b87f0d1abb436c0344305f9ef3dd5a052c67d95bc208b35e"
+  },
+  "harness_hashes": {
+    "tools/check_expansion_vehicles.py": "c501a1608ebeeb22eb664e367b176a50a8b44ffd2d9a94ba2e7cb5caa8b6a250",
+    "tools/expansion_vehicles_lab.lua": "faa6edc3773fafec9236a3b519680ac6cdf4f2692cd58c9c54905a800b3e4085",
+    "tools/collect_expansion_vehicles_evidence.py": "080a27b1aa12c9de599cbea8780eb629dc17d8717a75aae2de57f464df739437"
+  },
+  "fixture_hashes": {
+    "fixture/expansion-vehicles.lua": "faa6edc3773fafec9236a3b519680ac6cdf4f2692cd58c9c54905a800b3e4085",
+    "fixture/map.bin": "29ae257c35e2053041dd945b0991ffdc2cdade548ae6ef3809cf30b78a83e407",
+    "fixture/map.yaml": "675ad484d842cc1cee5cad7374c52cb7cc76e7991c3095531d1155faadde8d47"
+  },
+  "captures": {
+    "directions.png": "46e5c8ce5c8feb4ab887c9121f79a27e14e7c07a3813d874cf9536ac9ff1f436",
+    "expansion-vehicles-checks.log": "280c7be0e0837c3945b2960167219664714883edaf62fd7608884c96c6e2c126",
+    "fc.cinder-aim.gif": "8113f5b3a577bffde86cb9aa462c1b3a1a7a1ff37954baa00de8f17c68be1d32",
+    "fc.cinder-aim.png": "8b71f049d30b851e53c01143bb2cc92a4be22f4cbf398222bb4f57d7ca251af0",
+    "fc.cinder-firing.png": "74f8e2c2ae13c9e5cc3e3fc2dae69edfaa1d22c44f50f3c881d0ecb8aba60525",
+    "fc.lance-aim.gif": "49ec2485f9aa430b0eab3fdc8adc17d14d06e08ec2a384f7fe654c13dcbe4f23",
+    "fc.lance-aim.png": "ff49be21b2b4ccb451515b526feeb85350c0ab734a81a69d626077c14cf446e1",
+    "fc.lance-firing.gif": "f99ee5fb3e14d4ca45d0dffbc8d7b9555beb40c557c433140755add8c15b2003",
+    "fc.lance-firing.png": "ce08a1fb953d4d71b6d530a7b1e5d7cf6aff2d674984c6ae2d426766957840ec",
+    "husks.png": "e4ad7d704369d0c126dd49f0801162a76fdf807eb66c7c69ca8c4caaeea175b3",
+    "moving.gif": "b22b75dbba41d2b23b89b638d3c578d919d32ada21fa9227b037294cb96673ea",
+    "moving.png": "ed766766e288887787ae2dee01a9636d6c9b3f341da938e2678d29fa176b82b2",
+    "produced.png": "c0bb4da85ba8e1a9ecd2a2022e26cf2cc27270dfb4857c30276c81a79de969d5",
+    "sprites.log": "7ed453e935781cfaead417d7169946c76fa80df0d9c94f4aae7e97c4dc44a68d",
+    "yaml.log": "7c72ce62ebe6e2c889461154745a8ae12b0cf158b137feea65188696ac79b4f9"
+  },
+  "limits": [
+    "Linux Xvfb/llvmpipe with null audio; no listening or hardware acceptance",
+    "No multiplayer/replay or human balance run; values are provisional",
+    "Weapon sounds and the Cinder impact image are placeholders (S3/S4)",
+    "Move animation is shown in captures, not asserted frame by frame",
+    "Lance timing bound: 1 order tick + FireDelay + whole-tick travel from the muzzle offset"
+  ]
+}

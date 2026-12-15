@@ -1,0 +1,53 @@
+# Cinder and Lance weapons. Standalone (no Inherits) so FCInduction and the other Furnace
+# weapons resolve unchanged. Values: owner-accepted provisional table, 2026-12-03.
+# Sounds and Cinder's impact image are placeholders until the audio (S4) and effects (S3) passes.
+
+FCCinderProjector:
+	ReloadDelay: 30
+	Range: 3c0
+	Report: pvphit|audio/scout.wav
+	ValidTargets: Ground, GroundActor
+	Projectile: InstantHit
+	Warhead@damage: SpreadDamage
+		Spread: 256
+		Damage: 2400
+		ValidTargets: GroundActor
+		Versus:
+			None: 90
+			Wood: 60
+			Light: 120
+			Heavy: 40
+			Concrete: 30
+		DamageTypes: ExplosionDeath
+	Warhead@effect: CreateEffect
+		Image: fc-scout-impact
+		Explosions: idle
+		ImpactSounds: pvphit|audio/impact.wav
+		ValidTargets: Ground, GroundActor
+
+FCLanceDriver:
+	ReloadDelay: 125
+	Range: 6c512
+	Report: pvphit|audio/induction.wav
+	ValidTargets: Ground, GroundActor
+	Projectile: Bullet
+		Speed: 1400
+		Image: fc-tank-shot
+		Palette: effect
+		Shadow: false
+	Warhead@damage: SpreadDamage
+		Spread: 64
+		Damage: 14000
+		ValidTargets: GroundActor
+		Versus:
+			None: 20
+			Wood: 40
+			Light: 60
+			Heavy: 130
+			Concrete: 70
+		DamageTypes: ExplosionDeath
+	Warhead@effect: CreateEffect
+		Image: fc-lance-impact
+		Explosions: idle
+		ImpactSounds: pvphit|audio/impact.wav
+		ValidTargets: Ground, GroundActor
