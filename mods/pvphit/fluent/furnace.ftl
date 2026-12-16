@@ -24,6 +24,11 @@ actor-fc-scout =
 actor-fc-hauler =
     .name = Slag Hauler
     .description = Collects mineral slag and delivers it to a processor.
+actor-fc-mhq =
+    .name = Mobile HQ Carrier
+    .description =
+        Deploys into a Directorate HQ.
+        Placeholder art (Slag Hauler).
 actor-fc-siege =
     .name = Brace Mortar Carrier
     .description =

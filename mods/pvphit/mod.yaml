@@ -106,6 +106,7 @@ Rules:
 	pvphit|rules/fc-infantry.yaml
 	pvphit|rules/fc-aircraft.yaml
 	pvphit|rules/directorate-buildings.yaml
+	pvphit|rules/fc-mobile-hq.yaml
 
 Sequences:
 	ra|sequences/ships.yaml

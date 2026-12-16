@@ -1,0 +1,83 @@
+# Mobile HQ (owner decision 2026-12-15): works like Red Alert's MCV / Construction Yard.
+# The HQ packs up into FC.MHQ (force-move) when the lobby "redeployable" option is on; FC.MHQ deploys
+# back into FC.HQ. A spare FC.MHQ is built at the Factory once a Refit Gantry exists.
+# Values copy RA's MCV (2000, 60000 HP Light, speed 60). Art is a PLACEHOLDER: the Slag Hauler sprite.
+
+FC.HQ:
+	Transforms:
+		RequiresCondition: factundeploy
+		PauseOnCondition: being-captured || being-demolished || build-incomplete
+		IntoActor: fc.mhq
+		Offset: 1,1
+		Facing: 384
+		TransformSounds: pvphit|audio/mechanism.wav
+	TransformsIntoMobile:
+		RequiresCondition: factundeploy
+		Locomotor: tracked
+		RequiresForceMove: true
+	TransformsIntoRepairable:
+		RequiresCondition: factundeploy
+		RepairActors: fc.refit
+		RequiresForceMove: true
+	TransformsIntoTransforms:
+		RequiresCondition: factundeploy && build-incomplete
+	GrantConditionOnPrerequisite@GLOBALFACTUNDEPLOY:
+		Condition: factundeploy
+		Prerequisites: global-factundeploy
+
+FC.MHQ:
+	Inherits: ^TrackedVehicle
+	Inherits@selection: ^SelectableSupportUnit
+	-ClassicFacingBodyOrientation:
+	BodyOrientation:
+		CameraPitch: 120
+	-Capturable:
+	-WithDamageOverlay:
+	Buildable:
+		Queue: Vehicle
+		BuildPaletteOrder: 70
+		Prerequisites: fc.refit, ~fc.vehicles
+		BuildDurationModifier: 50
+		Description: actor-fc-mhq.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 2000
+	Tooltip:
+		Name: actor-fc-mhq.name
+		GenericName: actor-fc-mhq.name
+	Health:
+		HP: 60000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 60
+	RevealsShroud:
+		Range: 4c0
+	Transforms:
+		IntoActor: fc.hq
+		Offset: -1,-1
+		Facing: 384
+		TransformSounds: pvphit|audio/mechanism.wav
+		NoTransformNotification: BuildingCannotPlaceAudio
+		NoTransformTextNotification: notification-cannot-deploy-here
+	MustBeDestroyed:
+		RequiredForShortGame: true
+	BaseBuilding:
+	Repairable:
+		RepairActors: fc.refit
+	RenderSprites:
+		Image: fc-hauler
+		PlayerPalette: furnace-player
+	WithShadow:
+		Offset: 85,128,0
+		ZOffset: -1024
+	Selectable:
+		Bounds: 1536, 1365, 0, -256
+	SpawnActorOnDeath:
+		Actor: fc.hauler.husk
+	FireWarheadsOnDeath:
+		Weapon: FCHaulerDeath
+		EmptyWeapon: FCHaulerDeath
+	Voiced:
+		VoiceSet: FurnaceVehicle
