@@ -1,6 +1,8 @@
 # Gatewatch is additive and available only with the Directorate HQ prerequisite.
 FC.GATEWATCH:
 	Inherits: ^FCBUILDING
+	Armor:
+		Type: Concrete
 	Inherits@shape: ^2x2Shape
 	Inherits@selection: ^SelectableCombatBuilding
 	Inherits@AUTOTARGET: ^AutoTargetGround

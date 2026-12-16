@@ -20,17 +20,20 @@ FC.REFIT:
 	Building:
 		Dimensions: 3,3
 		Footprint: x+x +++ x+x
+	# Rectangle aimed at the footprint cells, like the other Kiln buildings. The RA depot polygon +
+	# TargetableOffsets made Kiln shells land outside the shape: 1% damage (mobile-hq lab 2026-12-15).
 	HitShape:
-		TargetableOffsets: 840,0,0, 598,-640,0, 598,640,0, -1060,0,0, -768,-640,0, -768,640,0
-		Type: Polygon
-			Points: -1536,-300, -640,-811, 640,-811, 1536,-300, 1536,555, 640,1110, -640,1110, -1536,555
+		UseTargetableCellsOffsets: true
+		Type: Rectangle
+			TopLeft: -1536, -1536
+			BottomRight: 1536, 1536
 	Reservable:
 	RallyPoint:
 	CommandBarBlacklist:
 		DisableStop: false
 	RepairsUnits:
 		HpPerStep: 1000
-		Interval: 7
+		Interval: 24
 		StartRepairingNotification: Repairing
 		StartRepairingTextNotification: notification-repairing
 		FinishRepairingNotification: UnitRepaired

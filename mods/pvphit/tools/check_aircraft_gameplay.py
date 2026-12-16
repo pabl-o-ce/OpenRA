@@ -101,7 +101,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--tag', default=datetime.datetime.now().strftime('%Y%m%d-%H%M%S'))
     parser.add_argument('--display', default=':143')
-    parser.add_argument('--seconds', type=int, default=300)
+    parser.add_argument('--seconds', type=int, default=700)
     args = parser.parse_args()
     work = MOD/'.work'/('aircraft-gameplay-'+args.tag); work.mkdir(parents=True, exist_ok=False)
     utility_checks(work)

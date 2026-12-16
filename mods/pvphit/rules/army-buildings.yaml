@@ -46,6 +46,8 @@ FC.MUSTER:
 
 FC.FLAK:
 	Inherits: ^FCBUILDING
+	Armor:
+		Type: Concrete
 	Inherits@shape: ^1x1Shape
 	Inherits@selection: ^SelectableCombatBuilding
 	Inherits@AUTOTARGET: ^AutoTargetAir

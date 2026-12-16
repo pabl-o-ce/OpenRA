@@ -232,7 +232,7 @@ FC.SIEGE:
 	RenderSprites:
 		PlayerPalette: furnace-player
 	Armor:
-		Type: Concrete
+		Type: Wood
 	RevealsShroud:
 		Range: 6c0
 	Building:
