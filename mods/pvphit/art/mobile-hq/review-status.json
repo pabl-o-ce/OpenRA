@@ -1,0 +1,28 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 9,
+  "total": 9,
+  "error": null,
+  "outputs": [
+    "frames/00.png",
+    "frames/04.png",
+    "frames/08.png",
+    "frames/12.png",
+    "frames/16.png",
+    "frames/20.png",
+    "frames/24.png",
+    "frames/28.png",
+    "heroes/28.png"
+  ],
+  "frame_size": 160,
+  "ortho_scale": 6.125,
+  "source_sha256": "5f69b84d05eef23fb7d752af742c479f4424334594a47945f8e8042070b0f631",
+  "scripts": {
+    "mhq_visuals.py": "3b0a0cda6696a1d11cfbbb663d9e82167bce0a5a0f7e20593321628d494c299f",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1"
+}

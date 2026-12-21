@@ -1,7 +1,8 @@
 # Mobile HQ (owner decision 2026-12-15): works like Red Alert's MCV / Construction Yard.
 # The HQ packs up into FC.MHQ (force-move) when the lobby "redeployable" option is on; FC.MHQ deploys
 # back into FC.HQ. A spare FC.MHQ is built at the Factory once a Refit Gantry exists.
-# Values copy RA's MCV (2000, 60000 HP Light, speed 60). Art is a PLACEHOLDER: the Slag Hauler sprite.
+# Values copy RA's MCV (2000, 60000 HP Light, speed 60). Art: GitHub #21 (tools/mhq_*.py, pack_mhq.py),
+# owner-accepted 2026-12-21: 16-frame parked idle loop (80 ms), 8-frame move (40 ms), own wreck.
 
 FC.HQ:
 	Transforms:
@@ -67,17 +68,26 @@ FC.MHQ:
 	Repairable:
 		RepairActors: fc.refit
 	RenderSprites:
-		Image: fc-hauler
+		Image: fc-mhq
 		PlayerPalette: furnace-player
 	WithShadow:
 		Offset: 85,128,0
 		ZOffset: -1024
+	WithMoveAnimation:
+		ValidMovementTypes: Horizontal, Turn
 	Selectable:
-		Bounds: 1536, 1365, 0, -256
+		Bounds: 1920, 1706, 0, -256
 	SpawnActorOnDeath:
-		Actor: fc.hauler.husk
+		Actor: fc.mhq.husk
 	FireWarheadsOnDeath:
 		Weapon: FCHaulerDeath
 		EmptyWeapon: FCHaulerDeath
 	Voiced:
 		VoiceSet: FurnaceVehicle
+
+FC.MHQ.HUSK:
+	Inherits: FC.TANK.HUSK
+	Tooltip:
+		Name: actor-fc-mhq-husk
+	RenderSprites:
+		Image: fc-mhq-wreck

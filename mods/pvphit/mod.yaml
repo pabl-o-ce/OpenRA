@@ -135,6 +135,7 @@ Sequences:
 	pvphit|sequences/fc-infantry.yaml
 	pvphit|sequences/fc-aircraft.yaml
 	pvphit|sequences/directorate-buildings.yaml
+	pvphit|sequences/mobile-hq.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml

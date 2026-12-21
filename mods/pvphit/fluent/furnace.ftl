@@ -28,7 +28,6 @@ actor-fc-mhq =
     .name = Mobile HQ Carrier
     .description =
         Deploys into a Directorate HQ.
-        Placeholder art (Slag Hauler).
 actor-fc-siege =
     .name = Brace Mortar Carrier
     .description =
@@ -40,6 +39,7 @@ actor-fc-cinder =
         Close-range pressure projector.
         Strong against light targets; weak against armor.
 actor-fc-cinder-husk = Cinder Carrier Wreck
+actor-fc-mhq-husk = Mobile HQ Carrier Wreck
 actor-fc-lance =
     .name = L-9 Lance Destroyer
     .description =

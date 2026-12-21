@@ -1,0 +1,8 @@
+{
+  "baseline": "../.work/mhq-baseline-20261221/baseline.json",
+  "baseline_sha256": "f190e0037e58c000ff3fbaf0d027572f4288da3de398b1c28eacfcb7779b9e3b",
+  "baseline_commit": "355dd80c026f13e96013ee45706d250394ef92d3",
+  "preexisting_files_checked": 10316,
+  "changed": [],
+  "runtime_changed": false
+}
