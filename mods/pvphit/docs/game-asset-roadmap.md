@@ -1,7 +1,33 @@
 # Kiln Directorate — game asset roadmap
 
-Status tracker for finishing the game's assets. Update the checkboxes and the progress
-table whenever an item lands (same commit as the work).
+Plan for finishing the game's assets. This doc holds the target and the rules.
+**Status is tracked on GitHub**; the tables below are the original plan and are not kept
+in sync.
+
+## Tracking on GitHub
+
+Each milestone below is a GitHub milestone, and each asset is an issue with the six-step
+pipeline as a checklist. Tick the checklist as steps pass; close the issue at **T**.
+Filter by the `awaiting-owner` label to see everything waiting on the owner.
+
+| Milestone | GitHub |
+|---|---|
+| 1 Playtest and balance | [milestone 6](https://github.com/pabl-o-ce/OpenRA/milestone/6) · [#20](https://github.com/pabl-o-ce/OpenRA/issues/20) |
+| 2 Core gaps | [milestone 7](https://github.com/pabl-o-ce/OpenRA/milestone/7) |
+| 3 Economy and tech | [milestone 8](https://github.com/pabl-o-ce/OpenRA/milestone/8) |
+| 4 Audio | [milestone 9](https://github.com/pabl-o-ce/OpenRA/milestone/9) · parent [#19](https://github.com/pabl-o-ce/OpenRA/issues/19) |
+| 5 Finish the roster | [milestone 10](https://github.com/pabl-o-ce/OpenRA/milestone/10) |
+| 6 Superweapons | [milestone 11](https://github.com/pabl-o-ce/OpenRA/milestone/11) |
+| 7 World | [milestone 12](https://github.com/pabl-o-ce/OpenRA/milestone/12) |
+| 8 Naval (optional) | [milestone 13](https://github.com/pabl-o-ce/OpenRA/milestone/13) |
+| 9 Release | [milestone 14](https://github.com/pabl-o-ce/OpenRA/milestone/14) |
+
+Asset issues are sub-issues of the art parents (#7 UI, #8 units, #9 buildings, #10
+terrain and effects, #11 release) or the audio parent #19.
+
+To add an asset: add an entry to `tools/roadmap_issues.json`, then run
+`python3 tools/sync_roadmap_issues.py` (dry run) and `--apply`. Reruns only create what
+is missing and never edit existing issues.
 
 **Target (owner decision, 2026-12-21):** one complete original faction, the Kiln
 Directorate, at parity with one Red Alert side (about 43 units and buildings), plus the
