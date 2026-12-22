@@ -1,0 +1,32 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 6,
+  "total": 6,
+  "error": null,
+  "outputs": [
+    "frames/flue-burst/000.png",
+    "frames/flue-burst/001.png",
+    "frames/flue-burst/003.png",
+    "frames/flue-burst/005.png",
+    "frames/flue-burst/007.png",
+    "heroes/flue-burst/002.png"
+  ],
+  "specs": {
+    "flue-burst": [
+      8,
+      1,
+      64,
+      40
+    ]
+  },
+  "px_per_bu": 26.122448979591834,
+  "source_sha256": "77e21bc10c6db1da60b929ecb73b632663076d2b4ae64acb1ec78a164351d433",
+  "scripts": {
+    "flue_burst_visuals.py": "6397b8ee5f3cae7781371bc341f09889bf5c4fe73115a4afad8cb9dc12665277",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1"
+}

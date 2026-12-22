@@ -1,0 +1,138 @@
+{
+  "asset": "Kiln airburst fc-flue-burst",
+  "version": 1,
+  "issue": 24,
+  "status": "offline static artwork review only (gate S)",
+  "source": "art/source/effects/flue-burst.blend",
+  "source_sha256": "77e21bc10c6db1da60b929ecb73b632663076d2b4ae64acb1ec78a164351d433",
+  "renderer_scripts": {
+    "flue_burst_visuals.py": "6397b8ee5f3cae7781371bc341f09889bf5c4fe73115a4afad8cb9dc12665277",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_flue_burst.py": "ee0803c2f8b42e230eeadf6beebc45b3be66523ef82eff69478cb1af2e9427d5",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "specs": {
+      "flue-burst": {
+        "frames": 8,
+        "facings": 1,
+        "frame_px": 64,
+        "tick_ms": 40
+      }
+    },
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "px_per_bu": 26.122448979591834,
+    "used_by": [
+      "FCFlueAA",
+      "FCFlueAG",
+      "FCFlakGun"
+    ],
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/flue-burst/000.png": {
+      "sha256": "fadc0ef07788c2dd0fc985f57028d2f0a423347ead00d1d72538d7b5b4267908",
+      "rgba_sha256": "ed3937c322d0de784227f44349209d58eee59776e595b3fa337e0d42a40af63c",
+      "alpha_bounds": [
+        25,
+        25,
+        38,
+        38
+      ],
+      "alpha_sum": 29043
+    },
+    "frames/flue-burst/001.png": {
+      "sha256": "305ff780ecb09524551c37b42f3763cc51298b50a878f010c9d509a5b85592b1",
+      "rgba_sha256": "0a35b81e4d9150fd13e9014e15a94e896fb11b0a8c55d5d79589fd4081a80a38",
+      "alpha_bounds": [
+        22,
+        23,
+        41,
+        40
+      ],
+      "alpha_sum": 40953
+    },
+    "frames/flue-burst/003.png": {
+      "sha256": "b0719b8cb9c6e20806c9d53ca249cbb00ad86d366cb3c8c3499219245dc1f365",
+      "rgba_sha256": "3e46863a51f7c94bdba39ddc58355adf57abba143cced9d6bb4df40236141d8a",
+      "alpha_bounds": [
+        10,
+        13,
+        53,
+        51
+      ],
+      "alpha_sum": 125066
+    },
+    "frames/flue-burst/005.png": {
+      "sha256": "94c7c6f728b927fc99c6ba48127e31e510fb30bd1c308de599620d10b8375969",
+      "rgba_sha256": "23a6d8cc3ec2f254aafcc9df44198f2d7653dc217e8bb8dd22c6dda053ad2b92",
+      "alpha_bounds": [
+        17,
+        19,
+        46,
+        42
+      ],
+      "alpha_sum": 111643
+    },
+    "frames/flue-burst/007.png": {
+      "sha256": "a6431f7933ec4ba1a866060d6ce90da68c8ff22fb95963680dd5c35a0b4438de",
+      "rgba_sha256": "9d55b3f1883d0efd9fd3ea391b940acdaf338734c15263095fc4108cc74b4c7a",
+      "alpha_bounds": [
+        14,
+        16,
+        50,
+        43
+      ],
+      "alpha_sum": 7623
+    },
+    "heroes/flue-burst/002.png": {
+      "sha256": "7d2ceb277f4db07c312c931ee853cf1b8b8495e0ec500f2f759f52002086777f",
+      "rgba_sha256": "6269ccd06bddabc99a758b26781865423a30d1c43b0dae785feba02445c442b8",
+      "alpha_bounds": [
+        66,
+        74,
+        188,
+        181
+      ],
+      "alpha_sum": 1347909
+    }
+  },
+  "boards": {
+    "design-review.png": "52b80492235d67c144c18a10a6ff556bc4ed3354010bdfdbaf39fa6b0cebd4ca",
+    "in-context.png": "ee34edc176494def1c8835e1c52a0b207ac917f81a1e020c55365f2fb31b792d"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/flue/frames/04.png": "5aee11593ea4e6080b0f9c10f47da55ade97e3a322bb5e46e5297866932f8728",
+    "art/army-expansion-v2/flak/frames/intact/04.png": "ab4eae62e04c74fb65ebf53a6615f7f50cc58c344c96e139f430ff4da48f4118",
+    "art/motion-effects/scout-muzzle.png": "14cb01cf02800f061227e5db5ce856774df5991f9ec6cfb57a498140cc31c39a",
+    "art/aircraft-runtime/skimmer/idle.png": "9442e982d921e6508faa2fd7cddbb70c93b0e0e402f98a7291b9556c05cc1924"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "no_ownership_mask_pixels": true,
+    "last_over_peak_alpha": 0.061,
+    "saved_source_rgba_matches": [
+      "frames/flue-burst/000.png",
+      "frames/flue-burst/003.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "limitations": [
+    "Key frames only; full frame set, GIF and timing are gate A",
+    "Boards are illustrative composites, not engine captures",
+    "The Skimmer is only a stand-in target; AA weapon sounds remain placeholders"
+  ]
+}

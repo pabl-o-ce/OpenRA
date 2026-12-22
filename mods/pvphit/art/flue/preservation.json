@@ -1,0 +1,8 @@
+{
+  "baseline": ".work/flue-baseline-20261222/baseline.json",
+  "baseline_sha256": "2a4dda2b4fdda10480a2dc5d9e18986c95bd9fb50062085f0aea0159be6bc6ee",
+  "baseline_commit": "165bf4446bc690dadab27c11496617c0dd6bacce",
+  "preexisting_files_checked": 11547,
+  "changed": [],
+  "runtime_changed": false
+}
