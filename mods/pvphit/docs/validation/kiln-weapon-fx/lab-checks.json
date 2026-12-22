@@ -1,0 +1,38 @@
+{
+  "complete": true,
+  "captures": [
+    {
+      "name": "directions",
+      "wall_seconds": 11.311
+    },
+    {
+      "name": "produced",
+      "wall_seconds": 78.847
+    },
+    {
+      "name": "moving",
+      "wall_seconds": 80.897
+    },
+    {
+      "name": "husks",
+      "wall_seconds": 87.953
+    },
+    {
+      "name": "fc.cinder-aim",
+      "wall_seconds": 93.005
+    },
+    {
+      "name": "fc.cinder-firing",
+      "wall_seconds": 97.855
+    },
+    {
+      "name": "fc.lance-aim",
+      "wall_seconds": 108.313
+    },
+    {
+      "name": "fc.lance-firing",
+      "wall_seconds": 113.162
+    }
+  ],
+  "scope": "Private Linux Xvfb lab; provisional values; no human balance or listening acceptance"
+}

@@ -1,0 +1,444 @@
+{
+  "asset": "Cinder / Lance weapon effects",
+  "version": 1,
+  "issue": 26,
+  "status": "offline static artwork review only (gate S)",
+  "source": "art/source/effects/kiln-weapon-fx.blend",
+  "source_sha256": "a857e8d72c1a1f77ede52f9d375bb361c29e57741210b0125edd0329bdf34ed0",
+  "renderer_scripts": {
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "specs": {
+      "cinder-impact": {
+        "frames": 10,
+        "facings": 1,
+        "frame_px": 128,
+        "tick_ms": 60
+      },
+      "lance-shot": {
+        "frames": 1,
+        "facings": 32,
+        "frame_px": 128,
+        "tick_ms": 40
+      },
+      "lance-trail": {
+        "frames": 6,
+        "facings": 1,
+        "frame_px": 64,
+        "tick_ms": 40
+      },
+      "cinder-death": {
+        "frames": 12,
+        "facings": 1,
+        "frame_px": 128,
+        "tick_ms": 80
+      },
+      "lance-death": {
+        "frames": 12,
+        "facings": 1,
+        "frame_px": 128,
+        "tick_ms": 80
+      }
+    },
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "px_per_bu": 26.122448979591834,
+    "forward": "-Y",
+    "classic_facings": false,
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/cinder-death/000.png": {
+      "sha256": "17c1b4b720e7e9207b1958949961cfff9d84e6bd08d5f0629278f7815e29ed20",
+      "rgba_sha256": "2a3b6214dfe93f4f4c6be1bbf20f70a4fd5362ee590a924a856375de14f6a220",
+      "alpha_bounds": [
+        43,
+        37,
+        84,
+        78
+      ],
+      "alpha_sum": 322229
+    },
+    "frames/cinder-death/003.png": {
+      "sha256": "fbc78c7763f97ea9e4f5e1f76a70652e945248201f8f7deb835a380741a1b246",
+      "rgba_sha256": "08b0b7536ecdfd680b739312f0ac66e54af42d485c86f6f29c0fcd717fa7a609",
+      "alpha_bounds": [
+        37,
+        40,
+        92,
+        82
+      ],
+      "alpha_sum": 447102
+    },
+    "frames/cinder-death/006.png": {
+      "sha256": "44ec257991faaa862dcd27b7b941177641aec6efb2261198140b9a6d5e61b0d0",
+      "rgba_sha256": "59af57f73c0d608cda7bc1b183870d63d9846be2ac88f05bb29eb125ed8ee64c",
+      "alpha_bounds": [
+        28,
+        27,
+        104,
+        82
+      ],
+      "alpha_sum": 796176
+    },
+    "frames/cinder-death/009.png": {
+      "sha256": "85d4ac475ac759a9dc36af23771375e07d6b0d4d2c4c70378c84ea3bbd0b3283",
+      "rgba_sha256": "21bac533d4117ee3a2c528d23c30047c39558600de08d0c148bb7b21108ba2a1",
+      "alpha_bounds": [
+        25,
+        18,
+        107,
+        82
+      ],
+      "alpha_sum": 788846
+    },
+    "frames/cinder-death/011.png": {
+      "sha256": "d624a1a01ba8c5978dc8be5ba8d2264ec5622579ee77940cfe7ecb0db42b1642",
+      "rgba_sha256": "4f6870361eb72859ccf4a11b78b0b457f786de89f6b2520ad3eb6cef3afe54d0",
+      "alpha_bounds": [
+        25,
+        15,
+        107,
+        82
+      ],
+      "alpha_sum": 90098
+    },
+    "frames/cinder-impact/000.png": {
+      "sha256": "17b43a3ba5a35e31d9348843f39a3665cf72c02ed3ff57d2a9ad51b45e56d975",
+      "rgba_sha256": "3dcf30b7c5cafb35d0c76d466f9f0645137ebf38f5850edb36776c83d14cfb40",
+      "alpha_bounds": [
+        52,
+        50,
+        74,
+        72
+      ],
+      "alpha_sum": 88801
+    },
+    "frames/cinder-impact/002.png": {
+      "sha256": "da27b9d3af63bd6d3ae7be5c2f34c437495b7e91ff3bf21d9820c70c768d01d7",
+      "rgba_sha256": "7fa51d6b379bedcb94935d77fd8e9ec6fab6a088e1e5f27b715b9987262917a6",
+      "alpha_bounds": [
+        46,
+        52,
+        80,
+        76
+      ],
+      "alpha_sum": 142027
+    },
+    "frames/cinder-impact/004.png": {
+      "sha256": "0e1fc16b3cabeaf2e62425ddf350a7d4250ab1a5669353d842a702b4a1318ac8",
+      "rgba_sha256": "0721bb38199bad02e9160e766f618d169e6d4f54de0ffeafdc906db4c313c7d1",
+      "alpha_bounds": [
+        42,
+        44,
+        83,
+        77
+      ],
+      "alpha_sum": 227674
+    },
+    "frames/cinder-impact/006.png": {
+      "sha256": "0ff8f720f69d27d24471c836b3c8693b0d095fc88a08cc4eae7ac4fa31d4cb3b",
+      "rgba_sha256": "d4799de7be176fd5f9414d5fe6747656b0fc2ab38e16d802d6a41ee0a5417406",
+      "alpha_bounds": [
+        37,
+        35,
+        88,
+        76
+      ],
+      "alpha_sum": 341021
+    },
+    "frames/cinder-impact/009.png": {
+      "sha256": "1194c9509f649b137fc83ebc9e3421e1098c83db9de4d93b297a82a7e927a4f4",
+      "rgba_sha256": "d728f3648552b130f88711f75e98c0c8d27e3270ed62f05b209de8d0fecc70fc",
+      "alpha_bounds": [
+        36,
+        29,
+        87,
+        75
+      ],
+      "alpha_sum": 32064
+    },
+    "frames/lance-death/000.png": {
+      "sha256": "50b878a7600c099ed6473e3c9f9ee4a361473803ea170f26059def3bac984bc7",
+      "rgba_sha256": "7278abaed403c933533a572f8caf6f38a28d268a51d4fb847720e195e2fbe43f",
+      "alpha_bounds": [
+        47,
+        41,
+        80,
+        73
+      ],
+      "alpha_sum": 193541
+    },
+    "frames/lance-death/002.png": {
+      "sha256": "0cf86153287afa39115b1a284408f61ab6248a89ab54fe30cee43152c8435267",
+      "rgba_sha256": "ce5b7825dbd2edefd35298a706753f0c1a46402253c25c6aed132d141cbc5aaa",
+      "alpha_bounds": [
+        37,
+        37,
+        90,
+        79
+      ],
+      "alpha_sum": 315212
+    },
+    "frames/lance-death/005.png": {
+      "sha256": "9cd4bc3eac7c2866bd3f867fa0bbe59a584d707fe7df2d2d9a0b3780c782ef06",
+      "rgba_sha256": "d6916066a5234d510f880337e704ac898ac6d1046158703056fdaa638801f490",
+      "alpha_bounds": [
+        41,
+        43,
+        86,
+        79
+      ],
+      "alpha_sum": 267403
+    },
+    "frames/lance-death/008.png": {
+      "sha256": "bca3e7579132c0087dbb55af617b361bbd6e7b01bb1bdd5de6dc932a1398016b",
+      "rgba_sha256": "c0706676f4d892bb547fe88476a5e5c47b39d57b55a81a1d8330d87649c9183a",
+      "alpha_bounds": [
+        37,
+        34,
+        92,
+        79
+      ],
+      "alpha_sum": 399136
+    },
+    "frames/lance-death/011.png": {
+      "sha256": "b282051346326f05bfddbe4c5aad86b8e6ff18ea5920ec568616f30f9651b6fc",
+      "rgba_sha256": "015e2445937f82078caed7c084bd2b3e826c849be196abb6d48eddaa9233c8a6",
+      "alpha_bounds": [
+        38,
+        24,
+        87,
+        79
+      ],
+      "alpha_sum": 45000
+    },
+    "frames/lance-shot/000.png": {
+      "sha256": "6407bde1ba7733b96b8786473def47ae171c3d223b9adf197b8daacd0e9801f2",
+      "rgba_sha256": "af10a2013809831742f170670f42319f5add3505f887ac17f6328fbc2e8e192b",
+      "alpha_bounds": [
+        59,
+        54,
+        68,
+        72
+      ],
+      "alpha_sum": 20674
+    },
+    "frames/lance-shot/004.png": {
+      "sha256": "ea7015146123893554c74c897c9e80b36641c5c69da2db3173fcffc483fd5f4e",
+      "rgba_sha256": "2d741565371c9377b0c45d0d7d2270a5eb55dfc65211df4d6cf0c471837e962c",
+      "alpha_bounds": [
+        53,
+        56,
+        72,
+        70
+      ],
+      "alpha_sum": 25261
+    },
+    "frames/lance-shot/008.png": {
+      "sha256": "f07b2327b631d86f1ce53ed717fb4d2ad8af5ac02552b5d9c57a3c584d7f1d3d",
+      "rgba_sha256": "79e3ce6c3ba8ba2faf53152e45e6624ac978345c0419cd2bfb9b968783aaf7f5",
+      "alpha_bounds": [
+        50,
+        59,
+        75,
+        68
+      ],
+      "alpha_sum": 29056
+    },
+    "frames/lance-shot/012.png": {
+      "sha256": "f23847e668e8e4af880a64a5a90ab827c5d712583aab51f6ed14afbc29fde339",
+      "rgba_sha256": "a0357638d2587f8aa16e5bf0eafadea04a3cbdab7ae16e2992578792965cd546",
+      "alpha_bounds": [
+        53,
+        57,
+        72,
+        71
+      ],
+      "alpha_sum": 25173
+    },
+    "frames/lance-shot/016.png": {
+      "sha256": "8e6c5fbf995129911fb0d4d0f19e3330ea3e0c7828432c87744c5700623537e5",
+      "rgba_sha256": "ee8430861d952a3808bb0871f116b1f29f56372bcd726a85bec3ff602a8aa55d",
+      "alpha_bounds": [
+        59,
+        55,
+        68,
+        74
+      ],
+      "alpha_sum": 20691
+    },
+    "frames/lance-shot/020.png": {
+      "sha256": "cd22303098a7a6831c84c85bcc27d66ccd17bb8fd699989d09bc47c518727e88",
+      "rgba_sha256": "f0e7209574839dc480fe55c181a2253d3960a27a73fbcc29e9d6f169668301fd",
+      "alpha_bounds": [
+        55,
+        57,
+        74,
+        71
+      ],
+      "alpha_sum": 25260
+    },
+    "frames/lance-shot/024.png": {
+      "sha256": "ddbc2c9737ca5e04310e24b36610f90926c4d26e9b7ee89dc51e2c18f71b0a32",
+      "rgba_sha256": "afe54c7749b8d0866f078f22356d475c6ceaa8251fc2ab007b8a39ddff968b76",
+      "alpha_bounds": [
+        52,
+        59,
+        77,
+        68
+      ],
+      "alpha_sum": 28769
+    },
+    "frames/lance-shot/028.png": {
+      "sha256": "2512b228e54e13032e5b52ea72e1f8fc789d7b1fdc46306e9e6a6ccc08830aa8",
+      "rgba_sha256": "1664b9a9ce14fcaeb70525b846fdec2329bf247beb2c0b229a9b09fc2f834886",
+      "alpha_bounds": [
+        55,
+        56,
+        74,
+        71
+      ],
+      "alpha_sum": 25276
+    },
+    "frames/lance-trail/000.png": {
+      "sha256": "6cc1c24ea52e446476d128c515299fa97c5974b37fbcd417a67825283e3c3156",
+      "rgba_sha256": "778deada30f176067397a64abc7833785f346765aa3cc2aa1f498edae983c3b1",
+      "alpha_bounds": [
+        27,
+        27,
+        36,
+        35
+      ],
+      "alpha_sum": 8377
+    },
+    "frames/lance-trail/002.png": {
+      "sha256": "58ccb410d29cda368c19bd4dde32fcb7c5ad18aac8f8c52c4a65bd9c9c6f8300",
+      "rgba_sha256": "c9d0057c9bb940955dbdb5c524913293e01a8bc165036d3f846d18238266f76a",
+      "alpha_bounds": [
+        22,
+        23,
+        41,
+        38
+      ],
+      "alpha_sum": 34012
+    },
+    "frames/lance-trail/005.png": {
+      "sha256": "9a1c090438308637226bc7ac6e67145bbdb7661c75cf9ffcce31209521e56fc5",
+      "rgba_sha256": "be7cec962215bb3a51c0a8ae85bc3984514bc933188a1b3eb1d538a4c4071a24",
+      "alpha_bounds": [
+        21,
+        17,
+        42,
+        39
+      ],
+      "alpha_sum": 4292
+    },
+    "heroes/cinder-death/003.png": {
+      "sha256": "0095bb559e0170ec38ecba13d7b24f038438edbb200c93b79851755366ccfc8c",
+      "rgba_sha256": "5f4dfc4e5a33b2f163600caa123bd444fffb55c0b7573e096bd770741f3a8154",
+      "alpha_bounds": [
+        150,
+        162,
+        369,
+        328
+      ],
+      "alpha_sum": 7153368
+    },
+    "heroes/cinder-impact/003.png": {
+      "sha256": "37ae5b0579c6a2eaa889241bc184a3b3e0e29f5f25b5c08380657fb7237407fb",
+      "rgba_sha256": "349756cf87941fcfd2d69d935dbb9375e3c86ca23d2b79f63e15383c8c589ca4",
+      "alpha_bounds": [
+        186,
+        197,
+        325,
+        303
+      ],
+      "alpha_sum": 2785254
+    },
+    "heroes/lance-death/002.png": {
+      "sha256": "4b884abd6f2724b20c83dcee800a674f499e735a9ecfde0cc6a6e757229eb2f5",
+      "rgba_sha256": "8dbc5715b587cd97d8f2cb18e40170d137b52db2eb2fac7ed8f15c14ae6f5aa3",
+      "alpha_bounds": [
+        151,
+        151,
+        360,
+        316
+      ],
+      "alpha_sum": 5042218
+    },
+    "heroes/lance-shot/028.png": {
+      "sha256": "736b30a97db032cedcf80c4314a81c3b0f87d529516bde7f4e9eae0793bf27f3",
+      "rgba_sha256": "45520ada4bd0d311e1e4b1b260e7a8447b322ae83d7631669d52bdef1f488d81",
+      "alpha_bounds": [
+        223,
+        227,
+        295,
+        281
+      ],
+      "alpha_sum": 404334
+    },
+    "heroes/lance-trail/001.png": {
+      "sha256": "295e7812677942b08621cb6b67b41c6521c7af13951f7a00bf6e79c24ed9fe01",
+      "rgba_sha256": "5942428c5d3031c1938e4996460ec80782aa736e56d030a4563b3953aea79dbd",
+      "alpha_bounds": [
+        101,
+        102,
+        155,
+        147
+      ],
+      "alpha_sum": 341726
+    }
+  },
+  "boards": {
+    "design-review.png": "5d3fc3ec53ae9cc6776e98e7742e00a5c766d237b14f5f4b25e56166f261103a",
+    "in-context.png": "5d58581d79b0a5995c75849f2818ab8d812dd2a2984b2f2048160eb97ff377cb",
+    "borrowed-vs-new.png": "507e8e5edb71bdeb954788c4b977b1eee357bc131e2b6fd90f2e95fc2929661c"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/directorate-expansion-runtime/cinder/fire.png": "ed6fc3493b68ab104cd5856f69c7e3d8ced4ffe2f306ccc189813963e9311311",
+    "art/directorate-expansion-runtime/lance/attack.png": "89dcb5eeddb013189ea70fc17bf095df777fe4225e257284d5d83391b7e122fd",
+    "art/directorate-expansion-runtime/lance/impact.png": "d0829ec2ecb0368bcc6adf669ad4e84f6303e71dc1827cb12d27f1723163ec6a",
+    "art/directorate-expansion-runtime/cinder/wreck.png": "47b51d789ca16156f78d324683c61e37c93de1949a738b8fac253a59dc48ff97",
+    "art/directorate-expansion-runtime/lance/wreck.png": "20fb123865f9bdc369e3aba8f1632b9fa2ff40d0dbf70edbad783c2a0646f7eb",
+    "art/motion-effects/scout-impact.png": "c70f612ea94286fcb7896cf38e92ea3f05a5c9d8506433473c8288811f69103f",
+    "art/motion-effects/tank-shot.png": "5eeb3933c91996130ab973691df7cdf294fb290995631a25d41d07af6571b45f",
+    "art/motion-effects/tank-death.png": "0377834b22661ca26cb7e60f89844c32e6adbc6e3bdb6f3ac6e9f47d4a22d756"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "eight_distinct_shot_facings": true,
+    "no_ownership_mask_pixels": true,
+    "last_over_peak_alpha": {
+      "cinder-impact": 0.094,
+      "lance-trail": 0.126,
+      "cinder-death": 0.113,
+      "lance-death": 0.113
+    },
+    "saved_source_rgba_matches": [
+      "frames/cinder-impact/004.png",
+      "frames/lance-shot/008.png",
+      "frames/lance-death/002.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "limitations": [
+    "Key frames only; full frame sets, GIFs and timing are gate A",
+    "Boards are illustrative composites, not engine captures",
+    "Weapon sounds remain placeholders (milestone 4, step S4)"
+  ]
+}

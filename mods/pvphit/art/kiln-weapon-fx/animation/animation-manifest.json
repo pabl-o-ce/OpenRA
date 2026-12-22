@@ -1,0 +1,879 @@
+{
+  "asset": "Cinder / Lance weapon effects",
+  "version": 1,
+  "issue": 26,
+  "status": "offline animation review only (gate A)",
+  "source": "art/source/effects/kiln-weapon-fx.blend",
+  "source_sha256": "a857e8d72c1a1f77ede52f9d375bb361c29e57741210b0125edd0329bdf34ed0",
+  "renderer_scripts": {
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_kiln_weapon_fx_animation.py": "23d127a639d840294024302a79f11125775900719da62caffbebd4b0a8c5ce2e",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "cinder-impact": {
+      "frames": 10,
+      "facings": 1,
+      "frame_px": 128,
+      "tick_ms": 60
+    },
+    "lance-shot": {
+      "frames": 1,
+      "facings": 32,
+      "frame_px": 128,
+      "tick_ms": 40
+    },
+    "lance-trail": {
+      "frames": 6,
+      "facings": 1,
+      "frame_px": 64,
+      "tick_ms": 40
+    },
+    "cinder-death": {
+      "frames": 12,
+      "facings": 1,
+      "frame_px": 128,
+      "tick_ms": 80
+    },
+    "lance-death": {
+      "frames": 12,
+      "facings": 1,
+      "frame_px": 128,
+      "tick_ms": 80
+    }
+  },
+  "frames": {
+    "frames/cinder-death/000.png": {
+      "sha256": "5dacf3aaf6fd6bd144015f484ec9d67332001cdab90eb10d89ad8f6479ae7fd6",
+      "rgba_sha256": "2a3b6214dfe93f4f4c6be1bbf20f70a4fd5362ee590a924a856375de14f6a220",
+      "alpha_bounds": [
+        43,
+        37,
+        84,
+        78
+      ],
+      "alpha_sum": 322229
+    },
+    "frames/cinder-death/001.png": {
+      "sha256": "bbf5f965d7e7f38aefb309a7162527f7a4ea1df4a35403aa4ee447a8df8f2a3c",
+      "rgba_sha256": "216450000dcd2b3dd397b47cacbe37728a8648928c1cfd2abdae2a27708397a3",
+      "alpha_bounds": [
+        42,
+        41,
+        85,
+        78
+      ],
+      "alpha_sum": 283156
+    },
+    "frames/cinder-death/002.png": {
+      "sha256": "ee87115ab590a09fc28da84bff2e18a5d3f15632759edf8d7aee1c5ea8ad1af6",
+      "rgba_sha256": "9ab7750d90afafcf1e3719eead6164cae6ea5a5feab35bca4b497bf2b84eaee2",
+      "alpha_bounds": [
+        37,
+        45,
+        90,
+        82
+      ],
+      "alpha_sum": 369826
+    },
+    "frames/cinder-death/003.png": {
+      "sha256": "e261deccc0baff6bdeda47047e00541df236586d93c41c61ac94f9ec029ec231",
+      "rgba_sha256": "08b0b7536ecdfd680b739312f0ac66e54af42d485c86f6f29c0fcd717fa7a609",
+      "alpha_bounds": [
+        37,
+        40,
+        92,
+        82
+      ],
+      "alpha_sum": 447102
+    },
+    "frames/cinder-death/004.png": {
+      "sha256": "8788fe9b790a385df492a91f73c61931859b67fad4d086a393e7bdbc003dcd39",
+      "rgba_sha256": "fe981f22d7a6db4552e929136c382034af7953a416fe4438c70db569f9c05cf4",
+      "alpha_bounds": [
+        33,
+        35,
+        98,
+        82
+      ],
+      "alpha_sum": 583905
+    },
+    "frames/cinder-death/005.png": {
+      "sha256": "ae0b736dff31b6a5bffd54ba3a45a8bf9394beb5e6d192871d3c3154ee34067f",
+      "rgba_sha256": "78f66a2f84c7541e18055a070b7edb7f4a34478ea34fade748529c86dcd3b48e",
+      "alpha_bounds": [
+        29,
+        31,
+        102,
+        82
+      ],
+      "alpha_sum": 718106
+    },
+    "frames/cinder-death/006.png": {
+      "sha256": "d6f8da7e6692726a9108962ebf3fcada8e980532f84799fa5ceeaba36da94dad",
+      "rgba_sha256": "59af57f73c0d608cda7bc1b183870d63d9846be2ac88f05bb29eb125ed8ee64c",
+      "alpha_bounds": [
+        28,
+        27,
+        104,
+        82
+      ],
+      "alpha_sum": 796176
+    },
+    "frames/cinder-death/007.png": {
+      "sha256": "06cc16afb17703001e2d6e59c156c96ff4a54cfd442a3b2aa380c109619c5bcb",
+      "rgba_sha256": "8b484f5e750eece3ded56fc4412f4748872b4089660f0385229b5a061dda253b",
+      "alpha_bounds": [
+        27,
+        23,
+        105,
+        82
+      ],
+      "alpha_sum": 851819
+    },
+    "frames/cinder-death/008.png": {
+      "sha256": "7de1739750e94a33035a3b0d85824858da2d5246bff8bebd4fa79812f138a91a",
+      "rgba_sha256": "e5b1694b261187dc9db5a2416c6905a57f122eb5bfcd57585dc2397e27617b1b",
+      "alpha_bounds": [
+        26,
+        20,
+        106,
+        82
+      ],
+      "alpha_sum": 877570
+    },
+    "frames/cinder-death/009.png": {
+      "sha256": "da4f820325004c60615a012b799443b7aca20762b7b20f52be88bde94a6461d7",
+      "rgba_sha256": "21bac533d4117ee3a2c528d23c30047c39558600de08d0c148bb7b21108ba2a1",
+      "alpha_bounds": [
+        25,
+        18,
+        107,
+        82
+      ],
+      "alpha_sum": 788846
+    },
+    "frames/cinder-death/010.png": {
+      "sha256": "a57ac8e188f281724f76ab86829877323792b3160fe8e09c5fc4e002112f382c",
+      "rgba_sha256": "be7843c6f19dd1b6fc80b5b911a06d8b149d17d693b9dfa148f4e2dc3a5c9031",
+      "alpha_bounds": [
+        25,
+        16,
+        107,
+        82
+      ],
+      "alpha_sum": 436631
+    },
+    "frames/cinder-death/011.png": {
+      "sha256": "8f431bb73ef3d08ffb668c261fb2cf1960d2185e76a20d8d7abb64ad1b699831",
+      "rgba_sha256": "4f6870361eb72859ccf4a11b78b0b457f786de89f6b2520ad3eb6cef3afe54d0",
+      "alpha_bounds": [
+        25,
+        15,
+        107,
+        82
+      ],
+      "alpha_sum": 90098
+    },
+    "frames/cinder-impact/000.png": {
+      "sha256": "b9bf04944fc153a1b9188bf0762a9a201ee3dfdc48789efca70bd389289c9c5f",
+      "rgba_sha256": "3dcf30b7c5cafb35d0c76d466f9f0645137ebf38f5850edb36776c83d14cfb40",
+      "alpha_bounds": [
+        52,
+        50,
+        74,
+        72
+      ],
+      "alpha_sum": 88801
+    },
+    "frames/cinder-impact/001.png": {
+      "sha256": "96c6bd7d5534fb41354f31a27ee62a5894b148296cadfff550206eb78e16182f",
+      "rgba_sha256": "b3fd4d3438e7c01cff4e1cdb744a6aafa36a359f0f3df91e8f6da324daffbd04",
+      "alpha_bounds": [
+        49,
+        52,
+        78,
+        74
+      ],
+      "alpha_sum": 108208
+    },
+    "frames/cinder-impact/002.png": {
+      "sha256": "315eec9eac95f70fb5618c6e7f175867a692323af128214e24d2724f75ad5c92",
+      "rgba_sha256": "7fa51d6b379bedcb94935d77fd8e9ec6fab6a088e1e5f27b715b9987262917a6",
+      "alpha_bounds": [
+        46,
+        52,
+        80,
+        76
+      ],
+      "alpha_sum": 142027
+    },
+    "frames/cinder-impact/003.png": {
+      "sha256": "f8b430b943e2587cff73d63e05b9e9d567c0d3e37c0f704206d0e72dba2a5640",
+      "rgba_sha256": "5a30eb3942cbacbfdf57c436e2ffe0690471eef8cdbfca62a2b2af9318f3ca48",
+      "alpha_bounds": [
+        46,
+        48,
+        81,
+        76
+      ],
+      "alpha_sum": 174138
+    },
+    "frames/cinder-impact/004.png": {
+      "sha256": "74ba0aa1a8f0665ad88277bf7c612e0a8723cc3606047f5e0145607cedcfaefa",
+      "rgba_sha256": "0721bb38199bad02e9160e766f618d169e6d4f54de0ffeafdc906db4c313c7d1",
+      "alpha_bounds": [
+        42,
+        44,
+        83,
+        77
+      ],
+      "alpha_sum": 227674
+    },
+    "frames/cinder-impact/005.png": {
+      "sha256": "9d765b6b51d0e6ca83773689088bbb1c8cfaca17aab0d1b313fe610f142d394a",
+      "rgba_sha256": "40898555909a31fdb9a2d448562d8b12d2f00bf6dcb5eea65a5a9c27d43d7dc7",
+      "alpha_bounds": [
+        39,
+        39,
+        84,
+        79
+      ],
+      "alpha_sum": 294606
+    },
+    "frames/cinder-impact/006.png": {
+      "sha256": "b63098e036d463d05d14d365b00b5293a82e27bece576c51fd67da65c9566582",
+      "rgba_sha256": "d4799de7be176fd5f9414d5fe6747656b0fc2ab38e16d802d6a41ee0a5417406",
+      "alpha_bounds": [
+        37,
+        35,
+        88,
+        76
+      ],
+      "alpha_sum": 341021
+    },
+    "frames/cinder-impact/007.png": {
+      "sha256": "7dfdf8927a20227dd3df5c24ae20cd603770615a20e0eac247d10f970f1ebd31",
+      "rgba_sha256": "d6b40bccd21735270143419dbf6effe8e90f2a2d32e7ef9d3bdc6d89c1688633",
+      "alpha_bounds": [
+        36,
+        32,
+        87,
+        76
+      ],
+      "alpha_sum": 317591
+    },
+    "frames/cinder-impact/008.png": {
+      "sha256": "13d71685b1ee79415afa4848d93d3663e6b87e56bf75120e294de162cd85cb79",
+      "rgba_sha256": "8790a15e513e8ce1321fafc27fdf3dc1f7e536e50fea0d4917f571ed81816e68",
+      "alpha_bounds": [
+        36,
+        30,
+        87,
+        76
+      ],
+      "alpha_sum": 179970
+    },
+    "frames/cinder-impact/009.png": {
+      "sha256": "3456f5c87d39c078578f67897cf6e631537af0b40d8d07105de6ace6ff6604af",
+      "rgba_sha256": "d728f3648552b130f88711f75e98c0c8d27e3270ed62f05b209de8d0fecc70fc",
+      "alpha_bounds": [
+        36,
+        29,
+        87,
+        75
+      ],
+      "alpha_sum": 32064
+    },
+    "frames/lance-death/000.png": {
+      "sha256": "dffc11f134684e622b3944d8b466d4a1a738eaebc15bb65e63322d4aebbefbb8",
+      "rgba_sha256": "7278abaed403c933533a572f8caf6f38a28d268a51d4fb847720e195e2fbe43f",
+      "alpha_bounds": [
+        47,
+        41,
+        80,
+        73
+      ],
+      "alpha_sum": 193541
+    },
+    "frames/lance-death/001.png": {
+      "sha256": "20efea8f48b8ed0f610d573d86b41eed9c801c75a1bd1ddc297d24102442f962",
+      "rgba_sha256": "3a0906db1472bc2985227756b82bfef99024ab3aa5b9f2ff1a576e39cf57fa15",
+      "alpha_bounds": [
+        49,
+        42,
+        78,
+        74
+      ],
+      "alpha_sum": 142473
+    },
+    "frames/lance-death/002.png": {
+      "sha256": "92436c29c9ff3fe7dc4fe2ed073e812933811b83e6430b4f6491dc53b026eee4",
+      "rgba_sha256": "ce5b7825dbd2edefd35298a706753f0c1a46402253c25c6aed132d141cbc5aaa",
+      "alpha_bounds": [
+        37,
+        37,
+        90,
+        79
+      ],
+      "alpha_sum": 315212
+    },
+    "frames/lance-death/003.png": {
+      "sha256": "10a669831e634f33dd5bd2841c9f42c80ef3173f545b52acd6bc70716f3cb261",
+      "rgba_sha256": "351d9570df06a2093429175c36091b216bd11d0995aafbc2dcc8875eb5dabd7b",
+      "alpha_bounds": [
+        25,
+        33,
+        102,
+        86
+      ],
+      "alpha_sum": 404453
+    },
+    "frames/lance-death/004.png": {
+      "sha256": "4f1726d7931c4b2ae21042c0c33c608e351ab09b7bd5f3f9f707e144b128c418",
+      "rgba_sha256": "0bb61ecf3b3a033fefd2ccf1a6e788e0e9c4ccfcd512d31f91b0491d5edac129",
+      "alpha_bounds": [
+        20,
+        30,
+        107,
+        89
+      ],
+      "alpha_sum": 318790
+    },
+    "frames/lance-death/005.png": {
+      "sha256": "6fc8532d7eeac0e81933dbf086031f89c4b233a066da38f3d37ee164c3cd8699",
+      "rgba_sha256": "d6916066a5234d510f880337e704ac898ac6d1046158703056fdaa638801f490",
+      "alpha_bounds": [
+        41,
+        43,
+        86,
+        79
+      ],
+      "alpha_sum": 267403
+    },
+    "frames/lance-death/006.png": {
+      "sha256": "67dc10a469bf25063e6dd487393132f9f20ad0cd0ad911537d5ce61474ae5770",
+      "rgba_sha256": "c7e1997e5e9e4032e4f1c5ba71be6a155f3f7e60a63448841d02afc84e999f08",
+      "alpha_bounds": [
+        41,
+        42,
+        86,
+        79
+      ],
+      "alpha_sum": 301842
+    },
+    "frames/lance-death/007.png": {
+      "sha256": "09622445aebb2e7a1e7c439ae9898bfdbf616a87e4e58b8e08af938253138c04",
+      "rgba_sha256": "b1e91eae78485ae389ee7b0e606cc5994b4f2720f8d15137a05d8b8028fa4ff9",
+      "alpha_bounds": [
+        40,
+        38,
+        89,
+        81
+      ],
+      "alpha_sum": 361204
+    },
+    "frames/lance-death/008.png": {
+      "sha256": "0affe78bf7e279f7ed64a551dbb10f8eef2d09a0f6fd6d3fbf37c896c43e3168",
+      "rgba_sha256": "c0706676f4d892bb547fe88476a5e5c47b39d57b55a81a1d8330d87649c9183a",
+      "alpha_bounds": [
+        37,
+        34,
+        92,
+        79
+      ],
+      "alpha_sum": 399136
+    },
+    "frames/lance-death/009.png": {
+      "sha256": "6e521147b85f81a82d6b9bbf9134d75c2d8c04de354bbde7f88273d01d8b8731",
+      "rgba_sha256": "3b8c2f3aa7e46a33c57a92727537b1df05d90704ccff955ba897e7a5f7380804",
+      "alpha_bounds": [
+        39,
+        29,
+        86,
+        79
+      ],
+      "alpha_sum": 370475
+    },
+    "frames/lance-death/010.png": {
+      "sha256": "ee84ac35322f2535bd162b1d0d32f45dcad9f6e4b5ec781467fe8213b3279477",
+      "rgba_sha256": "d58f43aa1f0acd98b363359881fdaa435a0de3b93a758ffd7512784604d02930",
+      "alpha_bounds": [
+        38,
+        25,
+        87,
+        79
+      ],
+      "alpha_sum": 231485
+    },
+    "frames/lance-death/011.png": {
+      "sha256": "b66de4feef3ef212f8f0bde5c8a622a833a28c27cef201dfca3ac1d33c1be7c7",
+      "rgba_sha256": "015e2445937f82078caed7c084bd2b3e826c849be196abb6d48eddaa9233c8a6",
+      "alpha_bounds": [
+        38,
+        24,
+        87,
+        79
+      ],
+      "alpha_sum": 45000
+    },
+    "frames/lance-shot/000.png": {
+      "sha256": "a657d5d480d1c9b48a6eb35d5fdf3ddd259ac67abfd111f2ec6adfe7c6b2d989",
+      "rgba_sha256": "af10a2013809831742f170670f42319f5add3505f887ac17f6328fbc2e8e192b",
+      "alpha_bounds": [
+        59,
+        54,
+        68,
+        72
+      ],
+      "alpha_sum": 20674
+    },
+    "frames/lance-shot/001.png": {
+      "sha256": "9f50e5ccd3bbfe5d4f09555212f952b4dba857b89369701e3693cd13ab637145",
+      "rgba_sha256": "d8c5e25ef945e019117c7fbe57c4e5d52d5217d8c788645202c753b78606fd28",
+      "alpha_bounds": [
+        59,
+        54,
+        69,
+        72
+      ],
+      "alpha_sum": 21106
+    },
+    "frames/lance-shot/002.png": {
+      "sha256": "ca70c9a00c31ef38473e45fade41f930c1d73e8be23f309e02d78d47de3236cf",
+      "rgba_sha256": "34354e3fb061cac45d7e9ff5d13019accec6e7baf2e7bd8bd918d702d290fb16",
+      "alpha_bounds": [
+        57,
+        54,
+        69,
+        71
+      ],
+      "alpha_sum": 22147
+    },
+    "frames/lance-shot/003.png": {
+      "sha256": "3c4f8111c33f9c0dc02bda164c9ac3785a9f681c634483f1e3259e54c271b393",
+      "rgba_sha256": "b9493a25b83bac3c9a979ec30230296d20d359c9ea9ecd1b7d5b0b0d0ce9f94b",
+      "alpha_bounds": [
+        55,
+        55,
+        71,
+        71
+      ],
+      "alpha_sum": 23695
+    },
+    "frames/lance-shot/004.png": {
+      "sha256": "1fdbc52db6e7d622a1a35c236b5f17061fd139915f0c5005b51e5ef6122cc4b8",
+      "rgba_sha256": "2d741565371c9377b0c45d0d7d2270a5eb55dfc65211df4d6cf0c471837e962c",
+      "alpha_bounds": [
+        53,
+        56,
+        72,
+        70
+      ],
+      "alpha_sum": 25261
+    },
+    "frames/lance-shot/005.png": {
+      "sha256": "a9f1e1f9d8f960323c37542855ed1960fc868e5fb090c87441763afa0158f5e3",
+      "rgba_sha256": "cad4b12f1a5df28e929d778f4894e53f2445f952319a0de7fc588c80024edfe3",
+      "alpha_bounds": [
+        52,
+        57,
+        73,
+        70
+      ],
+      "alpha_sum": 26653
+    },
+    "frames/lance-shot/006.png": {
+      "sha256": "0d51abd46a87c837ab303ddd6ea578e2befc8b557fba1c36abd9ff5eaceb791c",
+      "rgba_sha256": "d096e5db2f3332ca218ea9187355a6cf2004f1b55a5d0a80c19e31a6216c0447",
+      "alpha_bounds": [
+        51,
+        58,
+        74,
+        69
+      ],
+      "alpha_sum": 27838
+    },
+    "frames/lance-shot/007.png": {
+      "sha256": "a302d5888565e391800d0e2873c96bb7c1fe8b74f89cdec723df3c98aedfe5d5",
+      "rgba_sha256": "54e6dafeea7e50cd8fbd85febb5fda14cea0c56b0bf6d6f48a7b77b3c8ca5caf",
+      "alpha_bounds": [
+        50,
+        59,
+        75,
+        68
+      ],
+      "alpha_sum": 28761
+    },
+    "frames/lance-shot/008.png": {
+      "sha256": "4858504f487f9eb5a2633f9e9d5f8c7f23f866784f4e68e8edcccf1c958f2e06",
+      "rgba_sha256": "79e3ce6c3ba8ba2faf53152e45e6624ac978345c0419cd2bfb9b968783aaf7f5",
+      "alpha_bounds": [
+        50,
+        59,
+        75,
+        68
+      ],
+      "alpha_sum": 29056
+    },
+    "frames/lance-shot/009.png": {
+      "sha256": "a55a35e3feab37fded9cd14847f6308daec96e72fa3f7ce995fc04d68a85fe46",
+      "rgba_sha256": "5c19487805da89fb8ad051a8f337a452d8a158ec1256a25be0424d403d95306d",
+      "alpha_bounds": [
+        50,
+        59,
+        75,
+        68
+      ],
+      "alpha_sum": 28852
+    },
+    "frames/lance-shot/010.png": {
+      "sha256": "6f9c9b4867105022898d6db9d9ea09950eb39e3a41cb0ace3fde8584cf67b649",
+      "rgba_sha256": "c8e11350d75b96f01c6635d690069b26f5ad0b1ef204557bbf9125583b40d825",
+      "alpha_bounds": [
+        51,
+        58,
+        74,
+        69
+      ],
+      "alpha_sum": 27971
+    },
+    "frames/lance-shot/011.png": {
+      "sha256": "5c80b4f07ebb513f1a75b608290dd56813ce2821a6238c62124164b1af8f0f62",
+      "rgba_sha256": "4fac148613a3c4d093495371bab51adfc44f4d651ab27decdf47ee7a9a650088",
+      "alpha_bounds": [
+        52,
+        58,
+        73,
+        70
+      ],
+      "alpha_sum": 26607
+    },
+    "frames/lance-shot/012.png": {
+      "sha256": "0a8f570ca6cab57bded3bfa1ac80bb540a2ebd39ef34a31c6d4783a18fff6ab7",
+      "rgba_sha256": "a0357638d2587f8aa16e5bf0eafadea04a3cbdab7ae16e2992578792965cd546",
+      "alpha_bounds": [
+        53,
+        57,
+        72,
+        71
+      ],
+      "alpha_sum": 25173
+    },
+    "frames/lance-shot/013.png": {
+      "sha256": "e350ab7f94ec56a01c3c30fdd71cdbb5d71ddfe3a3f9b27e4faeab0e6a9208cd",
+      "rgba_sha256": "6d50629f679ce3793d2d8013ef8299549355d5bc377e7e2b33de574fc3b0f496",
+      "alpha_bounds": [
+        55,
+        56,
+        71,
+        72
+      ],
+      "alpha_sum": 23673
+    },
+    "frames/lance-shot/014.png": {
+      "sha256": "dc452766595d2ad621043fe8645e7c25d87c64f7607eefc24ecd1b0e7932072c",
+      "rgba_sha256": "2cdc5f74d6147026b539778ece0a140ca3bf206b226535a23e17a193ce4fb39e",
+      "alpha_bounds": [
+        57,
+        56,
+        69,
+        73
+      ],
+      "alpha_sum": 22192
+    },
+    "frames/lance-shot/015.png": {
+      "sha256": "e6df371edab7f7e58cbcdf7f7c40c8729e7b0a0fcf436a7adfe48503d71cfb27",
+      "rgba_sha256": "4988b9b8b7dd3cf25736aeb40675510706347d8a6e65e2827930c7a95eca19b2",
+      "alpha_bounds": [
+        59,
+        55,
+        68,
+        73
+      ],
+      "alpha_sum": 21060
+    },
+    "frames/lance-shot/016.png": {
+      "sha256": "71a1daf2b7e10db213b7b37292cf95d2aff4d084f727e72928682dba65cf9567",
+      "rgba_sha256": "ee8430861d952a3808bb0871f116b1f29f56372bcd726a85bec3ff602a8aa55d",
+      "alpha_bounds": [
+        59,
+        55,
+        68,
+        74
+      ],
+      "alpha_sum": 20691
+    },
+    "frames/lance-shot/017.png": {
+      "sha256": "70d73736dd191a1627fc20ec87683f7346445d79ed80fe438d12c8f8802e1cc3",
+      "rgba_sha256": "46050b6ad95483b8c77c96f36a7c8e585776aa371fcc2eb41db199997ecaf1b2",
+      "alpha_bounds": [
+        59,
+        55,
+        68,
+        73
+      ],
+      "alpha_sum": 21027
+    },
+    "frames/lance-shot/018.png": {
+      "sha256": "f2f69b7775ff6de6c5f4ef768729f851f7cad0213ae1d3215d55f840f4feaf21",
+      "rgba_sha256": "cbae48611e54c3db128c6a5db094673e9e2c099052428bd4a1434cbf4288accb",
+      "alpha_bounds": [
+        57,
+        56,
+        70,
+        73
+      ],
+      "alpha_sum": 22016
+    },
+    "frames/lance-shot/019.png": {
+      "sha256": "300c93b9f55a87a9e74897f5fa2536dce6897e21a62f6283db22279f65b80c4f",
+      "rgba_sha256": "a3443b9af538006c0473b604b99f33aaff2f9d6eb19f3f584e090dd97bd86f8c",
+      "alpha_bounds": [
+        56,
+        56,
+        72,
+        72
+      ],
+      "alpha_sum": 23759
+    },
+    "frames/lance-shot/020.png": {
+      "sha256": "c0672253acd87e3f662c941871a8a6d62f48a5c8fadff58e1d37482d317e17fd",
+      "rgba_sha256": "f0e7209574839dc480fe55c181a2253d3960a27a73fbcc29e9d6f169668301fd",
+      "alpha_bounds": [
+        55,
+        57,
+        74,
+        71
+      ],
+      "alpha_sum": 25260
+    },
+    "frames/lance-shot/021.png": {
+      "sha256": "6204b5d45078a9087acbd59ec5d2619a4ff46136c64eb37594f1a1ab6fa92cca",
+      "rgba_sha256": "bf1bede10294b13aa43ca8674afa71c8af6ebfa665c5995f8f9eb70b195e0551",
+      "alpha_bounds": [
+        54,
+        57,
+        75,
+        70
+      ],
+      "alpha_sum": 26524
+    },
+    "frames/lance-shot/022.png": {
+      "sha256": "9f29707bc0c49c458dd6dc29375d3993a6d0161b1e70507c303861f44921d52e",
+      "rgba_sha256": "db8cd2cec5c8aedf19c9ead6f9b98e049d44caf15112b4cf780a4e516173ab02",
+      "alpha_bounds": [
+        53,
+        58,
+        76,
+        69
+      ],
+      "alpha_sum": 27642
+    },
+    "frames/lance-shot/023.png": {
+      "sha256": "d15e6dcef717d12a45054a153adc2e7fa31df0e2d62ea026b33b1ab5f6e74594",
+      "rgba_sha256": "eaf5e10d27a880020cf5625fa555481905bfee02f71089fb21434912935681da",
+      "alpha_bounds": [
+        52,
+        59,
+        77,
+        68
+      ],
+      "alpha_sum": 28473
+    },
+    "frames/lance-shot/024.png": {
+      "sha256": "f487cbe4866351cb0d7e5c7bc30aa27ed7d372ad1b3e9a516c49b8a1479bb803",
+      "rgba_sha256": "afe54c7749b8d0866f078f22356d475c6ceaa8251fc2ab007b8a39ddff968b76",
+      "alpha_bounds": [
+        52,
+        59,
+        77,
+        68
+      ],
+      "alpha_sum": 28769
+    },
+    "frames/lance-shot/025.png": {
+      "sha256": "c2d7080574b989f708a2c813340e424f7cf4f9531fb64c0979cb9a255a318378",
+      "rgba_sha256": "2d36c2559e377ed5a82792e8ebf8805e4ceb6ec3c0b897aed3781e9b1d3e4f51",
+      "alpha_bounds": [
+        52,
+        59,
+        77,
+        68
+      ],
+      "alpha_sum": 28544
+    },
+    "frames/lance-shot/026.png": {
+      "sha256": "2dc91131acf81767ed482ecc1ae2eaac2dbe02d39dc908196aa01175df835a82",
+      "rgba_sha256": "8b3fa617ed4df9ca3c562ce9efe2670ccdaa593701a9da5a268fc82dd4ae23b9",
+      "alpha_bounds": [
+        53,
+        58,
+        76,
+        69
+      ],
+      "alpha_sum": 27730
+    },
+    "frames/lance-shot/027.png": {
+      "sha256": "445f94bbc36b504e136677a08b445f5262219c0edb637c63f16a752bd7391182",
+      "rgba_sha256": "e423202482b9c41728a067ab0a54b50b30827f45fd3a33df058ebca93f57b3cb",
+      "alpha_bounds": [
+        54,
+        57,
+        75,
+        70
+      ],
+      "alpha_sum": 26572
+    },
+    "frames/lance-shot/028.png": {
+      "sha256": "bf4612218e5a3c9502589447a98fd3709be170cb494a615325da07b1804ddd1d",
+      "rgba_sha256": "1664b9a9ce14fcaeb70525b846fdec2329bf247beb2c0b229a9b09fc2f834886",
+      "alpha_bounds": [
+        55,
+        56,
+        74,
+        71
+      ],
+      "alpha_sum": 25276
+    },
+    "frames/lance-shot/029.png": {
+      "sha256": "896777b13b6ffd549c29033570efaeea41f806142153eb2c53d11fb56cbff86d",
+      "rgba_sha256": "26f4dee4951b96615991a79e842a58a077cde77dd03e29af4aff615a462065fd",
+      "alpha_bounds": [
+        56,
+        55,
+        72,
+        71
+      ],
+      "alpha_sum": 23736
+    },
+    "frames/lance-shot/030.png": {
+      "sha256": "ba4922cdcf638f951362f9eb65768054051ee2d4cd2b495affec70f3b5efac32",
+      "rgba_sha256": "df8193475a7bf1a28109b851b72cde46c83e1b8295f26f9853740293f1eff18f",
+      "alpha_bounds": [
+        58,
+        54,
+        70,
+        71
+      ],
+      "alpha_sum": 22142
+    },
+    "frames/lance-shot/031.png": {
+      "sha256": "cda93a0e19eedb40f3d83f72647303afce65fb85672f5c91b4a8b6ade8e2f6b9",
+      "rgba_sha256": "9ca921b147b2c961aa2be8a81f6da45ead00cffc41be68fe97bae98a541d87de",
+      "alpha_bounds": [
+        59,
+        53,
+        68,
+        72
+      ],
+      "alpha_sum": 20996
+    },
+    "frames/lance-trail/000.png": {
+      "sha256": "095fb691d1e2fedef7c8fa5ced1b691e29497853d4abc0869b21cf5b07c06182",
+      "rgba_sha256": "778deada30f176067397a64abc7833785f346765aa3cc2aa1f498edae983c3b1",
+      "alpha_bounds": [
+        27,
+        27,
+        36,
+        35
+      ],
+      "alpha_sum": 8377
+    },
+    "frames/lance-trail/001.png": {
+      "sha256": "e219f6e55a3202fe39df75d404d7afad290073ba7a7d4f3360aeea928c0490d6",
+      "rgba_sha256": "c992be457716d4ba56ae8a675592b1395c49e53fdfd1010fdb24920fdbaf2054",
+      "alpha_bounds": [
+        25,
+        25,
+        38,
+        37
+      ],
+      "alpha_sum": 21361
+    },
+    "frames/lance-trail/002.png": {
+      "sha256": "b61fea847a9ed1524c8ec977041b39188a6942b5bae7a4f4f4e62b73cb5f758d",
+      "rgba_sha256": "c9d0057c9bb940955dbdb5c524913293e01a8bc165036d3f846d18238266f76a",
+      "alpha_bounds": [
+        22,
+        23,
+        41,
+        38
+      ],
+      "alpha_sum": 34012
+    },
+    "frames/lance-trail/003.png": {
+      "sha256": "97ed12b255bda40dc62ac969db6a13ec26f19457ccf8fbf99da1ef94f76b00be",
+      "rgba_sha256": "8b082e0a301c8bb6cfddf132239a991a1c4dfa6be40b5fe4ef0a1a7031f2a1f3",
+      "alpha_bounds": [
+        19,
+        21,
+        44,
+        38
+      ],
+      "alpha_sum": 38263
+    },
+    "frames/lance-trail/004.png": {
+      "sha256": "af63760e2d5cd45258657bec3567625d4e03ab316aa22f750ba593b2f84d2f50",
+      "rgba_sha256": "185750e52b6f09d02ad329a76db6f8816937855145ce0e1ec6c628b8075371e8",
+      "alpha_bounds": [
+        22,
+        19,
+        41,
+        39
+      ],
+      "alpha_sum": 21669
+    },
+    "frames/lance-trail/005.png": {
+      "sha256": "8c9a6a793ac12fb1e779f5fffea12166a4a9ab0f3fcb68e20c1ea792799c1eda",
+      "rgba_sha256": "be7cec962215bb3a51c0a8ae85bc3984514bc933188a1b3eb1d538a4c4071a24",
+      "alpha_bounds": [
+        21,
+        17,
+        42,
+        39
+      ],
+      "alpha_sum": 4292
+    }
+  },
+  "gifs": {
+    "cinder-impact.gif": "f6b66fc3fa337da7cdf84fa87dc9da07eb0b128c6c9a851448506419cbd6d0eb",
+    "lance-shot.gif": "68a763d0f9b34cfbed525b8d7ffb0df91ded5d86769086b5d6a431e548a9632e",
+    "lance-trail.gif": "c8dc3592fa85c1bdbf5996365f69a07b1cca60620bafcadba0ad6d11bcd129b6",
+    "cinder-death.gif": "c99d1c076e3c4ace75645ae04c1ff42ef32fd6875f082d048f75c298be0b538f",
+    "lance-death.gif": "5edbdadfe02e2fae46d26befce2258636636df8743c30e7ed4c3d829f40c8c39",
+    "lance-flight.gif": "c2a5872e88a750051d33f5ee4c7d8a0be71d725662bd83f9924ebc43ef1e5159"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/directorate-expansion-runtime/lance/impact.png": "d0829ec2ecb0368bcc6adf669ad4e84f6303e71dc1827cb12d27f1723163ec6a"
+  },
+  "checks": {
+    "frame_count": 72,
+    "accepted_keyframes_identical": 26,
+    "no_held_frames": true,
+    "distinct_shot_facings": 32,
+    "no_ownership_mask_pixels": true,
+    "last_over_peak_alpha": {
+      "cinder-impact": 0.094,
+      "lance-trail": 0.112,
+      "cinder-death": 0.103,
+      "lance-death": 0.111
+    },
+    "full_reproduction_rgba_identical": 72
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "limitations": [
+    "GIFs are illustrative composites at 2x nearest, not engine captures",
+    "Trail spacing assumes Bullet Speed 1400 and TrailInterval 1 (proposed, not wired)",
+    "Weapon sounds remain placeholders (milestone 4, step S4)"
+  ]
+}

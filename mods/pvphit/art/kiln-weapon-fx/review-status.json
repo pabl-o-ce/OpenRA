@@ -1,0 +1,80 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 31,
+  "total": 31,
+  "error": null,
+  "outputs": [
+    "frames/cinder-impact/000.png",
+    "frames/cinder-impact/002.png",
+    "frames/cinder-impact/004.png",
+    "frames/cinder-impact/006.png",
+    "frames/cinder-impact/009.png",
+    "frames/lance-shot/000.png",
+    "frames/lance-shot/004.png",
+    "frames/lance-shot/008.png",
+    "frames/lance-shot/012.png",
+    "frames/lance-shot/016.png",
+    "frames/lance-shot/020.png",
+    "frames/lance-shot/024.png",
+    "frames/lance-shot/028.png",
+    "frames/lance-trail/000.png",
+    "frames/lance-trail/002.png",
+    "frames/lance-trail/005.png",
+    "frames/cinder-death/000.png",
+    "frames/cinder-death/003.png",
+    "frames/cinder-death/006.png",
+    "frames/cinder-death/009.png",
+    "frames/cinder-death/011.png",
+    "frames/lance-death/000.png",
+    "frames/lance-death/002.png",
+    "frames/lance-death/005.png",
+    "frames/lance-death/008.png",
+    "frames/lance-death/011.png",
+    "heroes/cinder-impact/003.png",
+    "heroes/lance-shot/028.png",
+    "heroes/lance-trail/001.png",
+    "heroes/cinder-death/003.png",
+    "heroes/lance-death/002.png"
+  ],
+  "specs": {
+    "cinder-impact": [
+      10,
+      1,
+      128,
+      60
+    ],
+    "lance-shot": [
+      1,
+      32,
+      128,
+      40
+    ],
+    "lance-trail": [
+      6,
+      1,
+      64,
+      40
+    ],
+    "cinder-death": [
+      12,
+      1,
+      128,
+      80
+    ],
+    "lance-death": [
+      12,
+      1,
+      128,
+      80
+    ]
+  },
+  "px_per_bu": 26.122448979591834,
+  "source_sha256": "a857e8d72c1a1f77ede52f9d375bb361c29e57741210b0125edd0329bdf34ed0",
+  "scripts": {
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1"
+}

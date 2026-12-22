@@ -121,7 +121,7 @@ Goal: the faction has every answer a Red Alert side has in a normal match.
 | Walls | Buildable wall segments | | | | | |
 | Anti-air vehicle | Mobile AA escort for the army | | | | | |
 | Armored transport | Carries infantry (APC role) | | | | | |
-| Cinder / Lance effects | Muzzle, impact and wreck effects (step S3) | ✓ | | | | |
+| Cinder / Lance effects | Cinder impact, Lance slug + trail, own death bursts (step S3) | ✓ | ✓ | ✓ | ✓ | ✓ | |
 
 ## Milestone 3 — Economy and tech buildings
 

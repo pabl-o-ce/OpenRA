@@ -1,6 +1,7 @@
 # Cinder and Lance weapons. Standalone (no Inherits) so FCInduction and the other Furnace
 # weapons resolve unchanged. Values: owner-accepted provisional table, 2026-12-03.
-# Sounds and Cinder's impact image are placeholders until the audio (S4) and effects (S3) passes.
+# Effect art: owner-accepted #26 (2026-12-22), sequences/kiln-weapon-fx.yaml.
+# Sounds are placeholders until the audio pass (S4).
 
 FCCinderProjector:
 	ReloadDelay: 30
@@ -20,7 +21,7 @@ FCCinderProjector:
 			Concrete: 30
 		DamageTypes: ExplosionDeath
 	Warhead@effect: CreateEffect
-		Image: fc-scout-impact
+		Image: fc-cinder-impact
 		Explosions: idle
 		ImpactSounds: pvphit|audio/impact.wav
 		ValidTargets: Ground, GroundActor
@@ -32,9 +33,11 @@ FCLanceDriver:
 	ValidTargets: Ground, GroundActor
 	Projectile: Bullet
 		Speed: 1400
-		Image: fc-tank-shot
+		Image: fc-lance-shot
 		Palette: effect
 		Shadow: false
+		TrailImage: fc-lance-trail
+		TrailInterval: 1
 	Warhead@damage: SpreadDamage
 		Spread: 64
 		Damage: 14000
@@ -51,3 +54,14 @@ FCLanceDriver:
 		Explosions: idle
 		ImpactSounds: pvphit|audio/impact.wav
 		ValidTargets: Ground, GroundActor
+
+# Death bursts: the K-6 death (sound and warheads) with the unit's own image.
+FCCinderDeath:
+	Inherits: FCTankDeath
+	Warhead@effect: CreateEffect
+		Image: fc-cinder-death
+
+FCLanceDeath:
+	Inherits: FCTankDeath
+	Warhead@effect: CreateEffect
+		Image: fc-lance-death

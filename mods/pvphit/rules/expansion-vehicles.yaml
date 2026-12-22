@@ -43,6 +43,9 @@ FC.CINDER:
 		VoiceSet: FurnaceVehicle
 	SpawnActorOnDeath:
 		Actor: fc.cinder.husk
+	FireWarheadsOnDeath:
+		Weapon: FCCinderDeath
+		EmptyWeapon: FCCinderDeath
 
 FC.LANCE:
 	Inherits: FC.TANK
@@ -86,6 +89,9 @@ FC.LANCE:
 		VoiceSet: FurnaceVehicle
 	SpawnActorOnDeath:
 		Actor: fc.lance.husk
+	FireWarheadsOnDeath:
+		Weapon: FCLanceDeath
+		EmptyWeapon: FCLanceDeath
 
 FC.CINDER.HUSK:
 	Inherits: FC.TANK.HUSK

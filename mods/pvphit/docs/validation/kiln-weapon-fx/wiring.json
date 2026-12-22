@@ -1,0 +1,74 @@
+{
+  "FCCinderProjector": {
+    "Image": [
+      "fc-cinder-impact"
+    ]
+  },
+  "FCLanceDriver": {
+    "Image": [
+      "fc-lance-shot",
+      "fc-lance-impact"
+    ],
+    "TrailImage": [
+      "fc-lance-trail"
+    ],
+    "TrailInterval": [
+      "1"
+    ]
+  },
+  "FCCinderDeath": {
+    "Image": [
+      "fc-cinder-death"
+    ]
+  },
+  "FCLanceDeath": {
+    "Image": [
+      "fc-lance-death"
+    ]
+  },
+  "FC.CINDER": [
+    "FCCinderDeath",
+    "FCCinderDeath"
+  ],
+  "FC.LANCE": [
+    "FCLanceDeath",
+    "FCLanceDeath"
+  ],
+  "FCCinderProjector values": {
+    "ReloadDelay": [
+      "30"
+    ],
+    "Range": [
+      "3c0"
+    ],
+    "Speed": [],
+    "Spread": [
+      "256"
+    ],
+    "Damage": [
+      "2400"
+    ],
+    "FireDelay": []
+  },
+  "FCLanceDriver values": {
+    "ReloadDelay": [
+      "125"
+    ],
+    "Range": [
+      "6c512"
+    ],
+    "Speed": [
+      "1400"
+    ],
+    "Spread": [
+      "64"
+    ],
+    "Damage": [
+      "14000"
+    ],
+    "FireDelay": []
+  },
+  "check_missing_sprites": 0,
+  "failures": [],
+  "passed": true
+}

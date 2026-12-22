@@ -1,0 +1,176 @@
+"""Pack the A-accepted Cinder/Lance weapon effects into runtime sheets (GitHub #26, step P).
+
+  pack                  validate, then write art/kiln-weapon-fx-runtime/*.png, export-manifest.json,
+                        sequences/kiln-weapon-fx.yaml and register that file in mod.yaml Sequences
+  pack --validate-only  validate, then decode the committed sheets and compare every cell; write nothing
+
+Validation: the frames in art/kiln-weapon-fx/animation must be byte-identical (file sha256) to the
+A-accepted animation-manifest.json, rendered from the S/A-accepted source and renderer scripts
+(provenance ledger honoured). Sheet layout: 8 columns, facing-major; engine facing order 16..31,0..15
+for the 32-facing slug (as tools/pack_weapon_visuals.py). Owner decisions 2026-12-22: scale 0.5,
+offset 0,0; ticks cinder-impact 60 ms, lance-trail 40 ms, deaths 80 ms. Weapons/rules are wired at G.
+"""
+from pathlib import Path
+import argparse
+import json
+import os
+import struct
+import subprocess
+import tempfile
+
+import provenance
+from review_emplacement import rgba, sha
+
+MOD = Path(__file__).resolve().parents[1]
+ROOT = MOD.parents[1]
+FRAMES = MOD/'art/kiln-weapon-fx/animation'
+ART = MOD/'art/kiln-weapon-fx-runtime'
+SOURCE = MOD/'art/source/effects/kiln-weapon-fx.blend'
+SEQUENCES = MOD/'sequences/kiln-weapon-fx.yaml'
+MOD_YAML = MOD/'mod.yaml'
+SEQ_ENTRY = '\tpvphit|sequences/kiln-weapon-fx.yaml'
+SEQ_AFTER = '\tpvphit|sequences/mobile-hq.yaml'
+DIRECTIONS = [*range(16, 32), *range(16)]
+# asset: (frames, facings, frame px, tick ms) - identical to the accepted tools.
+SPECS = {'cinder-impact': (10, 1, 128, 60), 'lance-shot': (1, 32, 128, 40), 'lance-trail': (6, 1, 64, 40),
+         'cinder-death': (12, 1, 128, 80), 'lance-death': (12, 1, 128, 80)}
+COLUMNS = 8
+
+
+def run(*args, **kwargs):
+    return subprocess.run(list(map(str, args)), check=True, **kwargs)
+
+
+def metadata(path, size, count):
+    raw = path.read_bytes(); offset = 8; fields = {}
+    while offset < len(raw):
+        n = struct.unpack('>I', raw[offset:offset+4])[0]
+        if raw[offset+4:offset+8] == b'tEXt':
+            key, value = raw[offset+8:offset+8+n].split(b'\0', 1)
+            fields[key.decode()] = value.decode()
+        offset += n+12
+    if fields.get('FrameSize') != f'{size},{size}' or fields.get('FrameAmount') != str(count):
+        raise ValueError('Missing engine PNG metadata: '+str(path))
+
+
+def cells_match(sheet, size, expected):
+    """montage zeroes RGB under fully transparent pixels: alpha exact, RGB exact where alpha > 0."""
+    width = int(subprocess.check_output(['magick', 'identify', '-format', '%w', str(sheet)]))
+    columns = width//size
+    if columns != COLUMNS:
+        raise ValueError(f'Unexpected sheet width: {sheet.name}')
+    whole = subprocess.check_output(['magick', str(sheet), '-depth', '8', 'RGBA:-'])
+    for i, want in enumerate(expected):
+        x0, y0 = i % columns*size, i//columns*size
+        got = b''.join(whole[((y0+y)*width+x0)*4:((y0+y)*width+x0+size)*4] for y in range(size))
+        if len(got) != len(want) or got[3::4] != want[3::4] or any(
+                got[p:p+3] != want[p:p+3] for p in range(0, len(want), 4) if want[p+3]):
+            raise ValueError(f'Packed pixels changed: {sheet.name} cell {i}')
+
+
+def validate():
+    manifest = json.loads((FRAMES/'animation-manifest.json').read_text())
+    status = json.loads((FRAMES/'frames-status.json').read_text())
+    if status.get('running') or status.get('error') or status['done'] != status['total']:
+        raise ValueError('Incomplete render')
+    if manifest['source_sha256'] != sha(SOURCE) or status['source_sha256'] != manifest['source_sha256']:
+        raise ValueError('Source differs from the A-accepted animation')
+    for name, digest in manifest['renderer_scripts'].items():
+        if not provenance.accepted(name, digest):
+            raise ValueError('Renderer changed since acceptance: '+name)
+    if {a: list(v.values()) for a, v in manifest['contract'].items()} != {a: list(v) for a, v in SPECS.items()}:
+        raise ValueError('Packer specs differ from the accepted contract')
+    paths, pixels, hashes = {}, {}, {}
+    for asset, (count, facings, size, _) in SPECS.items():
+        paths[asset] = [FRAMES/'frames'/asset/f'{i:03d}.png' for i in range(count*facings)]
+        if set(paths[asset]) != set((FRAMES/'frames'/asset).glob('*.png')):
+            raise ValueError('Incomplete frames: '+asset)
+        pixels[asset] = []
+        for p in paths[asset]:
+            rel = str(p.relative_to(FRAMES))
+            if sha(p) != manifest['frames'][rel]['sha256']:
+                raise ValueError('Frame differs from the A-accepted animation: '+rel)
+            pixels[asset].append(rgba(p, size)[0])
+            hashes[rel] = manifest['frames'][rel]['sha256']
+    return {'paths': paths, 'pixels': pixels, 'hashes': hashes, 'manifest': manifest, 'status': status}
+
+
+def sequence_text():
+    lines = ['# Generated by tools/pack_kiln_weapon_fx.py (GitHub #26). Cosmetic only; owner-accepted 2026-12-22.']
+    for asset, (count, facings, size, tick) in SPECS.items():
+        frames = DIRECTIONS if facings == 32 else list(range(count))
+        lines += ['', f'fc-{asset}:', '\tidle:', f'\t\tFilename: pvphit|art/kiln-weapon-fx-runtime/{asset}.png',
+                  '\t\tScale: 0.5', '\t\tOffset: 0,0', f'\t\tFacings: {facings}', '\t\tUseClassicFacings: false',
+                  '\t\tFrames: '+','.join(map(str, frames)), f'\t\tLength: {count}', f'\t\tTick: {tick}']
+    return '\n'.join(lines)+'\n'
+
+
+def register(validate_only):
+    text = MOD_YAML.read_text()
+    lines = text.split('\n')
+    if SEQ_ENTRY in lines:
+        return 'already registered'
+    if validate_only:
+        raise ValueError('mod.yaml does not register sequences/kiln-weapon-fx.yaml')
+    if lines.count(SEQ_AFTER) != 1:
+        raise ValueError('Cannot find the mobile-hq sequences entry in mod.yaml')
+    lines.insert(lines.index(SEQ_AFTER)+1, SEQ_ENTRY)
+    MOD_YAML.write_text('\n'.join(lines))
+    return 'registered'
+
+
+def pack(data, dotnet, validate_only):
+    if validate_only:
+        for asset, (count, facings, size, _) in SPECS.items():
+            metadata(ART/f'{asset}.png', size, count*facings)
+            cells_match(ART/f'{asset}.png', size, data['pixels'][asset])
+        if SEQUENCES.read_text() != sequence_text():
+            raise ValueError('sequences/kiln-weapon-fx.yaml differs from the generated text')
+        register(True)
+        return
+    ART.mkdir(exist_ok=True)
+    env = dict(os.environ, ENGINE_DIR=str(ROOT))
+    with tempfile.TemporaryDirectory(prefix='.pack-', dir=ART) as tmp:
+        stage = Path(tmp)
+        for asset, (count, facings, size, _) in SPECS.items():
+            out = stage/f'{asset}.png'
+            run('magick', 'montage', *data['paths'][asset], '-background', 'none', '-tile', f'{COLUMNS}x',
+                '-geometry', f'{size}x{size}+0+0', 'PNG32:'+str(out))
+            out.with_suffix('.yaml').write_text(f'FrameSize: {size},{size}\nFrameAmount: {count*facings}\n')
+            run(dotnet, ROOT/'bin/OpenRA.Utility.dll', 'pvphit', '--png-sheet-import', out, env=env, cwd=ROOT,
+                stdout=subprocess.DEVNULL)
+            out.with_suffix('.yaml').unlink(missing_ok=True)
+            metadata(out, size, count*facings)
+            cells_match(out, size, data['pixels'][asset])
+        for p in stage.iterdir():
+            os.replace(p, ART/p.name)
+    SEQUENCES.write_text(sequence_text())
+    registered = register(False)
+    manifest = {'asset': 'Cinder / Lance weapon effects', 'issue': 26, 'source': str(SOURCE.relative_to(MOD)),
+                'source_sha256': sha(SOURCE), 'renderer_scripts': data['manifest']['renderer_scripts'],
+                'animation_manifest_sha256': sha(FRAMES/'animation-manifest.json'),
+                'packer_sha256': sha(Path(__file__)), 'frames': data['hashes'],
+                'sheets': {f'{a}.png': sha(ART/f'{a}.png') for a in SPECS},
+                'sequences_sha256': sha(SEQUENCES), 'mod_yaml': registered,
+                'contract': {'scale': .5, 'offset': [0, 0], 'columns': COLUMNS, 'ordering': 'facing-major',
+                             'engine_source_facings': DIRECTIONS,
+                             'images': {f'fc-{a}': dict(zip(('frames', 'facings', 'frame_px', 'tick_ms'), v))
+                                        for a, v in SPECS.items()}}}
+    (ART/'export-manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument('mode', choices=('pack',))
+    p.add_argument('--dotnet', default=str(MOD/'.work/dotnet/dotnet'))
+    p.add_argument('--validate-only', action='store_true')
+    a = p.parse_args()
+    data = validate()
+    print(f'validated {len(data["hashes"])} frames against the A-accepted manifest', flush=True)
+    pack(data, a.dotnet, a.validate_only)
+    print('Validated committed sheets cell by cell.' if a.validate_only else
+          'packed sheets, sequences/kiln-weapon-fx.yaml and mod.yaml entry')
+
+
+if __name__ == '__main__':
+    main()
