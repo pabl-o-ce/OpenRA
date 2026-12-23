@@ -1,0 +1,63 @@
+# Flue Battery Carrier (GitHub #24). Values: owner-accepted step R table (2026-12-22), provisional
+# until playtest. Geometry measured at step A (tools/review_flue_animation.py geometry_for_step_g).
+# Light wheeled anti-air escort on the K-6 chassis traits with its own turret (RA flak-truck pattern):
+# FCFlueAA against aircraft, FCFlueAG as a weak ground fallback.
+
+FC.FLUE:
+	Inherits: FC.TANK
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Buildable:
+		BuildPaletteOrder: 45
+		Prerequisites: ~fc.vehicles
+		Description: actor-fc-flue.description
+	Valued:
+		Cost: 650
+	Tooltip:
+		Name: actor-fc-flue.name
+		GenericName: actor-fc-flue.name
+	Health:
+		HP: 16000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 96
+		TurnSpeed: 32
+		Locomotor: wheeled
+	RevealsShroud:
+		Range: 7c0
+	Turreted:
+		TurnSpeed: 40
+		Offset: -105,0,0
+	-Armament:
+	# Twin barrel tips at the fixed ~50 degree mount, fired alternately.
+	Armament@AA:
+		Weapon: FCFlueAA
+		LocalOffset: 559,90,872, 559,-90,872
+		Recoil: 85
+		RecoilRecovery: 9
+		MuzzleSequence: muzzle
+	Armament@AG:
+		Weapon: FCFlueAG
+		LocalOffset: 559,90,872, 559,-90,872
+		Recoil: 85
+		RecoilRecovery: 9
+		MuzzleSequence: muzzle
+	RenderSprites:
+		Image: fc-flue
+	Selectable:
+		Bounds: 1100,1000,0,-200
+		-DecorationBounds:
+	SpawnActorOnDeath:
+		Actor: fc.flue.husk
+	FireWarheadsOnDeath:
+		Weapon: FCFlueDeath
+		EmptyWeapon: FCFlueDeath
+
+FC.FLUE.HUSK:
+	Inherits: FC.TANK.HUSK
+	Husk:
+		Locomotor: wheeled
+	Tooltip:
+		Name: actor-fc-flue-husk
+	RenderSprites:
+		Image: fc-flue-wreck

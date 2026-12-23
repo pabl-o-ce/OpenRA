@@ -107,6 +107,7 @@ Rules:
 	pvphit|rules/fc-aircraft.yaml
 	pvphit|rules/directorate-buildings.yaml
 	pvphit|rules/fc-mobile-hq.yaml
+	pvphit|rules/fc-flue.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -247,6 +248,7 @@ Weapons:
 	pvphit|weapons/army-buildings.yaml
 	pvphit|weapons/fc-infantry.yaml
 	pvphit|weapons/fc-aircraft.yaml
+	pvphit|weapons/fc-flue.yaml
 
 Voices:
 	ra|audio/voices.yaml

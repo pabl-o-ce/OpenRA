@@ -5,3 +5,7 @@ FCFlakGun:
 	BurstDelays: 3
 	ReloadDelay: 12
 	Range: 8c0
+	# Kiln airburst (GitHub #24 step R): effect image only, values unchanged.
+	Warhead@2Eff: CreateEffect
+		Image: fc-flue-burst
+		Explosions: idle

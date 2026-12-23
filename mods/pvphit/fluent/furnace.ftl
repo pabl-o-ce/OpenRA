@@ -68,3 +68,9 @@ actor-fc-gatewatch =
     .description = Powered perimeter defense with paired ballistic guns.
         Strong vs. light vehicles. Weak vs. heavy armor and buildings.
         Cannot target aircraft. Requires power.
+actor-fc-flue =
+    .name = Flue Battery Carrier
+    .description =
+        Mobile anti-air escort.
+        Strong against aircraft; weak against ground targets.
+actor-fc-flue-husk = Flue Battery Carrier Wreck
