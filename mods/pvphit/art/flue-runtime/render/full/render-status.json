@@ -1,0 +1,208 @@
+{
+  "running": false,
+  "done": 96,
+  "total": 96,
+  "error": null,
+  "outputs": [
+    "frames/rest/00/00.png",
+    "frames/rest/01/00.png",
+    "frames/rest/02/00.png",
+    "frames/rest/03/00.png",
+    "frames/rest/04/00.png",
+    "frames/rest/05/00.png",
+    "frames/rest/06/00.png",
+    "frames/rest/07/00.png",
+    "frames/rest/08/00.png",
+    "frames/rest/09/00.png",
+    "frames/rest/10/00.png",
+    "frames/rest/11/00.png",
+    "frames/rest/12/00.png",
+    "frames/rest/13/00.png",
+    "frames/rest/14/00.png",
+    "frames/rest/15/00.png",
+    "frames/rest/16/00.png",
+    "frames/rest/17/00.png",
+    "frames/rest/18/00.png",
+    "frames/rest/19/00.png",
+    "frames/rest/20/00.png",
+    "frames/rest/21/00.png",
+    "frames/rest/22/00.png",
+    "frames/rest/23/00.png",
+    "frames/rest/24/00.png",
+    "frames/rest/25/00.png",
+    "frames/rest/26/00.png",
+    "frames/rest/27/00.png",
+    "frames/rest/28/00.png",
+    "frames/rest/29/00.png",
+    "frames/rest/30/00.png",
+    "frames/rest/31/00.png",
+    "frames/turret/00/00.png",
+    "frames/turret/01/00.png",
+    "frames/turret/02/00.png",
+    "frames/turret/03/00.png",
+    "frames/turret/04/00.png",
+    "frames/turret/05/00.png",
+    "frames/turret/06/00.png",
+    "frames/turret/07/00.png",
+    "frames/turret/08/00.png",
+    "frames/turret/09/00.png",
+    "frames/turret/10/00.png",
+    "frames/turret/11/00.png",
+    "frames/turret/12/00.png",
+    "frames/turret/13/00.png",
+    "frames/turret/14/00.png",
+    "frames/turret/15/00.png",
+    "frames/turret/16/00.png",
+    "frames/turret/17/00.png",
+    "frames/turret/18/00.png",
+    "frames/turret/19/00.png",
+    "frames/turret/20/00.png",
+    "frames/turret/21/00.png",
+    "frames/turret/22/00.png",
+    "frames/turret/23/00.png",
+    "frames/turret/24/00.png",
+    "frames/turret/25/00.png",
+    "frames/turret/26/00.png",
+    "frames/turret/27/00.png",
+    "frames/turret/28/00.png",
+    "frames/turret/29/00.png",
+    "frames/turret/30/00.png",
+    "frames/turret/31/00.png",
+    "frames/wreck/00/00.png",
+    "frames/wreck/01/00.png",
+    "frames/wreck/02/00.png",
+    "frames/wreck/03/00.png",
+    "frames/wreck/04/00.png",
+    "frames/wreck/05/00.png",
+    "frames/wreck/06/00.png",
+    "frames/wreck/07/00.png",
+    "frames/wreck/08/00.png",
+    "frames/wreck/09/00.png",
+    "frames/wreck/10/00.png",
+    "frames/wreck/11/00.png",
+    "frames/wreck/12/00.png",
+    "frames/wreck/13/00.png",
+    "frames/wreck/14/00.png",
+    "frames/wreck/15/00.png",
+    "frames/wreck/16/00.png",
+    "frames/wreck/17/00.png",
+    "frames/wreck/18/00.png",
+    "frames/wreck/19/00.png",
+    "frames/wreck/20/00.png",
+    "frames/wreck/21/00.png",
+    "frames/wreck/22/00.png",
+    "frames/wreck/23/00.png",
+    "frames/wreck/24/00.png",
+    "frames/wreck/25/00.png",
+    "frames/wreck/26/00.png",
+    "frames/wreck/27/00.png",
+    "frames/wreck/28/00.png",
+    "frames/wreck/29/00.png",
+    "frames/wreck/30/00.png",
+    "frames/wreck/31/00.png"
+  ],
+  "samples": false,
+  "source_sha256": "1c5eed5a0c7dff36ac081f1452230897b0ef08047cefa2e56ab83275b7170437",
+  "static_source_sha256": "55f184bdaadacff1e2ab2690ddeffb0325e44ce1629f3e8ec8fac4c20478a357",
+  "scripts": {
+    "flue_animation.py": "1dcbdea2684e515561e1531f3a2cbdf230e6770b83e307fc2011b22f8433f259",
+    "flue_visuals.py": "a32c41533bed6e729fb5030763bb61d419ced8cdf3f4828352e76e0bcaf2446a",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "frame_size": 128,
+  "ticks_ms": {
+    "move": 40
+  },
+  "layers": {
+    "rest": [
+      0
+    ],
+    "turret": [
+      0
+    ],
+    "wreck": [
+      0
+    ]
+  },
+  "facings": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "geometry": {
+    "turret_pivot_bu": [
+      0.0,
+      0.22,
+      0.9
+    ],
+    "turreted_offset_wdist": [
+      -105,
+      0,
+      0
+    ],
+    "muzzles": {
+      "left": {
+        "bu": [
+          -0.19,
+          -0.9563,
+          2.2129
+        ],
+        "local_offset_wdist": [
+          559,
+          90,
+          872
+        ]
+      },
+      "right": {
+        "bu": [
+          0.19,
+          -0.9563,
+          2.2129
+        ],
+        "local_offset_wdist": [
+          559,
+          -90,
+          872
+        ]
+      }
+    },
+    "conversion": {
+      "ground_wdist_per_bu": 475.02,
+      "ground_balance": 0.8536,
+      "height_wdist_per_bu": 394.06,
+      "note": "proposal; height uses the 45-degree render projection, tuned in the lab at G"
+    }
+  }
+}
