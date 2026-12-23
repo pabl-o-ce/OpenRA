@@ -1,0 +1,8 @@
+{
+  "baseline": "../.work/flue-death-baseline-20261222/baseline.json",
+  "baseline_sha256": "05c2b0dea203c98f619aa17bcb31e8154f59d49970a3529429b1b865ff58e9e6",
+  "baseline_commit": "b5bf480084fd3988ba8fcbc01f93840f05ed43ab",
+  "preexisting_files_checked": 12121,
+  "changed": [],
+  "runtime_changed": false
+}

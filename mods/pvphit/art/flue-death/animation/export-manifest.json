@@ -1,0 +1,186 @@
+{
+  "asset": "Kiln death burst fc-flue-death",
+  "version": 1,
+  "issue": 24,
+  "status": "offline animation review only (gate A)",
+  "source": "art/source/effects/flue-death.blend",
+  "source_sha256": "c2f6297a67d2ab943d7497d2b872969282377e8176428a642467d09e1d127ee9",
+  "renderer_scripts": {
+    "flue_death_visuals.py": "657e63db2c249c0fa26a470d649f040cf4a406c2d9782b297065b40268381ed1",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_flue_death_animation.py": "245c01f159be3a2ad4cc59616f18409f650d45925f75704150cfc3545475f0e6",
+    "review_flue_death.py": "5e1d2ad51cc59306e031b8ca0a7f2d0f415b99ac5ebc25e6d7c8cefa95ed6b14",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_kiln_weapon_fx_animation.py": "23d127a639d840294024302a79f11125775900719da62caffbebd4b0a8c5ce2e",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "frames": 12,
+    "frame_px": 128,
+    "tick_ms": 80,
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "used_by": [
+      "FCFlueDeath"
+    ],
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/flue-death/000.png": {
+      "sha256": "d3a68ce2bc44b881595c89fc31233ddec650db9abb3d5ddac1cf43fdbb280259",
+      "rgba_sha256": "b74a073d17b6352fe649633c7c66eb3a357372fc18fc2430b7b74f68c34b60bb",
+      "alpha_bounds": [
+        48,
+        42,
+        79,
+        73
+      ],
+      "alpha_sum": 169340
+    },
+    "frames/flue-death/001.png": {
+      "sha256": "72930c8beb1111368bd32a11ba209022ee410281ef530d31b91086476c2b7542",
+      "rgba_sha256": "163a9bdda94df7c37da3ffdaea2572502617566058ba7e36a9eb38c8000562db",
+      "alpha_bounds": [
+        46,
+        46,
+        81,
+        76
+      ],
+      "alpha_sum": 170923
+    },
+    "frames/flue-death/002.png": {
+      "sha256": "57cef4c836e03a4c3f9b778e4e9aad35a6db9ae92a592c3e90456dd63691450c",
+      "rgba_sha256": "550820974bdb9c6b8262ae07fcf319e63870d449cef566620c01b99eea2e95bb",
+      "alpha_bounds": [
+        42,
+        46,
+        85,
+        79
+      ],
+      "alpha_sum": 240139
+    },
+    "frames/flue-death/003.png": {
+      "sha256": "f78714f1726151f9594602d776ca7cfe434fb2390798166dbad82339ec481377",
+      "rgba_sha256": "6dff1e20f646bbefa2bd7119858f9835db471486ae4bebcfe6b0792e17b47c04",
+      "alpha_bounds": [
+        42,
+        39,
+        86,
+        79
+      ],
+      "alpha_sum": 259997
+    },
+    "frames/flue-death/004.png": {
+      "sha256": "f47bf7cde709961fd01c4d5ff283624594663f96832af0b0de98585cdb9ccaf6",
+      "rgba_sha256": "40b997c4d5046fd6ae8e5fd2c51b9b94024c3f4dff11436e4af1705bffda9b3f",
+      "alpha_bounds": [
+        42,
+        35,
+        90,
+        79
+      ],
+      "alpha_sum": 274558
+    },
+    "frames/flue-death/005.png": {
+      "sha256": "f4df33154979f66561e4fc4024ba843c21704165e4f8e8710dac5b86ac409b88",
+      "rgba_sha256": "76f5280b5028d66abb83c63b6bb8664fd00d69670e406276c543ea491e443864",
+      "alpha_bounds": [
+        42,
+        32,
+        85,
+        79
+      ],
+      "alpha_sum": 280023
+    },
+    "frames/flue-death/006.png": {
+      "sha256": "067ace9cce3973be1a9b31f39927dc59ba23a4119f7f8ab54bc058d5557dad50",
+      "rgba_sha256": "ed4e9772d44f2b94e6eafada8aa37d17b0ba987535174dad8ff1d44f981fffa1",
+      "alpha_bounds": [
+        38,
+        29,
+        90,
+        79
+      ],
+      "alpha_sum": 327040
+    },
+    "frames/flue-death/007.png": {
+      "sha256": "622ed60de1cc9dc801e0ac49393e0984a1c3407d45314032a1bf80b466e12c8c",
+      "rgba_sha256": "756e281d8e8e3bcd1edec30ac32d2a6b0923ef54213a2f11a254995de6039076",
+      "alpha_bounds": [
+        34,
+        29,
+        95,
+        79
+      ],
+      "alpha_sum": 391210
+    },
+    "frames/flue-death/008.png": {
+      "sha256": "65676876b6c8e40dc8f723a1326355c5abe1ea4a5a1e6d0af5e9b95f882b6296",
+      "rgba_sha256": "8515d479748c30c3709c436a44cd7f0906c0f44b2458df1b8c15279d3bcfc72f",
+      "alpha_bounds": [
+        41,
+        25,
+        86,
+        79
+      ],
+      "alpha_sum": 460161
+    },
+    "frames/flue-death/009.png": {
+      "sha256": "ae1dd4de7973a876825425d5bc00e6cd692c0f492eb08c987332b283ea8345b3",
+      "rgba_sha256": "bdcd6d8b94f64ed53d77a9944331d51f4b4e13d3ed96b20f7707fb8de7259393",
+      "alpha_bounds": [
+        39,
+        20,
+        89,
+        79
+      ],
+      "alpha_sum": 477841
+    },
+    "frames/flue-death/010.png": {
+      "sha256": "ff8ee05cc0b907f0d8d4c025c1667574cd76e02d503224acd6c3587a21247198",
+      "rgba_sha256": "bbd5a7a5518e0cf7fc1e0474a09051de0bfbed0f1f6c6ec891799c7085949486",
+      "alpha_bounds": [
+        38,
+        16,
+        90,
+        79
+      ],
+      "alpha_sum": 329378
+    },
+    "frames/flue-death/011.png": {
+      "sha256": "4b976c157f900509a57cdc6f1970a6d96c06f15dd4fc5124ff7c26af49214eda",
+      "rgba_sha256": "8f63557e1313a00ee56a8a1d7ae5e8b4f9fac1637a6ded2c6615fdcb64e6fd92",
+      "alpha_bounds": [
+        38,
+        15,
+        90,
+        78
+      ],
+      "alpha_sum": 45916
+    }
+  },
+  "gifs": {
+    "flue-death.gif": "6632e199c12d9fc5e977bdd8f5f498e455694e3e3df5f95a7081a049a6601422",
+    "flue-death-4x.gif": "19ff9dcd425ab4110913741f601c806192db9a7debc2c2ac44598a353121956d"
+  },
+  "checks": {
+    "s_key_frames_identical": 6,
+    "no_held_frames": true,
+    "fades": {
+      "flue-death": 0.096
+    },
+    "no_ownership_mask_pixels": true,
+    "reproduction_rgba_identical": true
+  },
+  "runtime_changed": false,
+  "in_game_verified": false
+}

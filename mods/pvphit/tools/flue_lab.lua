@@ -112,6 +112,7 @@ local function drive(flue, nextStep)
         Camera.Position = flue.CenterPosition
         local husks = count("fc.flue.husk")
         flue.Kill()
+        Trigger.AfterDelay(6, function() capture("flue-death-burst") end)
         later(1, function()
             check(count("fc.flue.husk") == husks + 1, "fc.flue death leaves fc.flue.husk")
             capture("flue-wreck")

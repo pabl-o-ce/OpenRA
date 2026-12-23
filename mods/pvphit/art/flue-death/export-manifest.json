@@ -1,0 +1,146 @@
+{
+  "asset": "Kiln death burst fc-flue-death",
+  "version": 1,
+  "issue": 24,
+  "status": "offline static artwork review only (gate S)",
+  "source": "art/source/effects/flue-death.blend",
+  "source_sha256": "c2f6297a67d2ab943d7497d2b872969282377e8176428a642467d09e1d127ee9",
+  "renderer_scripts": {
+    "flue_death_visuals.py": "657e63db2c249c0fa26a470d649f040cf4a406c2d9782b297065b40268381ed1",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_flue_death.py": "5e1d2ad51cc59306e031b8ca0a7f2d0f415b99ac5ebc25e6d7c8cefa95ed6b14",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "specs": {
+      "flue-death": {
+        "frames": 12,
+        "facings": 1,
+        "frame_px": 128,
+        "tick_ms": 80
+      }
+    },
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "px_per_bu": 26.122448979591834,
+    "used_by": [
+      "FCFlueDeath"
+    ],
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/flue-death/000.png": {
+      "sha256": "da029ccba517420073618038f7ff30f48cee1aadb07e7c8c34d2b0206e3ba8e2",
+      "rgba_sha256": "b74a073d17b6352fe649633c7c66eb3a357372fc18fc2430b7b74f68c34b60bb",
+      "alpha_bounds": [
+        48,
+        42,
+        79,
+        73
+      ],
+      "alpha_sum": 169340
+    },
+    "frames/flue-death/002.png": {
+      "sha256": "b69226529722aa6731fbae3dcae087fe773c2fa25d34efb1070839f77d056b50",
+      "rgba_sha256": "550820974bdb9c6b8262ae07fcf319e63870d449cef566620c01b99eea2e95bb",
+      "alpha_bounds": [
+        42,
+        46,
+        85,
+        79
+      ],
+      "alpha_sum": 240139
+    },
+    "frames/flue-death/004.png": {
+      "sha256": "90f588f9f3e3d0fb93297f2fb3ffb5e1e2413dcb5d97f4b5c694de36e14a1c25",
+      "rgba_sha256": "40b997c4d5046fd6ae8e5fd2c51b9b94024c3f4dff11436e4af1705bffda9b3f",
+      "alpha_bounds": [
+        42,
+        35,
+        90,
+        79
+      ],
+      "alpha_sum": 274558
+    },
+    "frames/flue-death/006.png": {
+      "sha256": "a37a4cb943253ec149e3af215d4094ef13ef7e45f4bb82ee14d818def48eaab2",
+      "rgba_sha256": "ed4e9772d44f2b94e6eafada8aa37d17b0ba987535174dad8ff1d44f981fffa1",
+      "alpha_bounds": [
+        38,
+        29,
+        90,
+        79
+      ],
+      "alpha_sum": 327040
+    },
+    "frames/flue-death/008.png": {
+      "sha256": "086481ce0da0f18d27958b07f4bb052cbf3cecaca0a852d1c3f54fc54379687e",
+      "rgba_sha256": "8515d479748c30c3709c436a44cd7f0906c0f44b2458df1b8c15279d3bcfc72f",
+      "alpha_bounds": [
+        41,
+        25,
+        86,
+        79
+      ],
+      "alpha_sum": 460161
+    },
+    "frames/flue-death/011.png": {
+      "sha256": "5d2776bdbde03e2f46614d8ace02845fcfdeb0926c08c40507bb73b8772134ac",
+      "rgba_sha256": "8f63557e1313a00ee56a8a1d7ae5e8b4f9fac1637a6ded2c6615fdcb64e6fd92",
+      "alpha_bounds": [
+        38,
+        15,
+        90,
+        78
+      ],
+      "alpha_sum": 45916
+    },
+    "heroes/flue-death/004.png": {
+      "sha256": "36c8102f9a31c986dd263ad348ac0447d6d1461c192ac8a07b0bd5aac2e81532",
+      "rgba_sha256": "3f4ad9d56f756ffeb9c174ef758ea74244bd653cb5718de5cada929c7509b33b",
+      "alpha_bounds": [
+        171,
+        142,
+        359,
+        314
+      ],
+      "alpha_sum": 4394116
+    }
+  },
+  "boards": {
+    "design-review.png": "80da8db45223b141225fc0b2be73208745f97431cd775a80952846954e10d52f",
+    "in-context.png": "5df8099126d233ac9b4e0238bf609cff660e2b49274f525ed78620e8e1681cc6",
+    "borrowed-vs-new.png": "a682321b2137802abdb8e2bfd836868bfa2db6efb9daa9cf73beb6ff1fdfae95"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/flue/frames/04.png": "5aee11593ea4e6080b0f9c10f47da55ade97e3a322bb5e46e5297866932f8728",
+    "art/motion-effects/scout-death.png": "338ba0f2c2a42607b8a1de4582eabf4ae23f9bccb55605c8eb56d3f8abf87728"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "no_ownership_mask_pixels": true,
+    "last_over_peak_alpha": 0.1,
+    "saved_source_rgba_matches": [
+      "frames/flue-death/002.png",
+      "frames/flue-death/006.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "limitations": [
+    "Key frames only; full frame set, GIF and timing are gate A",
+    "Boards are illustrative composites, not engine captures",
+    "Sound unchanged (FCVehicleDeath); runtime wiring is step G"
+  ]
+}

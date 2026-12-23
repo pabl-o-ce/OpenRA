@@ -34,9 +34,9 @@ FCFlueAG:
 		Explosions: idle
 		ValidTargets: Ground, GroundActor, WaterActor, Trees
 
-# Same sound and warheads as FCVehicleDeath (step R). The image is the Relay Scout's death burst as a
-# placeholder (owner decision 2026-12-22) until the Flue's own fc-flue-death is made.
+# Same sound and warheads as FCVehicleDeath (step R), with the Flue's own "ammo cook-off" burst
+# (owner-accepted 2026-12-22; tools/flue_death_visuals.py, pack_flue_death.py).
 FCFlueDeath:
 	Inherits: FCVehicleDeath
 	Warhead@effect: CreateEffect
-		Image: fc-scout-death
+		Image: fc-flue-death

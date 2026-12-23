@@ -36,7 +36,7 @@ EXPECTED = {
     ('--resolved-weapons', 'FCFlueAG'): [
         'ReloadDelay: 14', 'Range: 5c0', '\tBlockable: true', '\tDamage: 1600', '\t\tNone: 50', '\t\tWood: 10',
         '\t\tLight: 60', '\t\tHeavy: 10', '\t\tConcrete: 10', '\tImage: fc-flue-burst'],
-    ('--resolved-weapons', 'FCFlueDeath'): ['\tImage: fc-scout-death'],
+    ('--resolved-weapons', 'FCFlueDeath'): ['\tImage: fc-flue-death'],
     ('--resolved-weapons', 'FCFlakGun'): [
         'Burst: 2', 'BurstDelays: 3', 'ReloadDelay: 12', 'Range: 8c0', '\tDamage: 900', '\tImage: fc-flue-burst'],
 }

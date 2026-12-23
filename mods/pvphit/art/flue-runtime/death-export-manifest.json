@@ -1,0 +1,49 @@
+{
+  "asset": "Kiln death burst fc-flue-death",
+  "issue": 24,
+  "source": "art/source/effects/flue-death.blend",
+  "source_sha256": "c2f6297a67d2ab943d7497d2b872969282377e8176428a642467d09e1d127ee9",
+  "renderer_scripts": {
+    "flue_death_visuals.py": "657e63db2c249c0fa26a470d649f040cf4a406c2d9782b297065b40268381ed1",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "animation_manifest_sha256": "4ca397a811c7852c4270c2257609a617748d68531d0fa63af46cc215574f090f",
+  "packer_sha256": "a2b1a850907a4447c18180803074680a33eabf701cca59adff5ceb562b740f01",
+  "frames": {
+    "frames/flue-death/000.png": "d3a68ce2bc44b881595c89fc31233ddec650db9abb3d5ddac1cf43fdbb280259",
+    "frames/flue-death/001.png": "72930c8beb1111368bd32a11ba209022ee410281ef530d31b91086476c2b7542",
+    "frames/flue-death/002.png": "57cef4c836e03a4c3f9b778e4e9aad35a6db9ae92a592c3e90456dd63691450c",
+    "frames/flue-death/003.png": "f78714f1726151f9594602d776ca7cfe434fb2390798166dbad82339ec481377",
+    "frames/flue-death/004.png": "f47bf7cde709961fd01c4d5ff283624594663f96832af0b0de98585cdb9ccaf6",
+    "frames/flue-death/005.png": "f4df33154979f66561e4fc4024ba843c21704165e4f8e8710dac5b86ac409b88",
+    "frames/flue-death/006.png": "067ace9cce3973be1a9b31f39927dc59ba23a4119f7f8ab54bc058d5557dad50",
+    "frames/flue-death/007.png": "622ed60de1cc9dc801e0ac49393e0984a1c3407d45314032a1bf80b466e12c8c",
+    "frames/flue-death/008.png": "65676876b6c8e40dc8f723a1326355c5abe1ea4a5a1e6d0af5e9b95f882b6296",
+    "frames/flue-death/009.png": "ae1dd4de7973a876825425d5bc00e6cd692c0f492eb08c987332b283ea8345b3",
+    "frames/flue-death/010.png": "ff8ee05cc0b907f0d8d4c025c1667574cd76e02d503224acd6c3587a21247198",
+    "frames/flue-death/011.png": "4b976c157f900509a57cdc6f1970a6d96c06f15dd4fc5124ff7c26af49214eda"
+  },
+  "sheets": {
+    "death.png": "948f67a8a9fa7d0a5feecd4bef57b90fab92bc83c1973dd78d840b2990990dbd"
+  },
+  "sequences_sha256": "ecc2001466100fb932429a3352dbfcc4b530391ecd2b9c6ee71fbce2249b50d0",
+  "mod_yaml": "registered",
+  "contract": {
+    "image": "fc-flue-death",
+    "frames": 12,
+    "frame_px": 128,
+    "tick_ms": 80,
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "facings": 1,
+    "columns": 8,
+    "used_by": [
+      "FCFlueDeath"
+    ]
+  }
+}

@@ -139,6 +139,7 @@ Sequences:
 	pvphit|sequences/mobile-hq.yaml
 	pvphit|sequences/kiln-weapon-fx.yaml
 	pvphit|sequences/flue.yaml
+	pvphit|sequences/flue-death.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
