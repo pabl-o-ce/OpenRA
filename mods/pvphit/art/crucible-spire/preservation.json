@@ -1,0 +1,10 @@
+{
+  "baseline": "../.work/spire-baseline-2026-12-24/baseline.json",
+  "baseline_sha256": "c9d804f410a48f1a81568d4f6dd67afe42f7d97596e3da51d2ff955d61a0bbb2",
+  "baseline_excluded_prefixes": [],
+  "preexisting_files_checked": 12159,
+  "changed_intentional": [
+    "docs/game-asset-roadmap.md"
+  ],
+  "runtime_changed": false
+}
