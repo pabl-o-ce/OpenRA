@@ -16,7 +16,7 @@ import check_aircraft_lab as lab
 from check_aircraft_gameplay import utility_checks
 
 MOD = lab.MOD
-UNITS = ['fc.trooper', 'fc.breacher', 'fc.scout', 'fc.tank', 'fc.cinder', 'fc.lance', 'fc.siege',
+UNITS = ['fc.trooper', 'fc.breacher', 'fc.scout', 'fc.tank', 'fc.cinder', 'fc.lance', 'fc.siege', 'fc.flue',
          'fc.skimmer', 'fc.anvil', 'fc.barge']
 AIR = {'fc.skimmer', 'fc.anvil', 'fc.barge'}
 SHORT = {u: u.split('.')[1].capitalize() for u in UNITS}
@@ -97,13 +97,13 @@ def report(work, notes, budget, timeout):
         f = n.split('|')
         if f[0] == 'DUEL':
             a, b = f[1], f[2]
-            na, nb, va, vb, la, lb, ticks, winner, timed = f[3:4] + f[4:5] + f[5:6] + f[6:7] + f[7:8] + f[8:9] + \
-                f[9:10] + f[10:11] + f[11:12]
+            na, nb, va, vb, la, lb, ticks, winner, timed, foreign = f[3:13]
             duels.append(dict(a=a, b=b, na=int(na), nb=int(nb), value_a=int(va), value_b=int(vb), lost_a=int(la),
-                              lost_b=int(lb), seconds=round(int(ticks)/25, 1), winner=winner, timeout=timed == '1'))
+                              lost_b=int(lb), seconds=round(int(ticks)/25, 1), winner=winner, timeout=timed == '1',
+                              foreign_hits=int(foreign)))
         elif f[0] == 'BUILDING':
             buildings.append(dict(unit=f[1], n=int(f[3]), value=int(f[4]), killed=f[5] == '1', hp_left=int(f[6]),
-                                  seconds=round(int(f[7])/25, 1)))
+                                  seconds=round(int(f[7])/25, 1), foreign_hits=int(f[8])))
     (work/'results.json').write_text(json.dumps({'budget': budget, 'timeout_s': timeout, 'duels': duels,
                                                  'buildings': buildings}, indent=2)+'\n')
 
@@ -114,12 +114,13 @@ def report(work, notes, budget, timeout):
                 mine, theirs = d['lost_'+me], d['lost_'+them]
                 ratio = '∞' if mine == 0 and theirs else ('0' if theirs == 0 else f'{theirs/mine:.1f}' if mine else '–')
                 tag = 'W' if d['winner'] == row else 'L' if d['winner'] == col else 'D'
-                return f'{tag} {ratio}x {d["seconds"]:.0f}s' + (' ⏱' if d['timeout'] else '')
+                return f'{tag} {ratio}x {d["seconds"]:.0f}s' + (' ⏱' if d['timeout'] else '') + \
+                    (' ⚠' if d['foreign_hits'] else '')
         return '—'
     lines = [f'# Kiln duel table — budget ~{budget} credits a side, timeout {timeout} game s\n',
              'Cell = result for the **row** unit: W/L/D, then value-trade ratio (enemy value destroyed ÷ own value '
              'lost; >1 is a good trade), then fight length. ⏱ = hit the timeout. Siege rows are braced Sieges '
-             'defending their spot.\n',
+             'defending their spot. ⚠ = a unit from another fight dealt damage (cell not trustworthy).\n',
              '| row vs col | ' + ' | '.join(SHORT[u] for u in UNITS) + ' |',
              '|---|' + '---|'*len(UNITS)]
     for r in UNITS:
@@ -129,7 +130,8 @@ def report(work, notes, budget, timeout):
               '## vs a lone Vehicle Factory', '', '| unit | count | value | result | seconds |', '|---|---|---|---|---|']
     for b in buildings:
         lines.append(f'| {SHORT[b["unit"]]} | {b["n"]} | {b["value"]} | '
-                     f'{"destroyed" if b["killed"] else "survived, HP " + str(b["hp_left"])} | {b["seconds"]} |')
+                     f'{"destroyed" if b["killed"] else "survived, HP " + str(b["hp_left"])} | {b["seconds"]} |'
+                     + (' ⚠' if b['foreign_hits'] else ''))
     lines += ['', '## Overall trade score (mean log2 trade ratio across all duels; >0 = wins trades)', '']
     import math
     score = {}

@@ -28,6 +28,25 @@ local function spawn(unit, owner, cell, facing, n)
     return out
 end
 
+-- Count damage to `victims` dealt by anyone outside `own` (another fight's unit that wandered in).
+local function watch(victims, own)
+    local foreign = { hits = 0 }
+    for _, v in ipairs(victims) do
+        Trigger.OnDamaged(v, function(_, attacker, amount)
+            if amount <= 0 then return end
+            for _, a in ipairs(own) do if a == attacker then return end end
+            -- A shot-down aircraft's falling husk belongs to the fight that downed it.
+            if attacker and string.sub(attacker.Type, -5) == ".husk" then return end
+            foreign.hits = foreign.hits + 1
+            if foreign.hits <= 2 then
+                print("AIRLAB NOTE: FOREIGN|" .. v.Type .. "|" .. (attacker and attacker.Type or "nil") .. "|"
+                    .. (attacker and attacker.Owner.Name or "-") .. "|" .. amount .. "|" .. tostring(attacker and attacker.IsDead))
+            end
+        end)
+    end
+    return foreign
+end
+
 local function alive(group)
     local n = 0
     for _, a in ipairs(group) do if not a.IsDead then n = n + 1 end end
@@ -51,11 +70,20 @@ local function centroid(group, fallback)
     return CPos.New(math.floor(x / n + 0.5), math.floor(y / n + 0.5))
 end
 
+-- Remove a fight's own units wherever they are: units that chased out of the arena box (e.g. a Flue
+-- following aircraft) would otherwise survive clearArena and shoot into a later fight in that slot.
+-- Destroy() only queues RemoveSelf after the current activity, so busy units need Stop() first.
+local function clearGroups(...)
+    for _, group in ipairs({ ... }) do
+        for _, a in ipairs(group) do if not a.IsDead then a.Stop(); a.Destroy() end end
+    end
+end
+
 local function clearArena(origin)
     local tl = Map.CenterOfCell(CPos.New(origin.X - 12, origin.Y - 12))
     local br = Map.CenterOfCell(CPos.New(origin.X + GAP + 12, origin.Y + 12))
     for _, a in ipairs(Map.ActorsInBox(tl, br)) do
-        if (a.Owner == p or a.Owner == blue) and not a.IsDead then a.Destroy() end
+        if (a.Owner == p or a.Owner == blue) and not a.IsDead then a.Stop(); a.Destroy() end
     end
 end
 
@@ -77,15 +105,20 @@ local function fight(slot, A, B, done)
     local na, nb = count(A), count(B)
     local ga = spawn(A, p, aStart, Angle.East, na)
     local gb = spawn(B, blue, bStart, Angle.West, nb)
+    local both = {}
+    for _, a in ipairs(ga) do both[#both + 1] = a end
+    for _, a in ipairs(gb) do both[#both + 1] = a end
+    local foreign = watch(both, both)
     local start = DateTime.GameTime
     local function tick()
         local la, lb = alive(ga), alive(gb)
         local elapsed = DateTime.GameTime - start
         if la == 0 or lb == 0 or elapsed >= DateTime.Seconds(TIMEOUT) then
             local winner = (la > 0 and lb == 0) and A.id or (lb > 0 and la == 0) and B.id or "draw"
-            print(string.format("AIRLAB NOTE: DUEL|%s|%s|%d|%d|%d|%d|%d|%d|%d|%s|%d", A.id, B.id, na, nb,
+            print(string.format("AIRLAB NOTE: DUEL|%s|%s|%d|%d|%d|%d|%d|%d|%d|%s|%d|%d", A.id, B.id, na, nb,
                 na * A.cost, nb * B.cost, lost(ga, A.cost), lost(gb, B.cost), elapsed, winner,
-                (elapsed >= DateTime.Seconds(TIMEOUT)) and 1 or 0))
+                (elapsed >= DateTime.Seconds(TIMEOUT)) and 1 or 0, foreign.hits))
+            clearGroups(ga, gb)
             clearArena(o)
             Trigger.AfterDelay(DateTime.Seconds(2), done)
             return
@@ -102,6 +135,7 @@ local function siegeBuilding(slot, A, done)
     local startCell = A.siege and CPos.New(o.X + GAP - 8, o.Y) or o
     local n = count(A)
     local g = spawn(A, p, startCell, Angle.East, n)
+    local foreign = watch(g, {})  -- the factory has no weapon: any damage to the attackers is foreign
     local start = DateTime.GameTime
     local function order()
         for _, a in ipairs(g) do
@@ -112,8 +146,9 @@ local function siegeBuilding(slot, A, done)
         local elapsed = DateTime.GameTime - start
         if target.IsDead or alive(g) == 0 or elapsed >= DateTime.Seconds(TIMEOUT) then
             local hp = target.IsDead and 0 or target.Health
-            print(string.format("AIRLAB NOTE: BUILDING|%s|fc.factory|%d|%d|%d|%d|%d", A.id, n, n * A.cost,
-                target.IsDead and 1 or 0, hp, elapsed))
+            print(string.format("AIRLAB NOTE: BUILDING|%s|fc.factory|%d|%d|%d|%d|%d|%d", A.id, n, n * A.cost,
+                target.IsDead and 1 or 0, hp, elapsed, foreign.hits))
+            clearGroups(g)
             clearArena(o)
             Trigger.AfterDelay(DateTime.Seconds(2), done)
             return
@@ -128,26 +163,45 @@ WorldLoaded = function()
     p = Player.GetPlayer("Tester")
     blue = Player.GetPlayer("Blue")
     Camera.Position = Map.CenterOfCell(CPos.New(40, 50))
+    -- Aircraft drift out of their arena and attack whatever they meet, and anti-air units shoot them down,
+    -- so a job with aircraft runs alone. Jobs wait until they can start; foreign damage is still counted.
     local jobs = {}
+    local function add(run, ...)
+        local air = false
+        for _, u in ipairs({ ... }) do air = air or u.air end
+        jobs[#jobs + 1] = { run = run, air = air }
+    end
     for i = 1, #UNITS do
         for j = i + 1, #UNITS do
             if not (UNITS[i].siege and UNITS[j].siege) then
-                jobs[#jobs + 1] = function(slot, done) fight(slot, UNITS[i], UNITS[j], done) end
+                add(function(slot, done) fight(slot, UNITS[i], UNITS[j], done) end, UNITS[i], UNITS[j])
             end
         end
     end
     for i = 1, #UNITS do
-        jobs[#jobs + 1] = function(slot, done) siegeBuilding(slot, UNITS[i], done) end
+        add(function(slot, done) siegeBuilding(slot, UNITS[i], done) end, UNITS[i])
     end
     print("AIRLAB NOTE: JOBS|" .. #jobs)
-    local nextJob, running = 1, 0
+    local running, airRunning, left = 0, 0, #jobs
     local function pump(slot)
-        if nextJob > #jobs then
+        if left == 0 then
             if running == 0 then print("AIRLAB PASSED: suite complete") end
             return
         end
-        local job = jobs[nextJob]; nextJob = nextJob + 1; running = running + 1
-        job(slot, function() running = running - 1; pump(slot) end)
+        local pick
+        for _, job in ipairs(jobs) do
+            if not job.started and not (job.air and running > 0) and airRunning == 0 then
+                pick = job; break
+            end
+        end
+        if not pick then Trigger.AfterDelay(25, function() pump(slot) end); return end
+        pick.started = true; left = left - 1; running = running + 1
+        if pick.air then airRunning = airRunning + 1 end
+        pick.run(slot, function()
+            running = running - 1
+            if pick.air then airRunning = airRunning - 1 end
+            pump(slot)
+        end)
     end
     for s = 1, SLOTS do pump(s) end
 end

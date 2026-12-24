@@ -25,6 +25,7 @@ ENEMY_BASE = [  # (actor, x, y) top-left cells; footprints checked by hand to no
 ENEMY_ARMY = [
     ('fc.tank', 74, 45), ('fc.tank', 74, 48), ('fc.tank', 74, 51),
     ('fc.lance', 76, 47), ('fc.lance', 76, 55),
+    ('fc.flue', 76, 43), ('fc.flue', 76, 51),
     ('fc.cinder', 73, 54), ('fc.cinder', 73, 42),
     ('fc.siege', 79, 39), ('fc.siege', 79, 61),
     ('fc.trooper', 72, 46), ('fc.trooper', 72, 47), ('fc.trooper', 72, 48), ('fc.trooper', 72, 49),
@@ -36,9 +37,9 @@ ENEMY_ARMY = [
 LUA = '''-- Kiln Sandbox waves. Lobby option "waves": off / light / heavy.
 local WAVES = {
     { "fc.trooper", "fc.trooper", "fc.trooper", "fc.trooper", "fc.scout", "fc.scout" },
-    { "fc.tank", "fc.tank", "fc.trooper", "fc.trooper", "fc.trooper" },
+    { "fc.tank", "fc.tank", "fc.flue", "fc.trooper", "fc.trooper", "fc.trooper" },
     { "fc.cinder", "fc.cinder", "fc.breacher", "fc.breacher", "fc.breacher" },
-    { "fc.lance", "fc.lance", "fc.tank", "fc.scout" },
+    { "fc.lance", "fc.lance", "fc.tank", "fc.flue", "fc.scout" },
     { "fc.skimmer", "fc.skimmer", "fc.anvil" },
 }
 local ENTRY = { CPos.New(94, 44), CPos.New(94, 48), CPos.New(94, 52) }
