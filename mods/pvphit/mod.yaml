@@ -140,6 +140,7 @@ Sequences:
 	pvphit|sequences/kiln-weapon-fx.yaml
 	pvphit|sequences/flue.yaml
 	pvphit|sequences/flue-death.yaml
+	pvphit|sequences/crucible-spire.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
