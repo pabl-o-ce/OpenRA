@@ -1,0 +1,8 @@
+{
+  "baseline": "../.work/spire-a-baseline-2026-12-24/baseline.json",
+  "baseline_sha256": "34a7a1147b3dd30badef97d1b0ee9d35a783a3b0545aa96494b605504ea112ee",
+  "baseline_commit": "f898055ac164628112b52aee7e060f02d87c324b",
+  "preexisting_files_checked": 12174,
+  "changed_intentional": [],
+  "runtime_changed": false
+}

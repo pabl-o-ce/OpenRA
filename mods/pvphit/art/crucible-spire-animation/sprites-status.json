@@ -1,0 +1,91 @@
+{
+  "running": false,
+  "mode": "sprites",
+  "done": 39,
+  "total": 39,
+  "error": null,
+  "outputs": [
+    "frames/idle/00/00.png",
+    "frames/idle/00/01.png",
+    "frames/idle/00/02.png",
+    "frames/idle/00/03.png",
+    "frames/idle/00/04.png",
+    "frames/idle/00/05.png",
+    "frames/idle/00/06.png",
+    "frames/idle/00/07.png",
+    "frames/damaged-idle/00/00.png",
+    "frames/damaged-idle/00/01.png",
+    "frames/damaged-idle/00/02.png",
+    "frames/damaged-idle/00/03.png",
+    "frames/damaged-idle/00/04.png",
+    "frames/damaged-idle/00/05.png",
+    "frames/damaged-idle/00/06.png",
+    "frames/damaged-idle/00/07.png",
+    "frames/active/00/00.png",
+    "frames/active/00/01.png",
+    "frames/active/00/02.png",
+    "frames/active/00/03.png",
+    "frames/active/00/04.png",
+    "frames/active/00/05.png",
+    "frames/active/00/06.png",
+    "frames/active/00/07.png",
+    "frames/active/00/08.png",
+    "frames/damaged-active/00/00.png",
+    "frames/damaged-active/00/01.png",
+    "frames/damaged-active/00/02.png",
+    "frames/damaged-active/00/03.png",
+    "frames/damaged-active/00/04.png",
+    "frames/damaged-active/00/05.png",
+    "frames/damaged-active/00/06.png",
+    "frames/damaged-active/00/07.png",
+    "frames/damaged-active/00/08.png",
+    "frames/make/00/00.png",
+    "frames/make/00/01.png",
+    "frames/make/00/02.png",
+    "frames/make/00/03.png",
+    "frames/make/00/04.png"
+  ],
+  "source_sha256": "fdd9b39e315d6446cac758cde6f9786e54007b4a2148e9d483f9debeb9733d4d",
+  "static_source_sha256": "63dbebf332a98f25c481451250b59598ff4327b4b998331a77a99daabe003964",
+  "scripts": {
+    "flak_animation.py": "0c05327a1cf6de7d3b011819a291ac06a4ab8845556b4edbfec085e8accc76f9",
+    "flak_visuals.py": "f0f85dae750baf820237371472673ecb8452713c5c0064a5fa40f31258e95a26",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e",
+    "spire_visuals.py": "8d6e5cd15fd29752976b4b2e28ce34830995833a4654cc2582cb1a34116d5b9e",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "army_gothic_parts_b.py": "5c753acc19be045f1ad8974d4082c8882a2768a7a6ee99344582d69cb7b47ffe",
+    "spire_animation.py": "564bbed8d511799ea9da025636b77204c90dbe0bf175e2c79d5e58d50d7eff14"
+  },
+  "blender": "5.3.1",
+  "layers": {
+    "idle": [
+      1,
+      8
+    ],
+    "damaged-idle": [
+      1,
+      8
+    ],
+    "active": [
+      1,
+      9
+    ],
+    "damaged-active": [
+      1,
+      9
+    ],
+    "make": [
+      1,
+      5
+    ]
+  },
+  "tick_ms": {
+    "idle": 120,
+    "damaged-idle": 120,
+    "active": 100,
+    "damaged-active": 100,
+    "make": 400
+  }
+}

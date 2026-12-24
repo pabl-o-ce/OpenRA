@@ -1,0 +1,288 @@
+{
+  "assets": [
+    "fc-spire-arc",
+    "fc-spire-impact"
+  ],
+  "issue": 22,
+  "status": "offline animation review only (gate A)",
+  "source": "art/source/effects/spire-fx.blend",
+  "source_sha256": "1e22966ddb459d7d7d16025c6c192433280f86ce174b1bf02af3861a91538825",
+  "renderer_scripts": {
+    "spire_fx_visuals.py": "af918c235a4e2de58f348c368bd3716a0c24fd6e431933a54ebd856b0bc36918",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_spire_fx.py": "7d1834b1b24228124d1c02938593705a18d1e590e7ca0e0b8f1bac94ed948b65",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "spire-arc": {
+      "frames": 8,
+      "frame_px": 32,
+      "scale": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "sequences": {
+        "bright": {
+          "Start": 0,
+          "Length": 4
+        },
+        "dim": {
+          "Start": 4,
+          "Length": 4
+        }
+      },
+      "frame_order": "TeslaZapRenderable.Steps frame index: 0 \\, 1 -, 2 |, 3 /",
+      "projectile": "TeslaZap"
+    },
+    "spire-impact": {
+      "frames": 6,
+      "frame_px": 64,
+      "tick_ms": 40,
+      "scale": 0.5,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/spire-arc/000.png": {
+      "sha256": "1a4291146f047ba0986f2c246ade523d460825defc987b5dee0cb8c50bda2646",
+      "rgba_sha256": "1c183b0e263be1a1fac3ddc611635b5075149cb8595238da6f5022b221d6d96a",
+      "alpha_bounds": [
+        4,
+        4,
+        26,
+        27
+      ],
+      "alpha_sum": 33118
+    },
+    "frames/spire-arc/001.png": {
+      "sha256": "1529f02d3a2f53941a433ddc01808e762a8b97676ceede30c5c4ea2f74156b6a",
+      "rgba_sha256": "84b78c0329b82cdbdefa5b7c63524c5d5c18881a24f172213eacab8d347f76dd",
+      "alpha_bounds": [
+        4,
+        12,
+        27,
+        19
+      ],
+      "alpha_sum": 24892
+    },
+    "frames/spire-arc/002.png": {
+      "sha256": "f17f26f2dea57f374dfb00a2bd6664129a54c110cf8f906fe272158a77abdf58",
+      "rgba_sha256": "fc80cd0a4db3673c09b6e8e39e30cbbbe99e01e23d620f873f3ce2dfe7a79a2e",
+      "alpha_bounds": [
+        12,
+        4,
+        19,
+        28
+      ],
+      "alpha_sum": 25204
+    },
+    "frames/spire-arc/003.png": {
+      "sha256": "f7dc52d9509c1dc92a3fb6869612ad843d12d56654cca4293111071c43ab9583",
+      "rgba_sha256": "7a880b7fa668b711572a20483a20cf93ee97e27d7eeac4d78a0c2f3b06a8fc94",
+      "alpha_bounds": [
+        4,
+        5,
+        26,
+        26
+      ],
+      "alpha_sum": 32767
+    },
+    "frames/spire-arc/004.png": {
+      "sha256": "dd75cbe8680c0774146c77da441a3e83081d195196715fdaa94770b08db65ab3",
+      "rgba_sha256": "bd7fe174cc0427a917f27354bff8377b209e7e6470299e2879e84cc992cc37c6",
+      "alpha_bounds": [
+        4,
+        4,
+        26,
+        27
+      ],
+      "alpha_sum": 41320
+    },
+    "frames/spire-arc/005.png": {
+      "sha256": "2b872bd481bc2ea83beeac98d34152bb5128fa14b4d5b8d12acd15ad31f6e81a",
+      "rgba_sha256": "0156a3ead3702c3d01306cb47ad4f2e3fddc17573e8094710befb1c1c6e47ea3",
+      "alpha_bounds": [
+        4,
+        11,
+        27,
+        21
+      ],
+      "alpha_sum": 30811
+    },
+    "frames/spire-arc/006.png": {
+      "sha256": "bfddc92c00b062f03d00269b6831fd825c2bf782f43d01c0d5644aaca962e25a",
+      "rgba_sha256": "66ec7ed17660d27c51f64ac4013342ab28ff084e64a1addc6b5bdd5890ba2f5f",
+      "alpha_bounds": [
+        10,
+        4,
+        21,
+        28
+      ],
+      "alpha_sum": 31002
+    },
+    "frames/spire-arc/007.png": {
+      "sha256": "d3e8c48cb39b212ea87df6f050ae6bef184fefcfda3372d09869c47085793e9a",
+      "rgba_sha256": "625998c274d7f0f5db0f9fbd7b9868162691e81a1794d8a1673fef0c36686afd",
+      "alpha_bounds": [
+        4,
+        5,
+        26,
+        27
+      ],
+      "alpha_sum": 40906
+    },
+    "frames/spire-impact/000.png": {
+      "sha256": "373e04ee53dcf22a1425aec16f471ed99115d79cbfd630d5c014f1ec6f382584",
+      "rgba_sha256": "8fdd13a49b82894b57c0a93f20f7d783a8ff430b92972b1f75ee76cf5cba2c3d",
+      "alpha_bounds": [
+        27,
+        22,
+        36,
+        35
+      ],
+      "alpha_sum": 18210
+    },
+    "frames/spire-impact/001.png": {
+      "sha256": "ff379e68dd7950a0175cf62ce42d44be3bb516045e06262bc093fecddbfa78a2",
+      "rgba_sha256": "604fab4b5ee721f6d3bc28cd25312b6a7a1930ad1f8fd54e9f942c8c44080f99",
+      "alpha_bounds": [
+        23,
+        20,
+        40,
+        38
+      ],
+      "alpha_sum": 39871
+    },
+    "frames/spire-impact/002.png": {
+      "sha256": "b5401d7c1a86bec383a418ae7d221a2970bd6454b620fe8b9f7e85425d247d13",
+      "rgba_sha256": "572bc4367e67f64b7630437317f4066877aca22e5e7020df09062bba4ebc667b",
+      "alpha_bounds": [
+        21,
+        18,
+        42,
+        39
+      ],
+      "alpha_sum": 54172
+    },
+    "frames/spire-impact/003.png": {
+      "sha256": "dae6a406c258bba83ec47e1dc824222dbf124a6e43b18b9e66422ff8009f7e29",
+      "rgba_sha256": "06f3564bda0da19195dd2ad457b3eef53d87f0b31e2b17290698bbb0f7651e6b",
+      "alpha_bounds": [
+        21,
+        18,
+        42,
+        39
+      ],
+      "alpha_sum": 48416
+    },
+    "frames/spire-impact/004.png": {
+      "sha256": "487dd162020fbdaf5931a9a25260b71f72672d0e569b1593a2273571b9400ada",
+      "rgba_sha256": "a779b3c3d91d9a7b6ed7983d6007bf936dc76459c41b785c5160c89fd5cad2a9",
+      "alpha_bounds": [
+        21,
+        19,
+        42,
+        39
+      ],
+      "alpha_sum": 25540
+    },
+    "frames/spire-impact/005.png": {
+      "sha256": "1e0288a742d26d983e6c55df20ec64a8c841a390a027be800ff814ea41c63526",
+      "rgba_sha256": "25ce53bb53f6b38d0e4f613ed30b35054ea78c134f88366b7853dc4cd4a2647d",
+      "alpha_bounds": [
+        21,
+        17,
+        42,
+        39
+      ],
+      "alpha_sum": 2953
+    }
+  },
+  "boards": {
+    "arc-segments.png": "ac83113607f921942773823a7b1118d0673548891121f6b9a0751c465849087d",
+    "arc-preview.gif": "ad10347ff359c9f89bc6b2e0a948d49554b2c9efda318cd980665a6d99a77fce",
+    "impact.gif": "79276cae3da747190a762a5f28d337b0b8d09571bf96140da630c7e3116ab5c8"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/crucible-spire-animation/frames (tower, gate A render)": "see review_spire_animation manifest"
+  },
+  "preview": {
+    "emitter_px_native": [
+      63.80446927374302,
+      51.21787709497207
+    ],
+    "target_cells": 6
+  },
+  "checks": {
+    "review_keys_identical_to_frames": true,
+    "arc_orientation": {
+      "frames/spire-arc/000.png": {
+        "axis_deg": -45.0,
+        "expected_deg": -45,
+        "half_width_px": 1.52,
+        "peak_rgb_sum": 765
+      },
+      "frames/spire-arc/001.png": {
+        "axis_deg": 0.1,
+        "expected_deg": 0,
+        "half_width_px": 1.48,
+        "peak_rgb_sum": 753
+      },
+      "frames/spire-arc/002.png": {
+        "axis_deg": 89.9,
+        "expected_deg": 90,
+        "half_width_px": 1.49,
+        "peak_rgb_sum": 752
+      },
+      "frames/spire-arc/003.png": {
+        "axis_deg": 44.9,
+        "expected_deg": 45,
+        "half_width_px": 1.51,
+        "peak_rgb_sum": 765
+      },
+      "frames/spire-arc/004.png": {
+        "axis_deg": -44.9,
+        "expected_deg": -45,
+        "half_width_px": 2.24,
+        "peak_rgb_sum": 742
+      },
+      "frames/spire-arc/005.png": {
+        "axis_deg": -0.1,
+        "expected_deg": 0,
+        "half_width_px": 2.21,
+        "peak_rgb_sum": 721
+      },
+      "frames/spire-arc/006.png": {
+        "axis_deg": -90.0,
+        "expected_deg": 90,
+        "half_width_px": 2.23,
+        "peak_rgb_sum": 716
+      },
+      "frames/spire-arc/007.png": {
+        "axis_deg": 45.0,
+        "expected_deg": 45,
+        "half_width_px": 2.22,
+        "peak_rgb_sum": 757
+      }
+    },
+    "impact_fade": 0.055,
+    "impact_no_held_frames": true,
+    "no_ownership_mask_pixels": true,
+    "verify_and_reproduction_rgba_identical": true
+  },
+  "runtime_changed": false,
+  "in_game_verified": false
+}

@@ -1,0 +1,46 @@
+{
+  "running": false,
+  "mode": "frames",
+  "done": 14,
+  "total": 14,
+  "error": null,
+  "outputs": [
+    "frames/spire-arc/000.png",
+    "frames/spire-arc/001.png",
+    "frames/spire-arc/002.png",
+    "frames/spire-arc/003.png",
+    "frames/spire-arc/004.png",
+    "frames/spire-arc/005.png",
+    "frames/spire-arc/006.png",
+    "frames/spire-arc/007.png",
+    "frames/spire-impact/000.png",
+    "frames/spire-impact/001.png",
+    "frames/spire-impact/002.png",
+    "frames/spire-impact/003.png",
+    "frames/spire-impact/004.png",
+    "frames/spire-impact/005.png"
+  ],
+  "specs": {
+    "spire-arc": [
+      8,
+      1,
+      32,
+      40
+    ],
+    "spire-impact": [
+      6,
+      1,
+      64,
+      40
+    ]
+  },
+  "px_per_bu": 26.122448979591834,
+  "source_sha256": "1e22966ddb459d7d7d16025c6c192433280f86ce174b1bf02af3861a91538825",
+  "scripts": {
+    "spire_fx_visuals.py": "af918c235a4e2de58f348c368bd3716a0c24fd6e431933a54ebd856b0bc36918",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1"
+}
