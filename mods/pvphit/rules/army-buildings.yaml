@@ -95,7 +95,7 @@ FC.FLAK:
 	# Outer barrel tips of the fixed -55 degree quad mount (1 cell = 1.84 Blender units).
 	Armament:
 		Weapon: FCFlakGun
-		LocalOffset: 400,184,2280, 400,-184,2280
+		LocalOffset: 400,184,1240, 400,-184,1240
 		MuzzleSequence: muzzle
 	AttackTurreted:
 		PauseOnCondition: disabled || build-incomplete || being-demolished
