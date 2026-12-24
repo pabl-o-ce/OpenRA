@@ -2,7 +2,7 @@
 
 Copies maps/pressure-station-nine and changes it into a one-player sandbox:
 - you spawn west (HQ only), 20000 cash, debug menu on by default (instant build, give cash, etc.);
-- an "Enemy" Kiln base in the east with every building, two Flak Stacks and a defending army;
+- an "Enemy" Kiln base in the east with every building, three Flak Stacks, two Crucible Spires and a defending army;
 - optional attack waves (lobby dropdown "Enemy waves": off / light / heavy) that rotate through every
   Kiln combat unit, first wave at 5 minutes, then every 3 minutes, growing each cycle.
 Default target: ~/.config/openra-pvphit/maps/pvphit/{DEV_VERSION}/kiln-sandbox
@@ -20,7 +20,9 @@ ENEMY_BASE = [  # (actor, x, y) top-left cells; footprints checked by hand to no
     ('fc.hq', 82, 46), ('fc.processor', 82, 41), ('fc.factory', 82, 51), ('fc.muster', 77, 51),
     ('fc.liftdeck', 87, 52), ('fc.refit', 87, 56), ('fc.lab', 82, 56),
     ('fc.generator', 87, 42), ('fc.generator', 87, 45), ('fc.generator', 87, 48), ('fc.generator', 90, 45),
+    ('fc.generator', 90, 48),  # 5th generator so the base stays powered with the Spires (520 vs 490)
     ('fc.flak', 78, 44), ('fc.flak', 78, 48), ('fc.flak', 80, 58),
+    ('fc.spire', 79, 46), ('fc.spire', 80, 55),  # Crucible Spire (#22 step G)
 ]
 ENEMY_ARMY = [
     ('fc.tank', 74, 45), ('fc.tank', 74, 48), ('fc.tank', 74, 51),

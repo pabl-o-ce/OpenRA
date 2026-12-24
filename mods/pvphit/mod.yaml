@@ -108,6 +108,7 @@ Rules:
 	pvphit|rules/directorate-buildings.yaml
 	pvphit|rules/fc-mobile-hq.yaml
 	pvphit|rules/fc-flue.yaml
+	pvphit|rules/fc-spire.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -251,6 +252,7 @@ Weapons:
 	pvphit|weapons/fc-infantry.yaml
 	pvphit|weapons/fc-aircraft.yaml
 	pvphit|weapons/fc-flue.yaml
+	pvphit|weapons/fc-spire.yaml
 
 Voices:
 	ra|audio/voices.yaml

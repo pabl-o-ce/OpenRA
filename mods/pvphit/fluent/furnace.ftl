@@ -68,6 +68,11 @@ actor-fc-gatewatch =
     .description = Powered perimeter defense with paired ballistic guns.
         Strong vs. light vehicles. Weak vs. heavy armor and buildings.
         Cannot target aircraft. Requires power.
+actor-fc-spire =
+    .name = Crucible Spire
+    .description = Induction tower that charges and releases arcs at ground targets.
+        Strong vs. vehicles. Weak vs. infantry and buildings.
+        Cannot target aircraft. Requires power.
 actor-fc-flue =
     .name = Flue Battery Carrier
     .description =

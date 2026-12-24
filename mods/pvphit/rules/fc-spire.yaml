@@ -1,0 +1,56 @@
+# Crucible Spire (GitHub #22). Values: owner-accepted step R table (2026-12-24), provisional until
+# playtest. Turretless anti-armor induction tower at Tesla-coil tier: AttackTesla charges up to three
+# arcs (WithTeslaChargeAnimation plays `active` once per charge), then reloads. Built on the Flak Stack
+# building template (rules/army-buildings.yaml). Art: art/crucible-spire-runtime (sequences/crucible-spire.yaml).
+
+FC.SPIRE:
+	Inherits: ^FCBUILDING
+	Armor:
+		Type: Concrete
+	Inherits@shape: ^1x1Shape
+	Inherits@selection: ^SelectableCombatBuilding
+	Inherits@AUTOTARGET: ^AutoTargetGround
+	Inherits@IDISABLE: ^DisableOnLowPowerOrPowerDown
+	-MustBeDestroyed:
+	-GivesBuildableArea:
+	-AcceptsDeliveredCash:
+	-CommandBarBlacklist:
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 50
+		Prerequisites: fc.factory, ~fc.hq
+		Description: actor-fc-spire.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 1200
+	Tooltip:
+		Name: actor-fc-spire.name
+	Health:
+		HP: 40000
+	Building:
+		Dimensions: 1,1
+		Footprint: x
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, Defense
+	Power:
+		Amount: -80
+	RevealsShroud:
+		Range: 8c0
+	# Emitter bead on the crown, measured on the G lab recording (26 px above the footprint centre at 24 px/cell).
+	Armament:
+		Weapon: FCSpireArc
+		LocalOffset: 0,0,1110
+	AttackTesla:
+		PauseOnCondition: disabled || build-incomplete || being-demolished
+		MaxCharges: 3
+		ReloadDelay: 120
+	WithTeslaChargeAnimation:
+	RenderRangeCircle:
+	RenderSprites:
+		Image: fc-spire
+	Selectable:
+		Bounds: 1024,2176,0,-700
+		DecorationBounds: 1024,2176,0,-700
+	MapEditorData:
+		Categories: Defense

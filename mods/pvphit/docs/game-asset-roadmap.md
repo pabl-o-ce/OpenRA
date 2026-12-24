@@ -117,7 +117,7 @@ Goal: the faction has every answer a Red Alert side has in a normal match.
 | Asset | Role | R | S | A | P | G |
 |---|---|---|---|---|---|---|
 | FC.MHQ art | Mobile HQ (gameplay done, uses the Hauler sprite) | ✓ | | | | ✓ |
-| Heavy ground defense | Strong anti-armor emplacement (Tesla-coil tier) | | | | | |
+| Heavy ground defense — Crucible Spire (FC.SPIRE) | Anti-armor induction tower, Tesla-coil tier | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Walls | Buildable wall segments | | | | | |
 | Anti-air vehicle | Mobile AA escort for the army | | | | | |
 | Armored transport | Carries infantry (APC role) | | | | | |
