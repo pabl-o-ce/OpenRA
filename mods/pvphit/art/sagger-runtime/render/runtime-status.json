@@ -1,0 +1,137 @@
+{
+  "facings": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "passes": {
+    "body": {
+      "move": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "body": [
+        0
+      ],
+      "ramp": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "full": {
+      "rest": [
+        0
+      ],
+      "turret": [
+        0
+      ],
+      "wreck": [
+        14
+      ]
+    }
+  },
+  "ticks_ms": {
+    "move": 40,
+    "ramp": 80
+  },
+  "frame_size": 128,
+  "blender": "5.3.1",
+  "source_sha256": "2478771efe7440b02a14baada08ef12ce025db0627f60eb782d5608f7cf7bdfa",
+  "static_source_sha256": "bd802d34b6a6c7dc072f0333346c37f26ed92cb0993d5f02e715da4085e37889",
+  "geometry": {
+    "turret_pivot_bu": [
+      0.0,
+      -0.04,
+      1.79
+    ],
+    "turreted_offset_wdist": [
+      19,
+      0,
+      0
+    ],
+    "muzzles": {
+      "left": {
+        "bu": [
+          -0.125,
+          -1.0606,
+          2.0861
+        ],
+        "local_offset_wdist": [
+          485,
+          59,
+          822
+        ]
+      },
+      "right": {
+        "bu": [
+          0.125,
+          -1.0606,
+          2.0861
+        ],
+        "local_offset_wdist": [
+          485,
+          -59,
+          822
+        ]
+      }
+    },
+    "conversion": {
+      "ground_wdist_per_bu": 475.02,
+      "ground_balance": 0.8536,
+      "height_wdist_per_bu": 394.06,
+      "note": "proposal; height uses the 45-degree render projection, tuned in the lab at G"
+    }
+  },
+  "totals": {
+    "body": 416,
+    "full": 96
+  },
+  "scripts": {
+    "flue_runtime_render.py": "e6c2c7d9ed5697b4e6f88f9a01f707fa8093c41bc51ea1c3dabd8aa0dbceb5a5",
+    "sagger_animation.py": "0735c587a5a7ab3a08e9bbf4b660fe4ef5e27253dec6228bce8676cefafd6cb1",
+    "sagger_visuals.py": "f582d0624137fd597df7782fa91846c38d8902fb464c1407dff92c17422b258a",
+    "flue_animation.py": "1dcbdea2684e515561e1531f3a2cbdf230e6770b83e307fc2011b22f8433f259",
+    "flue_visuals.py": "a32c41533bed6e729fb5030763bb61d419ced8cdf3f4828352e76e0bcaf2446a",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c",
+    "sagger_runtime_render.py": "9942c1d4bf7f51b17e6b9a21294c1e79d9040f3577f1cae77e5874b8c9beafe8"
+  }
+}
