@@ -1,0 +1,10 @@
+{
+  "baseline": ".work/sagger-baseline-2026-12-24/baseline.json",
+  "baseline_sha256": "543b11d06f1a37de15900a9fee89c7b1bedfe39a04c1b8aedd5b4e7422985e13",
+  "baseline_commit": "5ebf1d2a052afc58e818a2b23a42c412a6790600",
+  "preexisting_files_checked": 12289,
+  "changed": [
+    "docs/game-asset-roadmap.md"
+  ],
+  "runtime_changed": false
+}

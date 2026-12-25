@@ -1,0 +1,37 @@
+{
+  "running": false,
+  "mode": "review",
+  "done": 17,
+  "total": 17,
+  "error": null,
+  "outputs": [
+    "frames/00.png",
+    "frames/04.png",
+    "frames/08.png",
+    "frames/12.png",
+    "frames/16.png",
+    "frames/20.png",
+    "frames/24.png",
+    "frames/28.png",
+    "heroes/28.png",
+    "traverse/04-00.png",
+    "traverse/04-08.png",
+    "traverse/04-16.png",
+    "traverse/04-24.png",
+    "ramp/04.png",
+    "ramp/12.png",
+    "ramp/20.png",
+    "ramp/28.png"
+  ],
+  "frame_size": 128,
+  "ortho_scale": 4.900000095367432,
+  "source_sha256": "bd802d34b6a6c7dc072f0333346c37f26ed92cb0993d5f02e715da4085e37889",
+  "scripts": {
+    "flue_visuals.py": "a32c41533bed6e729fb5030763bb61d419ced8cdf3f4828352e76e0bcaf2446a",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c",
+    "sagger_visuals.py": "f582d0624137fd597df7782fa91846c38d8902fb464c1407dff92c17422b258a"
+  },
+  "blender": "5.3.1"
+}
