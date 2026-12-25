@@ -249,7 +249,7 @@ local function repairs(nextStep)
             later(1, function()
                 -- Select the tank at the viewport centre, then right-click the repair cell.
                 local dx = (pad.X - tankCell.X) * 24
-                print("AIRLAB INPUT: move,628,488 click,1 wait,0.3 move," .. (628 + dx) .. ",488 wait,0.3 click,3 move,950,700")
+                print("AIRLAB INPUT: move,644,508 click,1 wait,0.3 move," .. (644 + dx) .. ",508 wait,0.3 click,3 move,950,700")
                 healTicks(tank, "fc.tank (K-6)", 10, function()
                     tank.Destroy()
                     refit.Destroy()
