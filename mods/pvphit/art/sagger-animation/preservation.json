@@ -1,0 +1,8 @@
+{
+  "baseline": ".work/sagger-a-baseline-2026-12-24/baseline.json",
+  "baseline_sha256": "e03568882f0e5d50781959ad5bedc91fd6413b2278eb8cb3a369f42eba2b4bd6",
+  "baseline_commit": "5ebf1d2a052afc58e818a2b23a42c412a6790600",
+  "preexisting_files_checked": 12317,
+  "changed": [],
+  "runtime_changed": false
+}
