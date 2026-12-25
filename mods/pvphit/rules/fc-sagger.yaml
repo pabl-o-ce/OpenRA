@@ -1,0 +1,74 @@
+# Sagger Troop Carrier (GitHub #25). Values: owner-accepted step R table (2026-12-24), provisional
+# until playtest. Geometry measured at step A (art/sagger-animation/export-manifest.json).
+# Tracked armored transport on the K-6 chassis traits: five soldiers aboard and a light anti-infantry
+# gun in its own turret. Passengers die with it (no EjectOnDeath). Death burst borrowed from the Hauler
+# until the Sagger's own burst passes its S and A gates.
+
+FC.SAGGER:
+	Inherits: FC.TANK
+	Inherits@CARGOPIPS: ^CargoPips
+	Buildable:
+		BuildPaletteOrder: 25
+		Prerequisites: ~fc.vehicles
+		Description: actor-fc-sagger.description
+	Valued:
+		Cost: 800
+	Tooltip:
+		Name: actor-fc-sagger.name
+		GenericName: actor-fc-sagger.name
+	Health:
+		HP: 32000
+	Armor:
+		Type: Heavy
+	Mobile:
+		Speed: 100
+		TurnSpeed: 28
+		PauseOnCondition: loading
+	RevealsShroud:
+		Range: 5c0
+	Turreted:
+		TurnSpeed: 40
+		Offset: 19,0,0
+	# Twin barrel tips, fired alternately. Height measured on the step G lab recording (step A proposed 822).
+	Armament:
+		Weapon: FCSaggerGun
+		LocalOffset: 485,59,712, 485,-59,712
+		Recoil: 60
+		RecoilRecovery: 9
+		MuzzleSequence: muzzle
+	Cargo:
+		Types: Infantry
+		MaxWeight: 5
+		LoadingCondition: loading
+		LoadedCondition: loaded
+	# Ramp: open while soldiers board or while parked with soldiers aboard, closed on the move.
+	GrantConditionOnMovement:
+		Condition: moving
+		ValidMovementTypes: Horizontal, Turn
+	WithFacingSpriteBody:
+		RequiresCondition: moving || (!loaded && !loading)
+	WithFacingSpriteBody@RAMP:
+		Name: ramp
+		StartSequence: ramp-opening
+		Sequence: ramp-open
+		RequiresCondition: !moving && (loaded || loading)
+	# Conditional, so the track loop is applied again after the closed body returns (loaded drive-off).
+	WithMoveAnimation:
+		RequiresCondition: moving
+	RenderSprites:
+		Image: fc-sagger
+	Selectable:
+		Bounds: 1100,1000,0,-200
+		-DecorationBounds:
+	SpawnActorOnDeath:
+		Actor: fc.sagger.husk
+	FireWarheadsOnDeath:
+		Weapon: FCHaulerDeath
+		EmptyWeapon: FCHaulerDeath
+
+FC.SAGGER.HUSK:
+	Inherits: FC.TANK.HUSK
+	Tooltip:
+		Name: actor-fc-sagger-husk
+	RenderSprites:
+		Image: fc-sagger-wreck

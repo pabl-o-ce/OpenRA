@@ -120,7 +120,7 @@ Goal: the faction has every answer a Red Alert side has in a normal match.
 | Heavy ground defense — Crucible Spire (FC.SPIRE) | Anti-armor induction tower, Tesla-coil tier | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Walls | Buildable wall segments | | | | | |
 | Anti-air vehicle | Mobile AA escort for the army | | | | | |
-| Armored transport — Sagger Troop Carrier (FC.SAGGER) | Carries infantry (APC role) | ✓ | ✓ | ✓ | ✓ | |
+| Armored transport — Sagger Troop Carrier (FC.SAGGER) | Carries infantry (APC role) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Cinder / Lance effects | Cinder impact, Lance slug + trail, own death bursts (step S3) | ✓ | ✓ | ✓ | ✓ | ✓ | |
 
 ## Milestone 3 — Economy and tech buildings

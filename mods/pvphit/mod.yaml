@@ -109,6 +109,7 @@ Rules:
 	pvphit|rules/fc-mobile-hq.yaml
 	pvphit|rules/fc-flue.yaml
 	pvphit|rules/fc-spire.yaml
+	pvphit|rules/fc-sagger.yaml
 
 Sequences:
 	ra|sequences/ships.yaml
@@ -254,6 +255,7 @@ Weapons:
 	pvphit|weapons/fc-aircraft.yaml
 	pvphit|weapons/fc-flue.yaml
 	pvphit|weapons/fc-spire.yaml
+	pvphit|weapons/fc-sagger.yaml
 
 Voices:
 	ra|audio/voices.yaml

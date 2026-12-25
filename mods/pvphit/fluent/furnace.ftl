@@ -79,3 +79,10 @@ actor-fc-flue =
         Mobile anti-air escort.
         Strong against aircraft; weak against ground targets.
 actor-fc-flue-husk = Flue Battery Carrier Wreck
+actor-fc-sagger =
+    .name = Sagger Troop Carrier
+    .description =
+        Armored transport. Carries up to five soldiers.
+        Strong vs. infantry. Weak vs. vehicles and buildings.
+        Cannot attack aircraft. Soldiers aboard die with it.
+actor-fc-sagger-husk = Sagger Troop Carrier Wreck

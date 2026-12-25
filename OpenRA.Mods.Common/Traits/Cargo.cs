@@ -375,15 +375,14 @@ namespace OpenRA.Mods.Common.Traits
 		{
 			cargo.Add(a);
 			var w = GetWeight(a);
+			var finishedLoading = false;
 			totalWeight += w;
 			if (reserves.Contains(a))
 			{
 				reservedWeight -= w;
 				reserves.Remove(a);
 				ReleaseLock(self);
-
-				if (loadingToken != Actor.InvalidConditionToken)
-					loadingToken = self.RevokeCondition(loadingToken);
+				finishedLoading = true;
 			}
 
 			// Don't initialise (effectively twice) if this runs before the FrameEndTask from Created
@@ -403,6 +402,10 @@ namespace OpenRA.Mods.Common.Traits
 
 			if (!string.IsNullOrEmpty(Info.LoadedCondition))
 				loadedTokens.Push(self.GrantCondition(Info.LoadedCondition));
+
+			// Revoke last, so that traits requiring "loading || loaded" are not toggled in between
+			if (finishedLoading && loadingToken != Actor.InvalidConditionToken)
+				loadingToken = self.RevokeCondition(loadingToken);
 		}
 
 		void INotifyKilled.Killed(Actor self, AttackInfo e)

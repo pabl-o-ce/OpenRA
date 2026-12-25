@@ -1,0 +1,25 @@
+# Sagger Troop Carrier gun (GitHub #25). Values: owner-accepted step R table (2026-12-24), provisional
+# until playtest. Standalone like FCWardenCarbine, whose sound it shares until the audio pass (owner
+# decision G 2026-12-24).
+
+FCSaggerGun:
+	ReloadDelay: 10
+	Range: 4c0
+	Report: pvphit|audio/scout.wav
+	ValidTargets: Ground, GroundActor
+	Projectile: InstantHit
+		Blockable: true
+	Warhead@damage: SpreadDamage
+		Spread: 64
+		Damage: 900
+		ValidTargets: GroundActor
+		Versus:
+			None: 120
+			Wood: 20
+			Light: 40
+			Heavy: 10
+			Concrete: 10
+		DamageTypes: BulletDeath
+	Warhead@effect: CreateEffect
+		Explosions: piffs
+		ValidTargets: Ground, GroundActor
