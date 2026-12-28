@@ -14,7 +14,7 @@ density and camera angle as the other Kiln buildings (tools/flak_visuals.py, loa
 
 Joins: the camera looks down at about 42 degrees, so a 24 px cell is CELL_X wide but CELL_Y deep in
 the model (both measured from the camera in build()). Every part repeats with a period of one cell and
-runs past the cell edge by part of a brick, so two neighbours draw the same pixels where they overlap.
+runs slightly past the cell edge, so two neighbours draw the same pixels where they overlap.
 The studio lights are moved further away along the same directions, so brightness doesn't change from
 one side of a cell to the other. Camera-invisible stand-ins continue each arm for the light only.
 """
@@ -26,6 +26,7 @@ import math
 import sys
 import traceback
 
+import bmesh
 import bpy
 from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Vector
@@ -121,6 +122,24 @@ def brick_tone(course, k, count):
     return ('brick a', 'brick b', 'brick c', 'brick a', 'brick c')[(course * 2 + k % count) % 5]
 
 
+def trim(o, edge):
+    """Cut an east-west brick or plate at x = +-edge. Reaching further, it would paint over the neighbour's middle course,
+    whose joint lies on the cell edge. The cut keeps the whole brick's bevels and texture coordinates."""
+    graph = bpy.context.evaluated_depsgraph_get()
+    mesh = bpy.data.meshes.new_from_object(o.evaluated_get(graph))
+    mesh.use_auto_texspace = False
+    mesh.texspace_location, mesh.texspace_size = (0, 0, 0), [v / 2 for v in o.dimensions]
+    bm = bmesh.new()
+    bm.from_mesh(mesh)
+    side = 1 if o.location.x > 0 else -1
+    bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(side * edge - o.location.x, 0, 0),
+                           plane_no=(side, 0, 0), clear_outer=True)
+    bm.to_mesh(mesh)
+    bm.free()
+    o.modifiers.clear()
+    o.data = mesh
+
+
 def baffle():
     gap = .035
     for ax in (Axis(False), Axis(True)):
@@ -140,6 +159,8 @@ def baffle():
                 for k, a, z1 in spans(ax.cell, count, .5 * (c % 2), b_lo, b_hi):
                     o = tag(ax.box('firebrick', (a + z1) / 2, 0, z + h / 2, w - gap, width, h - gap,
                                    brick_tone(c, k, count), .022), comp)
+                    if not ax.ns and max(-a, z1) > ax.cell / 2 + .05:
+                        trim(o, ax.cell / 2 + .04)
                     centre = (a + z1) / 2
                     if straight and abs(centre) < w * .75:
                         if c == 2:
@@ -150,9 +171,12 @@ def baffle():
                             o['fc_scorch'] = 2
             for k, a, z1 in spans(ax.cell, count, .5 if ax.ns else 0, b_lo, b_hi):    # plate middle on the cell edge
                 centre = (a + z1) / 2
-                tag(ax.box('footing plate', centre, 0, .05, w - .02, 1.12, .10, 'iron', .012), comp)
+                foot = tag(ax.box('footing plate', centre, 0, .05, w - .02, 1.12, .10, 'iron', .012), comp)
                 cap = tag(ax.box('iron cap plate', centre, 0, TOP + .05, w - .03, .56, .11, 'iron', .02), comp)
                 ridge = tag(ax.box('cap ridge', centre, 0, TOP + .125, w - .03, .20, .06, 'edge', .015), comp)
+                if not ax.ns and max(-a, z1) > ax.cell / 2 + .05:
+                    for o in (foot, cap, ridge):
+                        trim(o, ax.cell / 2 + .04)
                 if straight and abs(centre) < w * .6:
                     for o in (cap, ridge):
                         o['fc_hide'] = 2
