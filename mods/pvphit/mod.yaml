@@ -110,6 +110,7 @@ Rules:
 	pvphit|rules/fc-flue.yaml
 	pvphit|rules/fc-spire.yaml
 	pvphit|rules/fc-sagger.yaml
+	pvphit|rules/fc-walls.yaml
 
 Sequences:
 	ra|sequences/ships.yaml

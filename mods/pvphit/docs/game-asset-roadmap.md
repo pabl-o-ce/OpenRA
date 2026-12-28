@@ -118,7 +118,7 @@ Goal: the faction has every answer a Red Alert side has in a normal match.
 |---|---|---|---|---|---|---|
 | FC.MHQ art | Mobile HQ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Heavy ground defense — Crucible Spire (FC.SPIRE) | Anti-armor induction tower, Tesla-coil tier | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Walls — Baffle Wall (FC.BAFFLE) and Kiln Fender (FC.FENDER) | Heavy wall that stops shots, and a light fence | ✓ | ✓ | ✓ | ✓ | |
+| Walls — Baffle Wall (FC.BAFFLE) and Kiln Fender (FC.FENDER) | Heavy wall that stops shots, and a light fence | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Anti-air vehicle — Flue Battery Carrier (FC.FLUE) | Mobile AA escort for the army | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Armored transport — Sagger Troop Carrier (FC.SAGGER) | Carries infantry (APC role) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Cinder / Lance effects | Cinder impact, Lance slug + trail, own death bursts (step S3) | ✓ | ✓ | ✓ | ✓ | ✓ | |

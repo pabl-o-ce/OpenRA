@@ -1,0 +1,78 @@
+# Kiln walls (GitHub #23). Values: owner-accepted step R table (2026-12-28), provisional until playtest.
+# Linking follows RA: Range 8 reaches 7 cells away and the cells filled in between are free. Each wall
+# joins only its own kind. No WithShadow, as in RA: it darkens twice where segments join.
+# Art: art/walls-runtime (sequences/walls.yaml).
+
+^FCWALL:
+	Inherits: ^Wall
+	Buildable:
+		Queue: Building
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Building:
+		BuildSounds: pvphit|audio/mechanism.wav
+	CustomSellValue:
+		Value: 0
+	SoundOnDamageTransition:
+		DamagedSounds: pvphit|audio/impact.wav
+		DestroyedSounds: pvphit|audio/impact.wav
+	RenderSprites:
+		-Palette:
+		PlayerPalette: furnace-player
+	# 5 stages x 2 ticks = 0.4 s. Visual only: the wall blocks from the first tick.
+	WithWallSpriteBody:
+		MakeSequence: make
+		MakeInterval: 2
+
+FC.FENDER:
+	Inherits: ^FCWALL
+	Buildable:
+		BuildPaletteOrder: 12
+		Prerequisites: ~fc.hq
+		Description: actor-fc-fender.description
+	Valued:
+		Cost: 30
+	Tooltip:
+		Name: actor-fc-fender.name
+	Health:
+		HP: 15000
+	Armor:
+		Type: Wood
+	LineBuild:
+		NodeTypes: fc-fender
+	LineBuildNode:
+		Types: fc-fender
+	WithWallSpriteBody:
+		Type: fc-fender
+	RenderSprites:
+		Image: fc-fender
+
+FC.BAFFLE:
+	Inherits: ^FCWALL
+	Buildable:
+		BuildPaletteOrder: 14
+		Prerequisites: fc.generator, ~fc.hq
+		Description: actor-fc-baffle.description
+	Valued:
+		Cost: 200
+	Tooltip:
+		Name: actor-fc-baffle.name
+	Health:
+		HP: 40000
+	Armor:
+		Type: Concrete
+	Crushable:
+		CrushClasses: heavywall
+	BlocksProjectiles:
+	LineBuild:
+		NodeTypes: fc-baffle
+	LineBuildNode:
+		Types: fc-baffle
+	WithWallSpriteBody:
+		Type: fc-baffle
+	RenderSprites:
+		Image: fc-baffle
+	# The burst the other Kiln buildings use: effect and sound only, no damage.
+	FireWarheadsOnDeath:
+		Weapon: FCVehicleDeath
+		EmptyWeapon: FCVehicleDeath

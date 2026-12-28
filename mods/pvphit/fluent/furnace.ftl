@@ -86,3 +86,13 @@ actor-fc-sagger =
         Strong vs. infantry. Weak vs. vehicles and buildings.
         Cannot attack aircraft. Soldiers aboard die with it.
 actor-fc-sagger-husk = Sagger Troop Carrier Wreck
+actor-fc-fender =
+    .name = Kiln Fender
+    .description =
+        Light barrier. Stops infantry and wheeled vehicles.
+        Tracked vehicles can crush it. Does not stop shots.
+actor-fc-baffle =
+    .name = Baffle Wall
+    .description =
+        Heavy firebrick wall. Stops infantry and most vehicles.
+        Blocks direct shots, including your own.

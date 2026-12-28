@@ -29,6 +29,21 @@ namespace OpenRA.Mods.Common.Traits.Render
 	{
 		public readonly string Type = "wall";
 
+		[SequenceReference]
+		[Desc("Optional build-up animation for newly placed walls. Holds one block of 16 frames (one per neighbor combination) for each stage.")]
+		public readonly string MakeSequence = null;
+
+		[Desc("Duration of each `" + nameof(MakeSequence) + "` stage, in ticks.")]
+		public readonly int MakeInterval = 2;
+
+		public override void RulesetLoaded(Ruleset rules, ActorInfo ai)
+		{
+			if (MakeInterval < 1)
+				throw new YamlException($"{nameof(MakeInterval)} must be at least 1.");
+
+			base.RulesetLoaded(rules, ai);
+		}
+
 		public override object Create(ActorInitializer init) { return new WithWallSpriteBody(init, this); }
 
 		public override IEnumerable<IActorPreview> RenderPreviewSprites(ActorPreviewInitializer init, string image, int facings, PaletteReference p)
@@ -84,9 +99,13 @@ namespace OpenRA.Mods.Common.Traits.Render
 
 	sealed class WithWallSpriteBody : WithSpriteBody, INotifyRemovedFromWorld, IWallConnector, ITick
 	{
+		const int NeighbourCombinations = 16;
+
 		readonly WithWallSpriteBodyInfo wallInfo;
 		int adjacent = 0;
 		bool dirty = true;
+		bool making;
+		int makeTicks;
 
 		bool IWallConnector.AdjacentWallCanConnect(Actor self, CPos wallLocation, string wallType, out CVec facing)
 		{
@@ -100,11 +119,13 @@ namespace OpenRA.Mods.Common.Traits.Render
 			: base(init, info)
 		{
 			wallInfo = info;
+			making = info.MakeSequence != null && !init.Contains<SkipMakeAnimsInit>(info);
 		}
 
 		protected override void DamageStateChanged(Actor self)
 		{
-			if (IsTraitDisabled)
+			// The build-up switches to the sequence for the current damage state when it ends
+			if (IsTraitDisabled || making)
 				return;
 
 			DefaultAnimation.PlayFetchIndex(NormalizeSequence(self, Info.Sequence), () => adjacent);
@@ -112,6 +133,12 @@ namespace OpenRA.Mods.Common.Traits.Render
 
 		void ITick.Tick(Actor self)
 		{
+			if (making && !IsTraitDisabled && ++makeTicks >= DefaultAnimation.CurrentSequence.Length / NeighbourCombinations * wallInfo.MakeInterval)
+			{
+				making = false;
+				DefaultAnimation.PlayFetchIndex(NormalizeSequence(self, Info.Sequence), () => adjacent);
+			}
+
 			if (!dirty)
 				return;
 
@@ -144,7 +171,11 @@ namespace OpenRA.Mods.Common.Traits.Render
 			base.TraitEnabled(self);
 			dirty = true;
 
-			DefaultAnimation.PlayFetchIndex(NormalizeSequence(self, Info.Sequence), () => adjacent);
+			if (making)
+				DefaultAnimation.PlayFetchIndex(wallInfo.MakeSequence, () => makeTicks / wallInfo.MakeInterval * NeighbourCombinations + adjacent);
+			else
+				DefaultAnimation.PlayFetchIndex(NormalizeSequence(self, Info.Sequence), () => adjacent);
+
 			UpdateNeighbours(self);
 
 			// Set the initial animation frame before the render tick (for frozen actor previews)
