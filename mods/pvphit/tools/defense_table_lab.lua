@@ -3,6 +3,7 @@
 -- (Crucible Spire, with the Gatewatch and Flak Stack as references) in its own arena. Each defense has its
 -- own Blue generator, so the shared Blue power pool never goes low. Values are never overridden.
 -- Helpers are copied from tools/duel_table_lab.lua (Lua maps have no module system).
+-- With SHIELD, 5 Baffle Walls stand two cells in front of the defense.
 -- Output: "AIRLAB NOTE: DEFENSE|..." lines parsed by the Python runner.
 local p, blue
 local ROWS, COLS = 4, 2
@@ -83,6 +84,13 @@ local function assault(slot, D, A, done)
     local defense = Actor.Create(D.id, true, { Owner = blue, Location = CPos.New(o.X + GAP, o.Y) })
     local gen = Actor.Create("fc.generator", true, { Owner = blue, Location = CPos.New(o.X + GAP + 3, o.Y - 1) })
     local startCell = A.siege and CPos.New(o.X + GAP - 8, o.Y) or o
+    local walls = {}
+    if SHIELD then
+        for dy = -2, 2 do
+            walls[#walls + 1] = Actor.Create("fc.baffle", true,
+                { Owner = blue, Location = CPos.New(o.X + GAP - 2, o.Y + dy) })
+        end
+    end
     local n = count(A)
     local g = spawn(A, p, startCell, Angle.East, n)
     local victims, own = { defense }, { defense, gen }
@@ -98,9 +106,10 @@ local function assault(slot, D, A, done)
         local elapsed = DateTime.GameTime - start
         if defense.IsDead or alive(g) == 0 or elapsed >= DateTime.Seconds(TIMEOUT) then
             local hp = defense.IsDead and 0 or defense.Health
-            print(string.format("AIRLAB NOTE: DEFENSE|%s|%s|%d|%d|%d|%d|%d|%d|%d", D.id, A.id, n, n * A.cost,
-                defense.IsDead and 1 or 0, hp, lost(g, A.cost), elapsed, foreign.hits))
-            clearGroups(g, { defense, gen })
+            print(string.format("AIRLAB NOTE: DEFENSE|%s|%s|%d|%d|%d|%d|%d|%d|%d|%d", D.id, A.id, n, n * A.cost,
+                defense.IsDead and 1 or 0, hp, lost(g, A.cost), elapsed, foreign.hits,
+                #walls - alive(walls)))
+            clearGroups(g, { defense, gen }, walls)
             clearArena(o)
             Trigger.AfterDelay(DateTime.Seconds(2), done)
             return
