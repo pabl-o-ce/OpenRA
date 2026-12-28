@@ -1,4 +1,5 @@
--- Private balance duel table (not shipped). check_duel_table.py prepends UNITS, BUDGET, TIMEOUT and SLOTS.
+-- Private balance duel table (not shipped). check_duel_table.py prepends UNITS, BUDGET, TIMEOUT and SLOTS,
+-- and with --only also ONLY, the one unit whose fights are run.
 -- Every unordered pair of combat units fights at roughly equal cost in its own arena; then every unit
 -- type attacks a lone FC.FACTORY. Values are never overridden; the only lab actor is DUEL.SIEGE, a Siege
 -- that is braced from the start (Lua cannot issue the deploy order), so Siege fights are "defend a spot".
@@ -167,8 +168,9 @@ WorldLoaded = function()
     -- so a job with aircraft runs alone. Jobs wait until they can start; foreign damage is still counted.
     local jobs = {}
     local function add(run, ...)
-        local air = false
-        for _, u in ipairs({ ... }) do air = air or u.air end
+        local air, wanted = false, ONLY == nil
+        for _, u in ipairs({ ... }) do air = air or u.air; wanted = wanted or u.id == ONLY end
+        if not wanted then return end
         jobs[#jobs + 1] = { run = run, air = air }
     end
     for i = 1, #UNITS do

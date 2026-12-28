@@ -119,7 +119,9 @@ WorldLoaded = function()
     local jobs = {}
     for _, D in ipairs(DEFENSES) do
         for _, A in ipairs(UNITS) do
-            jobs[#jobs + 1] = { run = function(slot, done) assault(slot, D, A, done) end, air = A.air }
+            if ONLY == nil or A.id == ONLY then
+                jobs[#jobs + 1] = { run = function(slot, done) assault(slot, D, A, done) end, air = A.air }
+            end
         end
     end
     print("AIRLAB NOTE: JOBS|" .. #jobs)

@@ -4,7 +4,7 @@ Copies maps/pressure-station-nine and changes it into a one-player sandbox:
 - you spawn west (HQ only), 20000 cash, debug menu on by default (instant build, give cash, etc.);
 - an "Enemy" Kiln base in the east with every building, three Flak Stacks, two Crucible Spires and a defending army;
 - optional attack waves (lobby dropdown "Enemy waves": off / light / heavy) that rotate through every
-  Kiln combat unit, first wave at 5 minutes, then every 3 minutes, growing each cycle.
+  Kiln combat unit (the Sagger arrives loaded and drops its Troopers near your base), first wave at 5 minutes, then every 3 minutes, growing each cycle.
 Default target: ~/.config/openra-pvphit/maps/pvphit/{DEV_VERSION}/kiln-sandbox
 """
 import argparse
@@ -28,6 +28,7 @@ ENEMY_ARMY = [
     ('fc.tank', 74, 45), ('fc.tank', 74, 48), ('fc.tank', 74, 51),
     ('fc.lance', 76, 47), ('fc.lance', 76, 55),
     ('fc.flue', 76, 43), ('fc.flue', 76, 51),
+    ('fc.sagger', 76, 41), ('fc.sagger', 76, 58),  # Sagger Troop Carrier (#25 step T)
     ('fc.cinder', 73, 54), ('fc.cinder', 73, 42),
     ('fc.siege', 79, 39), ('fc.siege', 79, 61),
     ('fc.trooper', 72, 46), ('fc.trooper', 72, 47), ('fc.trooper', 72, 48), ('fc.trooper', 72, 49),
@@ -38,13 +39,40 @@ ENEMY_ARMY = [
 
 LUA = '''-- Kiln Sandbox waves. Lobby option "waves": off / light / heavy.
 local WAVES = {
-    { "fc.trooper", "fc.trooper", "fc.trooper", "fc.trooper", "fc.scout", "fc.scout" },
+    { "fc.sagger", cargo = { "fc.trooper", "fc.trooper", "fc.trooper", "fc.trooper" } },
     { "fc.tank", "fc.tank", "fc.flue", "fc.trooper", "fc.trooper", "fc.trooper" },
     { "fc.cinder", "fc.cinder", "fc.breacher", "fc.breacher", "fc.breacher" },
     { "fc.lance", "fc.lance", "fc.tank", "fc.flue", "fc.scout" },
     { "fc.skimmer", "fc.skimmer", "fc.anvil" },
 }
 local ENTRY = { CPos.New(94, 44), CPos.New(94, 48), CPos.New(94, 52) }
+local PLAYER_START = CPos.New(14, 48)
+local BUILDINGS = { "fc.hq", "fc.generator", "fc.processor", "fc.factory", "fc.muster", "fc.liftdeck", "fc.refit",
+    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire" }
+
+-- A point 6 cells short of the human player's nearest building, on the line toward the transport.
+local function dropPoint(from)
+    local goal, best = PLAYER_START, nil
+    for _, b in ipairs(Player.GetPlayer("Multi0").GetActorsByTypes(BUILDINGS)) do
+        local d = (b.Location - from).Length
+        if best == nil or d < best then goal, best = b.Location, d end
+    end
+    local d = from - goal
+    local len = math.max(1, d.Length)
+    return CPos.New(goal.X + math.floor(d.X * 6 / len + 0.5), goal.Y + math.floor(d.Y * 6 / len + 0.5))
+end
+
+-- Fill the transport, send it to the drop point, unload, then everyone attacks.
+local function dropTroops(transport, kinds, owner)
+    for _, kind in ipairs(kinds) do
+        transport.LoadPassenger(Actor.Create(kind, false, { Owner = owner }))
+    end
+    Trigger.OnPassengerExited(transport, function(_, passenger)
+        Trigger.AfterDelay(25, function() if not passenger.IsDead then passenger.Hunt() end end)
+    end)
+    transport.UnloadPassengers(dropPoint(transport.Location), 2)
+    transport.Hunt()
+end
 
 WorldLoaded = function()
     local enemy = Player.GetPlayer("Enemy")
@@ -56,7 +84,7 @@ WorldLoaded = function()
         n = n + 1
         local kinds = WAVES[(n - 1) % #WAVES + 1]
         local cycle = math.floor((n - 1) / #WAVES)
-        local units = {}
+        local units, aboard = {}, 0
         for r = 1, scale + cycle do
             for i, kind in ipairs(kinds) do
                 local cell = ENTRY[(i + r) % #ENTRY + 1]
@@ -64,11 +92,17 @@ WorldLoaded = function()
                 if kind == "fc.skimmer" or kind == "fc.anvil" then
                     init.CenterPosition = Map.CenterOfCell(cell) + WVec.New(0, 0, Actor.CruiseAltitude(kind))
                 end
-                units[#units + 1] = Actor.Create(kind, true, init)
+                local unit = Actor.Create(kind, true, init)
+                units[#units + 1] = unit
+                if kind == "fc.sagger" and kinds.cargo then
+                    aboard = aboard + #kinds.cargo
+                    dropTroops(unit, kinds.cargo, enemy)
+                else
+                    unit.Hunt()
+                end
             end
         end
-        Media.DisplayMessage("Enemy wave " .. n .. ": " .. #units .. " units incoming from the east.", "Sandbox")
-        Utils.Do(units, function(u) u.Hunt() end)
+        Media.DisplayMessage("Enemy wave " .. n .. ": " .. (#units + aboard) .. " units incoming from the east.", "Sandbox")
         Trigger.AfterDelay(DateTime.Minutes(3), wave)
     end
     Trigger.AfterDelay(DateTime.Minutes(5), wave)

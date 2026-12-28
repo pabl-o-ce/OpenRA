@@ -4,11 +4,14 @@ Generates a 128x128 lab map under .work (8 parallel arenas, game speed fastest) 
 rules. Every unordered pair of combat units fights at ~BUDGET credits a side, then each unit type attacks
 a lone FC.FACTORY. Costs are read from the rules files listed in mod.yaml. The only lab actor is
 DUEL.SIEGE (FC.SIEGE braced from the start, because Lua cannot issue the deploy order).
+--only UNIT runs just the fights with that unit; --base RESULTS takes every other result from an earlier
+results.json (only sound if no value of those units changed since). The report names both sources.
 Writes results.json and report.md next to the run. Runner: tools/check_aircraft_lab.py run().
 """
 import argparse
 import datetime
 import json
+from pathlib import Path
 import re
 import struct
 
@@ -17,7 +20,7 @@ from check_aircraft_gameplay import utility_checks
 
 MOD = lab.MOD
 UNITS = ['fc.trooper', 'fc.breacher', 'fc.scout', 'fc.tank', 'fc.cinder', 'fc.lance', 'fc.siege', 'fc.flue',
-         'fc.skimmer', 'fc.anvil', 'fc.barge']
+         'fc.sagger', 'fc.skimmer', 'fc.anvil', 'fc.barge']
 AIR = {'fc.skimmer', 'fc.anvil', 'fc.barge'}
 SHORT = {u: u.split('.')[1].capitalize() for u in UNITS}
 SIZE = 128
@@ -42,7 +45,33 @@ def costs():
     return found
 
 
-def fixture_for(budget, timeout, slots, cost):
+def add_partial_arguments(parser):
+    parser.add_argument('--only', choices=UNITS, help='run only the fights with this unit')
+    parser.add_argument('--base', type=lambda p: Path(p).resolve(), help='earlier results.json for all other fights')
+
+
+def merge(new, base, key, only, name, budget, timeout):
+    """Rows of `base` without `only`, unchanged, plus the new rows."""
+    if not base: return new[name]
+    old = json.loads(base.read_text())
+    if (old['budget'], old['timeout_s']) != (budget, timeout):
+        raise RuntimeError(f'{base} used another budget or timeout')
+    kept = [r for r in old[name] if only not in key(r)]
+    if any(only not in key(r) for r in new[name]): raise RuntimeError(f'{name}: a fight without {only} was run')
+    return kept + new[name]
+
+
+def source_line(only, base):
+    if not only: return []
+    rest = f'every other result is copied from {base.parent.name}' if base else 'no other fight was run'
+    return [f'Partial run: only the fights with {SHORT[only]} are new; {rest}.\n']
+
+
+def lua_only(only):
+    return f'ONLY = "{only}"\n' if only else ''
+
+
+def fixture_for(budget, timeout, slots, cost, only=None):
     def fixture(path):
         path.mkdir(parents=True, exist_ok=False)
         count = SIZE*SIZE
@@ -86,12 +115,12 @@ FluentMessages: pvphit|fluent/slice.ftl
         (path/'map.yaml').write_text(header + 'Actors:\n' + rules)
         units = ',\n'.join(f'  {{ id = "{u}", cost = {cost[u]}, air = {str(u in AIR).lower()}, '
                            f'siege = {str(u == "fc.siege").lower()} }}' for u in UNITS)
-        prefix = f'UNITS = {{\n{units}\n}}\nBUDGET = {budget}\nTIMEOUT = {timeout}\nSLOTS = {slots}\n'
+        prefix = f'UNITS = {{\n{units}\n}}\nBUDGET = {budget}\nTIMEOUT = {timeout}\nSLOTS = {slots}\n' + lua_only(only)
         (path/'duel-table.lua').write_text(prefix + (MOD/'tools/duel_table_lab.lua').read_text())
     return fixture
 
 
-def report(work, notes, budget, timeout):
+def report(work, notes, budget, timeout, only=None, base=None):
     duels, buildings = [], []
     for n in notes:
         f = n.split('|')
@@ -104,6 +133,9 @@ def report(work, notes, budget, timeout):
         elif f[0] == 'BUILDING':
             buildings.append(dict(unit=f[1], n=int(f[3]), value=int(f[4]), killed=f[5] == '1', hp_left=int(f[6]),
                                   seconds=round(int(f[7])/25, 1), foreign_hits=int(f[8])))
+    new = {'duels': duels, 'buildings': buildings}
+    duels = merge(new, base, lambda r: (r['a'], r['b']), only, 'duels', budget, timeout)
+    buildings = merge(new, base, lambda r: (r['unit'],), only, 'buildings', budget, timeout)
     (work/'results.json').write_text(json.dumps({'budget': budget, 'timeout_s': timeout, 'duels': duels,
                                                  'buildings': buildings}, indent=2)+'\n')
 
@@ -121,6 +153,7 @@ def report(work, notes, budget, timeout):
              'Cell = result for the **row** unit: W/L/D, then value-trade ratio (enemy value destroyed ÷ own value '
              'lost; >1 is a good trade), then fight length. ⏱ = hit the timeout. Siege rows are braced Sieges '
              'defending their spot. ⚠ = a unit from another fight dealt damage (cell not trustworthy).\n',
+             *source_line(only, base),
              '| row vs col | ' + ' | '.join(SHORT[u] for u in UNITS) + ' |',
              '|---|' + '---|'*len(UNITS)]
     for r in UNITS:
@@ -156,15 +189,17 @@ def main():
     parser.add_argument('--budget', type=int, default=5000)
     parser.add_argument('--timeout', type=int, default=150, help='game seconds per fight')
     parser.add_argument('--slots', type=int, default=8)
+    add_partial_arguments(parser)
     args = parser.parse_args()
+    if args.base and not args.only: parser.error('--base needs --only')
     work = MOD/'.work'/('duel-table-'+args.tag); work.mkdir(parents=True, exist_ok=False)
     utility_checks(work)
     cost = costs()
-    lab.run(work, 'duel-table-lab', fixture_for(args.budget, args.timeout, args.slots, cost), args.display,
+    lab.run(work, 'duel-table-lab', fixture_for(args.budget, args.timeout, args.slots, cost, args.only), args.display,
             args.seconds, {'scope': 'Private balance duel table; live rules; DUEL.SIEGE braced; no rule changes',
-                           'costs': cost})
+                           'costs': cost, 'only': args.only, 'base': str(args.base) if args.base else None})
     notes = json.loads((work/'checks.json').read_text())['notes']
-    print(report(work, notes, args.budget, args.timeout))
+    print(report(work, notes, args.budget, args.timeout, args.only, args.base))
 
 
 if __name__ == '__main__': main()
