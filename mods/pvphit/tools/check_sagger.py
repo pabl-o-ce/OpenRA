@@ -20,7 +20,7 @@ EXPECTED = {
     ('--resolved-rules', 'FC.SAGGER'): [
         '\tQueue: Vehicle', '\tBuildPaletteOrder: 25', '\tPrerequisites: ~fc.vehicles', '\tCost: 800',
         '\tHP: 32000', '\tType: Heavy', '\tLocomotor: tracked', '\tSpeed: 100', '\tTurnSpeed: 28',
-        '\tPauseOnCondition: loading', '\tRange: 5c0', '\tTurnSpeed: 40', '\tOffset: 19,0,0',
+        '\tPauseOnCondition: loading || being-captured', '\tRange: 5c0', '\tTurnSpeed: 40', '\tOffset: 19,0,0',
         '\tWeapon: FCSaggerGun', '\tLocalOffset: 485,59,712, 485,-59,712', '\tRecoil: 60', '\tRecoilRecovery: 9', 'Cargo:', '\tTypes: Infantry',
         '\tMaxWeight: 5', '\tLoadingCondition: loading', '\tLoadedCondition: loaded',
         'WithCargoPipsDecoration:', '\tImage: fc-sagger', '\tActor: fc.sagger.husk', '\tWeapon: FCHaulerDeath'],
