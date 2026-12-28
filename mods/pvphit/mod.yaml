@@ -145,6 +145,7 @@ Sequences:
 	pvphit|sequences/crucible-spire.yaml
 	pvphit|sequences/sagger.yaml
 	pvphit|sequences/sagger-death.yaml
+	pvphit|sequences/walls.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
