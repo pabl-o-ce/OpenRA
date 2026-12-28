@@ -23,3 +23,9 @@ FCSaggerGun:
 	Warhead@effect: CreateEffect
 		Explosions: piffs
 		ValidTargets: Ground, GroundActor
+
+# Own "hull breach" burst (owner accepted 2026-12-28). Keeps the Slag Hauler's sound until the audio pass.
+FCSaggerDeath:
+	Inherits: FCHaulerDeath
+	Warhead@effect: CreateEffect
+		Image: fc-sagger-death

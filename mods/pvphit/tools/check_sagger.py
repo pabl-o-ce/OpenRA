@@ -23,8 +23,10 @@ EXPECTED = {
         '\tPauseOnCondition: loading || being-captured', '\tRange: 5c0', '\tTurnSpeed: 40', '\tOffset: 19,0,0',
         '\tWeapon: FCSaggerGun', '\tLocalOffset: 485,59,712, 485,-59,712', '\tRecoil: 60', '\tRecoilRecovery: 9', 'Cargo:', '\tTypes: Infantry',
         '\tMaxWeight: 5', '\tLoadingCondition: loading', '\tLoadedCondition: loaded',
-        'WithCargoPipsDecoration:', '\tImage: fc-sagger', '\tActor: fc.sagger.husk', '\tWeapon: FCHaulerDeath'],
+        'WithCargoPipsDecoration:', '\tImage: fc-sagger', '\tActor: fc.sagger.husk', '\tWeapon: FCSaggerDeath', '\tEmptyWeapon: FCSaggerDeath'],
     ('--resolved-rules', 'FC.SAGGER.HUSK'): ['\tImage: fc-sagger-wreck', '\tLocomotor: tracked'],
+    ('--resolved-weapons', 'FCSaggerDeath'): [
+        '\tImage: fc-sagger-death', '\tImpactSounds: pvphit|audio/presentation/death-hauler.wav'],
     ('--resolved-weapons', 'FCSaggerGun'): [
         'ReloadDelay: 10', 'Range: 4c0', 'ValidTargets: Ground, GroundActor', 'Projectile: InstantHit',
         '\tBlockable: true', '\tSpread: 64', '\tDamage: 900', '\t\tNone: 120', '\t\tWood: 20', '\t\tLight: 40',

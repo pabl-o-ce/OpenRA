@@ -1,0 +1,147 @@
+{
+  "asset": "Kiln death burst fc-sagger-death",
+  "version": 1,
+  "issue": 25,
+  "status": "offline static artwork review only (gate S)",
+  "source": "art/source/effects/sagger-death.blend",
+  "source_sha256": "e6d7144ee3845e19b8704176a023e51fe3abe67a2e6908761e4f44916af8aaa0",
+  "renderer_scripts": {
+    "sagger_death_visuals.py": "f56402c96a49a0860ddee6fee520dffaf4201d81b764febef62bfa3dac158649",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_sagger_death.py": "2d5b8621021ffaaf80d61af33c8af84b76cae7a5b3c9af2dc73f5203d0c17e74",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "specs": {
+      "sagger-death": {
+        "frames": 12,
+        "facings": 1,
+        "frame_px": 128,
+        "tick_ms": 80
+      }
+    },
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "px_per_bu": 26.122448979591834,
+    "used_by": [
+      "FCSaggerDeath"
+    ],
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/sagger-death/000.png": {
+      "sha256": "d7f1610eee399a3af413498ef9d64e039b81f8b277b6f272db88d9715a5a08f8",
+      "rgba_sha256": "4da4938a0e3d381cf41431b997ae6f2a8a280cb882c38aa7c092b251006f9d76",
+      "alpha_bounds": [
+        48,
+        33,
+        84,
+        75
+      ],
+      "alpha_sum": 220098
+    },
+    "frames/sagger-death/002.png": {
+      "sha256": "33753130d20364b96b5951d4f92e1ecccb41a5fe51fa57369647ebfce7c124a6",
+      "rgba_sha256": "48a633a4d5caffa05d7fd684f3ab9a04ae0ba70f3d288de1e6da13a6a67a4fb1",
+      "alpha_bounds": [
+        34,
+        35,
+        94,
+        84
+      ],
+      "alpha_sum": 358323
+    },
+    "frames/sagger-death/004.png": {
+      "sha256": "fe4c269eddfe222c29fdd0f7228af5e10f2155fa910b2eb6139c23ed08a727d9",
+      "rgba_sha256": "02bb15cbb5cc8c3f0a0240a66812c44ec5b905943d86016370873b3e20f51c1d",
+      "alpha_bounds": [
+        34,
+        23,
+        94,
+        84
+      ],
+      "alpha_sum": 463000
+    },
+    "frames/sagger-death/006.png": {
+      "sha256": "d09c7e08e21b9f224c1e78dc23216f9ee6f763cd9eedf4edba0e2a1204694173",
+      "rgba_sha256": "c8b1039950a011ec01458f087f527269e178a851deb0c7ecba4459184cd249ec",
+      "alpha_bounds": [
+        28,
+        14,
+        102,
+        84
+      ],
+      "alpha_sum": 580125
+    },
+    "frames/sagger-death/008.png": {
+      "sha256": "436a4762bdb430cb681aa6908a7808bfec54e796f95c81fbaa085e94952bbd93",
+      "rgba_sha256": "bf37110ea017c697a646392b04a39fad87adc05f0306a838f28bead1e8affa44",
+      "alpha_bounds": [
+        15,
+        16,
+        118,
+        92
+      ],
+      "alpha_sum": 472506
+    },
+    "frames/sagger-death/011.png": {
+      "sha256": "86dae26689a19e7b84adb3e0cda4d6c36e1d2b563e1fea106ad790430fb420b0",
+      "rgba_sha256": "cca174dbd3b1ae6f4d31cf4e0b6cade68668a895e4ed06151c913576c7edca69",
+      "alpha_bounds": [
+        34,
+        10,
+        93,
+        84
+      ],
+      "alpha_sum": 27371
+    },
+    "heroes/sagger-death/004.png": {
+      "sha256": "9510624d47aa041a8b3740f423b67da9fc963e5091b2197df407f37574c30350",
+      "rgba_sha256": "8a9bb6d00e012de1d65b5d09b5aeb27d3674d5c2f720a9eccf70f5fa874a4386",
+      "alpha_bounds": [
+        137,
+        95,
+        373,
+        337
+      ],
+      "alpha_sum": 7411006
+    }
+  },
+  "boards": {
+    "design-review.png": "0670f6c7b26aa6e9c4b9dd04b98c1191c2d022f44b7cf659a2079d0b7ef840c7",
+    "in-context.png": "b41dcae6e8c72a22688916d4b3ff9cebfe7326c6fe2761680d704c4e0e000e4f",
+    "borrowed-vs-new.png": "ec705795fc1bf7c694586d569b06eb8e221e31c5728a05e343b534472b2d1261"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/sagger/frames/04.png": "e78ae9c86da2a7f2a4b786d7e0e67141e153740a4519ccd54885bcfbe4ee3cff",
+    "art/sagger-runtime/wreck.png": "ca618bff5f8e041e01fd5a7ce6c94d38e17deb7cf5af74a87cb252f6a7e60304",
+    "art/motion-effects/hauler-death.png": "d76263953a79f338f4bbb83051367830e870da7bba8391989f3bd3896c1c2f6e"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "no_ownership_mask_pixels": true,
+    "last_over_peak_alpha": 0.047,
+    "saved_source_rgba_matches": [
+      "frames/sagger-death/002.png",
+      "frames/sagger-death/006.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "limitations": [
+    "Key frames only; full frame set, GIF and timing are gate A",
+    "Boards are illustrative composites, not engine captures",
+    "Sound stays the Slag Hauler's; runtime wiring is step G"
+  ]
+}

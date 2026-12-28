@@ -1,0 +1,49 @@
+{
+  "asset": "Kiln death burst fc-sagger-death",
+  "issue": 25,
+  "source": "art/source/effects/sagger-death.blend",
+  "source_sha256": "e6d7144ee3845e19b8704176a023e51fe3abe67a2e6908761e4f44916af8aaa0",
+  "renderer_scripts": {
+    "sagger_death_visuals.py": "f56402c96a49a0860ddee6fee520dffaf4201d81b764febef62bfa3dac158649",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "animation_manifest_sha256": "a5c8ce9a52107868451de13415d3555ce192f79a59429dd3a1f3e3563e343881",
+  "packer_sha256": "bc71dc23495b4fa22202b5ff9f420e1d19ad518f7daae89cd55ee228b34990fc",
+  "frames": {
+    "frames/sagger-death/000.png": "2c9504979deb57d5be0c59b65fbcb0426d13f2943f3c79c36d64cc3bd6d5ad6b",
+    "frames/sagger-death/001.png": "a58bbcf1f8dad8a413bf94ebc422cf5d2b059ad0c5fd60d78a0bed2e0c178be0",
+    "frames/sagger-death/002.png": "f56bc7c7763d18e87041f055c685707594ff6e3d0793aae940bf154e45937ae6",
+    "frames/sagger-death/003.png": "517039d3a6b7dd844c7673986bb601a0595dab87440482536ae52759502e3768",
+    "frames/sagger-death/004.png": "467223327e595d294439e0db0e03a5f5c241d037f588901a5ed8361521302755",
+    "frames/sagger-death/005.png": "5f52f4c5e34e7cc30d54a986808c17d3cd89755cb26b9c13adf197a65284e4c8",
+    "frames/sagger-death/006.png": "bdc64bf94918a4aeb1c96a1ac412327715e5eb9a37eabe6d7ece0ce91ba66956",
+    "frames/sagger-death/007.png": "d480ebac4e1ac3f62ee4d83c59c3cbf2d1ddc3d6e10f6aebf699af962a75d118",
+    "frames/sagger-death/008.png": "e0b8facb21e5dfbafd109ecb811c0a131bd71af679437d395c416160e1cd372c",
+    "frames/sagger-death/009.png": "1147d7bbb8b9e833e5a299f1716753f0701e13a98f588ca5d45302f5eb16a5ac",
+    "frames/sagger-death/010.png": "8f533bfe7e63068ce12335c8dff9503c4c2eaf83414ac710bbf47d41c14cc190",
+    "frames/sagger-death/011.png": "dd48f71582783065fcd5d0f51ad2a81fe8daee33920b2114e339acbd62d1f055"
+  },
+  "sheets": {
+    "death.png": "448f70d8f3dfabc90f47e7490b82189426d91833949b1ce290e86b0bbf204b02"
+  },
+  "sequences_sha256": "d65ed2cf35281cd25773b2edb64e9cace6d79006cab8dcb5a1d965a1edf64fdd",
+  "mod_yaml": "registered",
+  "contract": {
+    "image": "fc-sagger-death",
+    "frames": 12,
+    "frame_px": 128,
+    "tick_ms": 80,
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "facings": 1,
+    "columns": 8,
+    "used_by": [
+      "FCSaggerDeath"
+    ]
+  }
+}

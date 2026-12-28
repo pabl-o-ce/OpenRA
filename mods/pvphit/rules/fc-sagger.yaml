@@ -1,8 +1,7 @@
 # Sagger Troop Carrier (GitHub #25). Values: owner-accepted step R table (2026-12-24), provisional
 # until playtest. Geometry measured at step A (art/sagger-animation/export-manifest.json).
 # Tracked armored transport on the K-6 chassis traits: five soldiers aboard and a light anti-infantry
-# gun in its own turret. Passengers die with it (no EjectOnDeath). Death burst borrowed from the Hauler
-# until the Sagger's own burst passes its S and A gates.
+# gun in its own turret. Passengers die with it (no EjectOnDeath).
 
 FC.SAGGER:
 	Inherits: FC.TANK
@@ -63,8 +62,8 @@ FC.SAGGER:
 	SpawnActorOnDeath:
 		Actor: fc.sagger.husk
 	FireWarheadsOnDeath:
-		Weapon: FCHaulerDeath
-		EmptyWeapon: FCHaulerDeath
+		Weapon: FCSaggerDeath
+		EmptyWeapon: FCSaggerDeath
 
 FC.SAGGER.HUSK:
 	Inherits: FC.TANK.HUSK

@@ -1,0 +1,38 @@
+{
+  "running": false,
+  "mode": "frames",
+  "done": 12,
+  "total": 12,
+  "error": null,
+  "outputs": [
+    "frames/sagger-death/000.png",
+    "frames/sagger-death/001.png",
+    "frames/sagger-death/002.png",
+    "frames/sagger-death/003.png",
+    "frames/sagger-death/004.png",
+    "frames/sagger-death/005.png",
+    "frames/sagger-death/006.png",
+    "frames/sagger-death/007.png",
+    "frames/sagger-death/008.png",
+    "frames/sagger-death/009.png",
+    "frames/sagger-death/010.png",
+    "frames/sagger-death/011.png"
+  ],
+  "specs": {
+    "sagger-death": [
+      12,
+      1,
+      128,
+      80
+    ]
+  },
+  "px_per_bu": 26.122448979591834,
+  "source_sha256": "e6d7144ee3845e19b8704176a023e51fe3abe67a2e6908761e4f44916af8aaa0",
+  "scripts": {
+    "sagger_death_visuals.py": "f56402c96a49a0860ddee6fee520dffaf4201d81b764febef62bfa3dac158649",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1"
+}

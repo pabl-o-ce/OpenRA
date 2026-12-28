@@ -1,0 +1,8 @@
+{
+  "baseline": ".work/sagger-death-baseline-2026-12-28/baseline.json",
+  "baseline_sha256": "948c33fd39dea60b8d6babed023e7eb0e77f9cd0adc617a126d35c6b1abc483c",
+  "baseline_commit": "66f39e700ed2624cf758ad3fbff1e648d03c92ee",
+  "preexisting_files_checked": 13001,
+  "changed": [],
+  "runtime_changed": false
+}

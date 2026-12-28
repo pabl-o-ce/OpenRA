@@ -1,0 +1,186 @@
+{
+  "asset": "Kiln death burst fc-sagger-death",
+  "version": 1,
+  "issue": 25,
+  "status": "offline animation review only (gate A)",
+  "source": "art/source/effects/sagger-death.blend",
+  "source_sha256": "e6d7144ee3845e19b8704176a023e51fe3abe67a2e6908761e4f44916af8aaa0",
+  "renderer_scripts": {
+    "sagger_death_visuals.py": "f56402c96a49a0860ddee6fee520dffaf4201d81b764febef62bfa3dac158649",
+    "kiln_weapon_fx_visuals.py": "278616306ba50e8ce0f97e861e17fb521206706b6e3f463da0dc451191a57793",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_sagger_death_animation.py": "a2ebb898eb5eaff58853eaeb7644a9e3ef67e8d0ba18fa1667bebb7b6370b4c5",
+    "review_sagger_death.py": "2d5b8621021ffaaf80d61af33c8af84b76cae7a5b3c9af2dc73f5203d0c17e74",
+    "review_kiln_weapon_fx.py": "8b406f4a014f159fe7074132fc6c529706bc7286ed9ac9e6f6a88af0dc7f3fba",
+    "review_kiln_weapon_fx_animation.py": "23d127a639d840294024302a79f11125775900719da62caffbebd4b0a8c5ce2e",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "frames": 12,
+    "frame_px": 128,
+    "tick_ms": 80,
+    "scale": 0.5,
+    "offset": [
+      0,
+      0
+    ],
+    "used_by": [
+      "FCSaggerDeath"
+    ],
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/sagger-death/000.png": {
+      "sha256": "2c9504979deb57d5be0c59b65fbcb0426d13f2943f3c79c36d64cc3bd6d5ad6b",
+      "rgba_sha256": "4da4938a0e3d381cf41431b997ae6f2a8a280cb882c38aa7c092b251006f9d76",
+      "alpha_bounds": [
+        48,
+        33,
+        84,
+        75
+      ],
+      "alpha_sum": 220098
+    },
+    "frames/sagger-death/001.png": {
+      "sha256": "a58bbcf1f8dad8a413bf94ebc422cf5d2b059ad0c5fd60d78a0bed2e0c178be0",
+      "rgba_sha256": "a10d761e304a17ecc6f69a3b837f08ac2ad0a6bb92ce60686383eb3bf537dd33",
+      "alpha_bounds": [
+        40,
+        33,
+        87,
+        80
+      ],
+      "alpha_sum": 271251
+    },
+    "frames/sagger-death/002.png": {
+      "sha256": "f56bc7c7763d18e87041f055c685707594ff6e3d0793aae940bf154e45937ae6",
+      "rgba_sha256": "48a633a4d5caffa05d7fd684f3ab9a04ae0ba70f3d288de1e6da13a6a67a4fb1",
+      "alpha_bounds": [
+        34,
+        35,
+        94,
+        84
+      ],
+      "alpha_sum": 358323
+    },
+    "frames/sagger-death/003.png": {
+      "sha256": "517039d3a6b7dd844c7673986bb601a0595dab87440482536ae52759502e3768",
+      "rgba_sha256": "30b2117ddbd4f50f53693fbae71177df70adc8ed30dbc5a269beb0a71f6c9054",
+      "alpha_bounds": [
+        34,
+        28,
+        94,
+        84
+      ],
+      "alpha_sum": 388730
+    },
+    "frames/sagger-death/004.png": {
+      "sha256": "467223327e595d294439e0db0e03a5f5c241d037f588901a5ed8361521302755",
+      "rgba_sha256": "02bb15cbb5cc8c3f0a0240a66812c44ec5b905943d86016370873b3e20f51c1d",
+      "alpha_bounds": [
+        34,
+        23,
+        94,
+        84
+      ],
+      "alpha_sum": 463000
+    },
+    "frames/sagger-death/005.png": {
+      "sha256": "5f52f4c5e34e7cc30d54a986808c17d3cd89755cb26b9c13adf197a65284e4c8",
+      "rgba_sha256": "66305c0098c3793e24c946c64d47960393920b03e628cd2944787b663cae8ecd",
+      "alpha_bounds": [
+        34,
+        20,
+        96,
+        84
+      ],
+      "alpha_sum": 541119
+    },
+    "frames/sagger-death/006.png": {
+      "sha256": "bdc64bf94918a4aeb1c96a1ac412327715e5eb9a37eabe6d7ece0ce91ba66956",
+      "rgba_sha256": "c8b1039950a011ec01458f087f527269e178a851deb0c7ecba4459184cd249ec",
+      "alpha_bounds": [
+        28,
+        14,
+        102,
+        84
+      ],
+      "alpha_sum": 580125
+    },
+    "frames/sagger-death/007.png": {
+      "sha256": "d480ebac4e1ac3f62ee4d83c59c3cbf2d1ddc3d6e10f6aebf699af962a75d118",
+      "rgba_sha256": "48b1c68e97641dd0546af57801816a04f44b8a41a06d9d0bbba6a462cc1f27a4",
+      "alpha_bounds": [
+        22,
+        11,
+        111,
+        84
+      ],
+      "alpha_sum": 551031
+    },
+    "frames/sagger-death/008.png": {
+      "sha256": "e0b8facb21e5dfbafd109ecb811c0a131bd71af679437d395c416160e1cd372c",
+      "rgba_sha256": "bf37110ea017c697a646392b04a39fad87adc05f0306a838f28bead1e8affa44",
+      "alpha_bounds": [
+        15,
+        16,
+        118,
+        92
+      ],
+      "alpha_sum": 472506
+    },
+    "frames/sagger-death/009.png": {
+      "sha256": "1147d7bbb8b9e833e5a299f1716753f0701e13a98f588ca5d45302f5eb16a5ac",
+      "rgba_sha256": "88d606671eb7d49e3c0eb2211577ab916d99e6bcb29f0e6cb86dbae9d1fb07d8",
+      "alpha_bounds": [
+        11,
+        13,
+        124,
+        103
+      ],
+      "alpha_sum": 379226
+    },
+    "frames/sagger-death/010.png": {
+      "sha256": "8f533bfe7e63068ce12335c8dff9503c4c2eaf83414ac710bbf47d41c14cc190",
+      "rgba_sha256": "d9fb9efc3d9f14d2a9d632a38179755388426ee672f4bc9cfe07d1d7f95b88ce",
+      "alpha_bounds": [
+        34,
+        10,
+        93,
+        84
+      ],
+      "alpha_sum": 236110
+    },
+    "frames/sagger-death/011.png": {
+      "sha256": "dd48f71582783065fcd5d0f51ad2a81fe8daee33920b2114e339acbd62d1f055",
+      "rgba_sha256": "cca174dbd3b1ae6f4d31cf4e0b6cade68668a895e4ed06151c913576c7edca69",
+      "alpha_bounds": [
+        34,
+        10,
+        93,
+        84
+      ],
+      "alpha_sum": 27371
+    }
+  },
+  "gifs": {
+    "sagger-death.gif": "20769c4b2cdd49c9fcdb26c12048810bff161d8e1b819cf133f231916fe13c9a",
+    "sagger-death-4x.gif": "bc257db6e858b043127f7d295dc74c00da389e08468492143fbf835745f2c4d3"
+  },
+  "checks": {
+    "s_key_frames_identical": 6,
+    "no_held_frames": true,
+    "fades": {
+      "sagger-death": 0.047
+    },
+    "no_ownership_mask_pixels": true,
+    "reproduction_rgba_identical": true
+  },
+  "runtime_changed": false,
+  "in_game_verified": false
+}
