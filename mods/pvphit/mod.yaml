@@ -149,6 +149,7 @@ Sequences:
 	pvphit|sequences/sagger-death.yaml
 	pvphit|sequences/walls.yaml
 	pvphit|sequences/dynamo-hall.yaml
+	pvphit|sequences/slag-silo.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml

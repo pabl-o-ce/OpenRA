@@ -1,0 +1,115 @@
+{
+  "asset": "Slag Silo runtime (FC.SILO, fc-silo)",
+  "issue": 28,
+  "source": "art/source/slag-silo/silo-animated.blend",
+  "source_sha256": "ef79892f013edafce6a8e77b67754a3e356f992f7d2d00aebffb044f3c336dfc",
+  "renderer_scripts": {
+    "flak_animation.py": "0c05327a1cf6de7d3b011819a291ac06a4ab8845556b4edbfec085e8accc76f9",
+    "flak_visuals.py": "f0f85dae750baf820237371472673ecb8452713c5c0064a5fa40f31258e95a26",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e",
+    "silo_visuals.py": "823cd7a04d00e6d5edbfa8f9963481998abc60b14c1304809ff06bb6d7a007a6",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "silo_animation.py": "79c4b7140746d4f24d39709032c23ec2e54cd8e9e50b6e3d2be018100be2e5c8"
+  },
+  "animation_manifest_sha256": "abf8c026e2f86fa3efea5aeb10b7839f74e571741ec8dd213f232cca17182c0f",
+  "packer_sha256": "92b73eec26d7dc1b5bf8eccc1ef3b5c636b38f29fa051ce7bd6a638ef032e52e",
+  "frames": {
+    "frames/stages/00/00.png": "a9bf886f7834b6bdab70bad3dc45f31f268b239b10850065657630b3bcaac71e",
+    "frames/stages/00/01.png": "8df8f1a5e4e5ce13195fe816fb6d8e5519d8b2476b92c61d7af51ef9838e0a4e",
+    "frames/stages/00/02.png": "87b7f1926df76e9c65184e247d019f99d74ca20444ca3757478daab456c71d6d",
+    "frames/stages/00/03.png": "76dddf4d881ff3b4811cf4c4ab5300f3065f87ad44418310933b6c118abef8fc",
+    "frames/stages/00/04.png": "9ba23956c6f5c8933d1d30fb62b094539aebd23b8a797fea9db0385d0b59ed72",
+    "frames/stages/00/05.png": "d73433f23f650a6a1c1f6fa26f25b4fc97d3a1ecb4477342b4df9b224235b8b8",
+    "frames/stages/00/06.png": "718fe8702bf67b36780548d5b80b33ef4ada5ec80e170868f6ec93c100ec8f9f",
+    "frames/stages/00/07.png": "f597de43d8a0d243bccdb2444db2d3ae5a9ca76dbdbfc7403e528f720a453bbe",
+    "frames/stages/00/08.png": "10a308be751d504537f51ff53c8c854439361de436a2a247f807548e1acb6b22",
+    "frames/damaged-stages/00/00.png": "37db150a3acb26e1129912f82283f657033359861b268eb5f7f45cbc883aa343",
+    "frames/damaged-stages/00/01.png": "919e29a1f5e0a670d2f1ccf94384a0badbfd17b138c885ffe610cc2a37440939",
+    "frames/damaged-stages/00/02.png": "887d9dc875cbae09602e022b411c978afdf0bf2f0db55a0d746a59fa8470a1b4",
+    "frames/damaged-stages/00/03.png": "cd85fc304d6107ea444d954599b696cb7b2ab9b49f79d31f33287756047102e4",
+    "frames/damaged-stages/00/04.png": "61164dbb68ef9c2cf873a4a305d0ec40a87089bb5f13f5a48dbb115c5b4b7fcd",
+    "frames/damaged-stages/00/05.png": "eebe96c37110be09c7e3e40325c78a7559069d2c00cad04941a3541098d3c4c0",
+    "frames/damaged-stages/00/06.png": "19c0efa1372fb95847b760a77570dbfcfbc9cafda21fa4ef3e71d6ae20b98d2b",
+    "frames/damaged-stages/00/07.png": "ebb91fd3c52182580704de988f15e33916bb1b10e1d01a9d2883a43c506a844f",
+    "frames/damaged-stages/00/08.png": "7eefb0e6d1a570957867b83cea271e431677db88f8eb0fae82b0b9460ed640e7",
+    "frames/make/00/00.png": "ba09fcb0b9ecab377a13030012a678df79e3caefbb1bb1c3f5ae7b21754b521c",
+    "frames/make/00/01.png": "792ee34386acb4f1480883d1214bad8ea72e57ad084c2de1a0e3157b80ddb0c0",
+    "frames/make/00/02.png": "803902f851a0215ba9aaae3c8b6fb304ea0b4b85c2bd9383ec247f67e65c4416",
+    "frames/make/00/03.png": "580733847ee64440274a014ce643d800564548408b01071c1c63b30b1c2a0b56",
+    "frames/make/00/04.png": "97799449f0ea54f8de4dbd90dc3257c81722e2d492cfadbe3645b9c66226ebac",
+    "frames/make/00/05.png": "a1b9dd7ef015f4dc32a10d0f04cd26f77e201bfbd1b663f87e7e98ced4e1615f",
+    "frames/make/00/06.png": "4f2455d8809ecd7aeb1661497004d329e8e57c998f99977ef685004b03be908c",
+    "frames/make/00/07.png": "867a253c7619a7aba9dc7f87e2ffa68eda6d11add239d6717de5f4ff28d4cc88",
+    "frames/make/00/08.png": "a7eba72a7b592c88e1828f76dcf6329d9f24ef5718df79e5a86f49e13011ce24",
+    "frames/make/00/09.png": "9ab1bbb1b40e0e7979e27049e7a0aff13376138df04893ae2e45fbefde554bbc",
+    "frames/make/00/10.png": "91ca9a129b94ccf61ceaced32dab88d18ba8d7f397d3cdd59d8419148ab55a21",
+    "frames/make/00/11.png": "289b7fda9bafe2fdb25bbf99551603b1e606bfb293e267a3dd087390415bd557"
+  },
+  "sheets": {
+    "stages.png": "e086bd282a82645d211943667b4a3f4823e5d1369aabdefcd12b6f4c1272a00e",
+    "damaged-stages.png": "631bd67386bd8ec34adbd5db374208c52df9bb807ed2b6ff61a2f713d0152456",
+    "make.png": "73c342891909aee707fd0f193edfd9c92bf114b2f349cf2b0587c2d6fc6873e5",
+    "icon.png": "98dddcf67fe8d5bd86d3bc7ddecd00b0664b985011d65bf2a9e62b38e9464c52"
+  },
+  "sequences_sha256": "3f36b481ba06641298111f60781b05e97627d1b781926b68517bcedefe6b0430",
+  "mod_yaml": "sequences/slag-silo.yaml registered",
+  "substitutions": {},
+  "mask_pixels_per_cell": {
+    "stages": [
+      276,
+      276,
+      276,
+      276,
+      276,
+      276,
+      276,
+      275,
+      274
+    ],
+    "damaged-stages": [
+      278,
+      276,
+      276,
+      277,
+      276,
+      276,
+      276,
+      276,
+      276
+    ],
+    "make": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      121,
+      278,
+      275,
+      272,
+      276,
+      276
+    ]
+  },
+  "contract": {
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "frame_px": 256,
+    "columns": 8,
+    "layers": {
+      "stages": 9,
+      "damaged-stages": 9,
+      "make": 12
+    },
+    "tick_ms": {
+      "make": 100
+    },
+    "icon": "fill level 5, 60x44 on #20272c, 64x48"
+  }
+}
