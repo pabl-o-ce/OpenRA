@@ -1,0 +1,69 @@
+{
+  "running": false,
+  "mode": "sprites",
+  "done": 30,
+  "total": 30,
+  "error": null,
+  "outputs": [
+    "frames/stages/00/00.png",
+    "frames/stages/00/01.png",
+    "frames/stages/00/02.png",
+    "frames/stages/00/03.png",
+    "frames/stages/00/04.png",
+    "frames/stages/00/05.png",
+    "frames/stages/00/06.png",
+    "frames/stages/00/07.png",
+    "frames/stages/00/08.png",
+    "frames/damaged-stages/00/00.png",
+    "frames/damaged-stages/00/01.png",
+    "frames/damaged-stages/00/02.png",
+    "frames/damaged-stages/00/03.png",
+    "frames/damaged-stages/00/04.png",
+    "frames/damaged-stages/00/05.png",
+    "frames/damaged-stages/00/06.png",
+    "frames/damaged-stages/00/07.png",
+    "frames/damaged-stages/00/08.png",
+    "frames/make/00/00.png",
+    "frames/make/00/01.png",
+    "frames/make/00/02.png",
+    "frames/make/00/03.png",
+    "frames/make/00/04.png",
+    "frames/make/00/05.png",
+    "frames/make/00/06.png",
+    "frames/make/00/07.png",
+    "frames/make/00/08.png",
+    "frames/make/00/09.png",
+    "frames/make/00/10.png",
+    "frames/make/00/11.png"
+  ],
+  "source_sha256": "ef79892f013edafce6a8e77b67754a3e356f992f7d2d00aebffb044f3c336dfc",
+  "static_source_sha256": "2ee8970c7fb0a81f7a4b6d599d2c6b0bb2c82bc6f43bfd8c5dd82e79395557cb",
+  "scripts": {
+    "flak_animation.py": "0c05327a1cf6de7d3b011819a291ac06a4ab8845556b4edbfec085e8accc76f9",
+    "flak_visuals.py": "f0f85dae750baf820237371472673ecb8452713c5c0064a5fa40f31258e95a26",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e",
+    "silo_visuals.py": "823cd7a04d00e6d5edbfa8f9963481998abc60b14c1304809ff06bb6d7a007a6",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d",
+    "silo_animation.py": "79c4b7140746d4f24d39709032c23ec2e54cd8e9e50b6e3d2be018100be2e5c8"
+  },
+  "blender": "5.3.1",
+  "layers": {
+    "stages": [
+      1,
+      9
+    ],
+    "damaged-stages": [
+      1,
+      9
+    ],
+    "make": [
+      1,
+      12
+    ]
+  },
+  "tick_ms": {
+    "make": 100
+  }
+}
