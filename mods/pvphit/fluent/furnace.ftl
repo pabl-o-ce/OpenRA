@@ -96,3 +96,8 @@ actor-fc-dynamo =
     .description =
         Supplies 200 power to the foundry.
         Also counts as a Pressure Generator for construction.
+actor-fc-silo =
+    .name = Slag Silo
+    .description =
+        Stores 3000 extra slag. The gauge shows how full your total storage is.
+        Uses 10 power. Stored slag is lost if the silo is destroyed.

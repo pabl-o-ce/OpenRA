@@ -24,6 +24,7 @@ ENEMY_BASE = [  # (actor, x, y) top-left cells; footprints checked by hand to no
     ('fc.liftdeck', 87, 52), ('fc.refit', 87, 56), ('fc.lab', 82, 56),
     ('fc.generator', 87, 42), ('fc.generator', 87, 45), ('fc.generator', 87, 48),
     ('fc.dynamo', 90, 45),  # Dynamo Hall (#27 step G) in place of two generators; same power (520 vs 490)
+    ('fc.silo', 85, 41),    # Slag Silo (#28 step G) beside the processor; base power 520 vs 500
     ('fc.flak', 78, 44), ('fc.flak', 78, 48), ('fc.flak', 80, 58),
     ('fc.spire', 79, 46), ('fc.spire', 80, 55),  # Crucible Spire (#22 step G)
 ]
@@ -72,7 +73,7 @@ local WAVES = {
 local ENTRY = { CPos.New(94, 44), CPos.New(94, 48), CPos.New(94, 52) }
 local PLAYER_START = CPos.New(14, 48)
 local BUILDINGS = { "fc.hq", "fc.generator", "fc.processor", "fc.factory", "fc.muster", "fc.liftdeck", "fc.refit",
-    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire", "fc.dynamo" }
+    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire", "fc.dynamo", "fc.silo" }
 
 -- A point 6 cells short of the human player's nearest building, on the line toward the transport.
 local function dropPoint(from)

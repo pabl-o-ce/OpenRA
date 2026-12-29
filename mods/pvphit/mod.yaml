@@ -112,6 +112,7 @@ Rules:
 	pvphit|rules/fc-sagger.yaml
 	pvphit|rules/fc-walls.yaml
 	pvphit|rules/fc-dynamo.yaml
+	pvphit|rules/fc-silo.yaml
 
 Sequences:
 	ra|sequences/ships.yaml

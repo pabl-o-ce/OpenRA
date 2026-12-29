@@ -1,0 +1,46 @@
+# Slag Silo, storage building (GitHub #28). Owner-accepted step R values, 2026-12-29.
+# The gauge shows the player's total storage, so every silo shows the same level; it replaces the idle loop.
+# Low power does not affect storage. No build area (cheap silos can't creep the base) and not needed for short game.
+# Art: tools/pack_silo.py into sequences/slag-silo.yaml.
+
+FC.SILO:
+	Inherits: ^FCBUILDING
+	Inherits@shape: ^1x1Shape
+	-GivesBuildableArea:
+	-MustBeDestroyed:
+	-WithSpriteBody:
+	WithResourceLevelSpriteBody:
+		Sequence: stages
+	WithResourceStoragePipsDecoration:
+		Position: BottomLeft
+		Margin: 4, 3
+		RequiresSelection: true
+		PipCount: 5
+		FullSequence: pip-yellow
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 22
+		Prerequisites: fc.processor, ~fc.hq
+		Description: actor-fc-silo.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 150
+	Tooltip:
+		Name: actor-fc-silo.name
+	Health:
+		HP: 30000
+	Building:
+		Dimensions: 1,1
+		Footprint: x
+	StoresPlayerResources:
+		Capacity: 3000
+	Power:
+		Amount: -10
+	RevealsShroud:
+		Range: 4c0
+	RenderSprites:
+		Image: fc-silo
+	Selectable:
+		Bounds: 1024,1720,0,-256
+		DecorationBounds: 1024,1720,0,-256
