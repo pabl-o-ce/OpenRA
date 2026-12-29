@@ -1,0 +1,7 @@
+{
+  "baseline": ".work/silo-s-baseline-2026-12-29/baseline.json",
+  "baseline_sha256": "357dea70f457907827edcf047cbdcfc8f42c87c7c9b5b751d7426b454e4d632f",
+  "preexisting_files_checked": 13438,
+  "changed_intentional": [],
+  "runtime_changed": false
+}
