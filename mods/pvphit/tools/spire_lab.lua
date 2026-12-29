@@ -18,13 +18,13 @@ local HOME = CPos.New(40, 36)
 local HEAVY_HIT, INFANTRY_HIT = 10200, 3400      -- 8500 x Heavy 120 / None 40
 local TANK_HP, TROOPER_HP = 46000, 6000
 
--- 1. The building queue starts fc.spire with Factory + HQ; completion spends exactly 1200.
+-- 1. The defense queue starts fc.spire with Factory + HQ; completion spends exactly 1200.
 local function produce(nextStep)
     local cash = p.Cash
     p.Build({ "fc.spire" })
     Trigger.AfterDelay(2, function()
         if failed then return end
-        check(p.IsProducing("fc.spire"), "building queue accepts fc.spire with Factory and HQ")
+        check(p.IsProducing("fc.spire"), "defense queue accepts fc.spire with Factory and HQ")
     end)
     local waited = 0
     local function poll()
@@ -61,14 +61,14 @@ local function gaps(times)
     return out
 end
 
--- 3. vs Heavy: out of range at 9 cells; at 6 cells 10200 per hit in volleys of 3; the K-6 dies on hit 5.
+-- 3. vs Heavy: out of range at 10 cells; at 6 cells 10200 per hit in volleys of 3; the K-6 dies on hit 5.
 local function heavy(spire, nextStep)
-    local tank = Actor.Create("fc.tank", true, { Owner = blue, Location = CPos.New(HOME.X + 9, HOME.Y), Facing = Angle.West })
+    local tank = Actor.Create("fc.tank", true, { Owner = blue, Location = CPos.New(HOME.X + 10, HOME.Y), Facing = Angle.West })
     tank.Stance = "HoldFire"
     local log = watch(tank, spire)
     look(CPos.New(HOME.X + 4, HOME.Y))
     later(5, function()
-        check(#log.hits == 0, "K-6 at 9 cells is outside the 7c0 arc range (" .. #log.hits .. " hits)")
+        check(#log.hits == 0, "K-6 at 10 cells is outside the 8c512 arc range (" .. #log.hits .. " hits)")
         tank.Move(CPos.New(HOME.X + 6, HOME.Y))
         local shots = 0
         Trigger.OnDamaged(tank, function(_, attacker, amount)

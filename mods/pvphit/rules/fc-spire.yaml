@@ -16,7 +16,7 @@ FC.SPIRE:
 	-AcceptsDeliveredCash:
 	-CommandBarBlacklist:
 	Buildable:
-		Queue: Building
+		Queue: Defense
 		BuildPaletteOrder: 50
 		Prerequisites: fc.factory, ~fc.hq
 		Description: actor-fc-spire.description
@@ -36,7 +36,7 @@ FC.SPIRE:
 	Power:
 		Amount: -80
 	RevealsShroud:
-		Range: 8c0
+		Range: 9c512
 	# Emitter bead on the crown, measured on the G lab recording (26 px above the footprint centre at 24 px/cell).
 	Armament:
 		Weapon: FCSpireArc

@@ -66,8 +66,8 @@ actor-fc-facility =
 actor-fc-gatewatch =
     .name = Gatewatch Twin Sentry
     .description = Powered perimeter defense with paired ballistic guns.
-        Strong vs. light vehicles. Weak vs. heavy armor and buildings.
-        Cannot target aircraft. Requires power.
+        Strong vs. light vehicles and infantry. Medium vs. heavy armor.
+        Weak vs. buildings. Cannot target aircraft. Requires power.
 actor-fc-spire =
     .name = Crucible Spire
     .description = Induction tower that charges and releases arcs at ground targets.
@@ -91,8 +91,3 @@ actor-fc-fender =
     .description =
         Light barrier. Stops infantry and wheeled vehicles.
         Tracked vehicles can crush it. Does not stop shots.
-actor-fc-baffle =
-    .name = Baffle Wall
-    .description =
-        Heavy firebrick wall. Stops infantry and most vehicles.
-        Blocks direct shots, including your own.

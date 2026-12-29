@@ -1,10 +1,11 @@
-# Flak Stack anti-air cannon (air targets only). Existing weapon definitions are unchanged.
+# Flak Stack anti-air cannon (air targets only).
+# Range raised from 8 to 10 cells after the owner's playtest (2026-12-29). Existing weapon definitions are unchanged.
 FCFlakGun:
 	Inherits: ^AACannon
 	Burst: 2
 	BurstDelays: 3
 	ReloadDelay: 12
-	Range: 8c0
+	Range: 10c0
 	# Kiln airburst (GitHub #24 step R): effect image only, values unchanged.
 	Warhead@2Eff: CreateEffect
 		Image: fc-flue-burst

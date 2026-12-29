@@ -1,4 +1,4 @@
-"""Private breach table: one of every Kiln combat unit attacks one Baffle Wall or Kiln Fender segment (not shipped;
+"""Private breach table: one of every Kiln combat unit attacks one Kiln Fender segment (not shipped;
 nothing under rules/ or maps/ changes). Built for the walls playtest (GitHub #23 step T, 2026-12-28).
 
 Wraps tools/check_duel_table.py unchanged: same generated lab map, players, DUEL.SIEGE, unit list and costs. Only the
@@ -14,7 +14,7 @@ import check_duel_table as dt
 from check_aircraft_gameplay import utility_checks
 
 MOD = lab.MOD
-WALLS = {'fc.baffle': 'Baffle Wall', 'fc.fender': 'Kiln Fender'}
+WALLS = {'fc.fender': 'Kiln Fender'}
 
 
 def fixture_for(timeout, cost):

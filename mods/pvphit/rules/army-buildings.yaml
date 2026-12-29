@@ -57,7 +57,7 @@ FC.FLAK:
 	-AcceptsDeliveredCash:
 	-CommandBarBlacklist:
 	Buildable:
-		Queue: Building
+		Queue: Defense
 		BuildPaletteOrder: 45
 		Prerequisites: fc.generator, ~fc.hq
 		Description: actor-fc-flak.description
@@ -77,7 +77,7 @@ FC.FLAK:
 	Power:
 		Amount: -40
 	RevealsShroud:
-		Range: 7c0
+		Range: 10c0
 	Turreted:
 		TurnSpeed: 48
 		InitialFacing: 512

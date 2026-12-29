@@ -12,7 +12,7 @@ FC.GATEWATCH:
 	-AcceptsDeliveredCash:
 	-CommandBarBlacklist:
 	Buildable:
-		Queue: Building
+		Queue: Defense
 		BuildPaletteOrder: 40
 		Prerequisites: fc.generator, ~fc.hq
 		Description: actor-fc-gatewatch.description
@@ -32,7 +32,7 @@ FC.GATEWATCH:
 	Power:
 		Amount: -30
 	RevealsShroud:
-		Range: 6c0
+		Range: 8c0
 	Turreted:
 		TurnSpeed: 32
 		InitialFacing: 512

@@ -3,7 +3,7 @@
 Copies maps/pressure-station-nine and changes it into a one-player sandbox:
 - you spawn west (HQ only), 20000 cash, debug menu on by default (instant build, give cash, etc.);
 - an "Enemy" Kiln base in the east with every building, three Flak Stacks, two Crucible Spires and a defending army;
-  Baffle Walls shield the Spires and Flak Stacks, a Kiln Fender line with gaps runs in front of the army;
+  a Kiln Fender line with gaps runs in front of the army;
 - optional attack waves (lobby dropdown "Enemy waves": off / light / heavy) that rotate through every
   Kiln combat unit (the Sagger arrives loaded and drops its Troopers near your base), first wave at 5 minutes, then every 3 minutes, growing each cycle;
 - wave units that are stuck outside a walled-in base break the nearest wall segment.
@@ -40,10 +40,8 @@ ENEMY_ARMY = [
     ('fc.skimmer', 86, 60), ('fc.skimmer', 89, 61),
 ]
 
-# Walls (#23 step T). The Spire's bolt and the Flak Stack's shells aren't stopped by a Baffle. The enemy can't crush
-# its own Fenders, so the line leaves two gaps for the waves (y 46-47 and 53-54).
-ENEMY_WALLS = [('fc.baffle', 77, y) for y in range(43, 50)] + [('fc.baffle', 78, y) for y in range(55, 60)] + \
-              [('fc.fender', 69, y) for y in (*range(40, 46), *range(48, 53), *range(55, 59))]
+# Walls (#23 step T). The enemy can't crush its own Fenders, so the line leaves two gaps for the waves (y 46-47 and 53-54).
+ENEMY_WALLS = [('fc.fender', 69, y) for y in (*range(40, 46), *range(48, 53), *range(55, 59))]
 
 
 def check_overlaps():
@@ -101,7 +99,7 @@ local function breakIn(unit)
         for _, a in ipairs(Map.ActorsInCircle(unit.CenterPosition, WDist.FromCells(10))) do
             if a.Owner == human and not a.IsDead and a.HasProperty("Health") then
                 health = health + a.Health
-                if a.Type == "fc.baffle" or a.Type == "fc.fender" then
+                if a.Type == "fc.fender" then
                     local d = (a.Location - unit.Location).Length
                     if best == nil or d < best then wall, best = a, d end
                     if a == breach then breachNear = true end
@@ -199,7 +197,7 @@ World:
 	LuaScript:
 		Scripts: sandbox.lua
 	MissionData:
-		Briefing: Kiln balance sandbox. Debug menu is on (bottom-right menu > Debug): instant build, give cash, show map. The east base and its army defend behind Baffle Walls and a Kiln Fender line; waves (lobby option) rotate through every Kiln combat unit and break in if you wall yourself in.
+		Briefing: Kiln balance sandbox. Debug menu is on (bottom-right menu > Debug): instant build, give cash, show map. The east base and its army defend behind a Kiln Fender line; waves (lobby option) rotate through every Kiln combat unit and break in if you wall yourself in.
 Player:
 	PlayerResources:
 		SelectableCash: 5000, 10000, 20000, 50000

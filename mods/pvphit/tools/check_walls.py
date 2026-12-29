@@ -1,11 +1,11 @@
-"""Private lab for the Kiln walls (GitHub #23 step G): Baffle Wall and Kiln Fender.
+"""Private lab for the Kiln Fender (GitHub #23 step G; the Baffle Wall was removed on 2026-12-29).
 
-Static: the resolved FC.BAFFLE and FC.FENDER equal the owner-accepted step R table (2026-12-28) and the G
-wiring (RA line building with Range 8, own connection types, optional build-up, burst for the Baffle only).
+Static: the resolved FC.FENDER equals the owner-accepted step R table (2026-12-28) and the G
+wiring (RA line building with Range 8, own connection type, optional build-up).
 Live (tools/walls_lab.lua), three parts side by side in private displays:
   build  production cost, placement with real clicks, free line filling
   looks  build-up and damage looks next to RA's concrete wall, destruction, selling for 0, crushing,
-         whose shots a wall stops, prerequisites
+         that it stops no shots, prerequisites
   break  hits to break a segment, no auto-targeting
 Only ignored .work fixtures are generated. Pattern and runner: tools/check_spire.py, check_aircraft_lab.run().
 """
@@ -23,21 +23,16 @@ MOD = lab.MOD
 ROOT = MOD.parent.parent
 PARTS = ['build', 'looks', 'break']
 
-SHARED = ['Buildable:', '\tQueue: Building', 'CustomSellValue:', '\tValue: 0', '\tDimensions: 1,1', '\tRange: 8',
+SHARED = ['Buildable:', '\tQueue: Defense', 'CustomSellValue:', '\tValue: 0', '\tDimensions: 1,1', '\tRange: 8',
           '\tTargetTypes: GroundActor, DetonateAttack, Wall, NoAutoTarget', '\tMakeSequence: make', '\tMakeInterval: 2',
           '\tPlayerPalette: furnace-player', '\tDestroyedSounds: pvphit|audio/impact.wav']
 EXPECTED = {
-    'FC.BAFFLE': SHARED + ['\tBuildPaletteOrder: 14', '\tPrerequisites: fc.generator, ~fc.hq', '\tCost: 200', '\tHP: 40000',
-                           '\tType: Concrete', '\tCrushClasses: heavywall', 'BlocksProjectiles:', '\tNodeTypes: fc-baffle',
-                           '\tTypes: fc-baffle', '\tType: fc-baffle', '\tImage: fc-baffle', '\tWeapon: FCVehicleDeath',
-                           '\tName: actor-fc-baffle.name', '\tDescription: actor-fc-baffle.description'],
     'FC.FENDER': SHARED + ['\tBuildPaletteOrder: 12', '\tPrerequisites: ~fc.hq', '\tCost: 30', '\tHP: 15000',
                            '\tType: Wood', '\tCrushClasses: wall', '\tNodeTypes: fc-fender', '\tTypes: fc-fender',
                            '\tType: fc-fender', '\tImage: fc-fender', '\tName: actor-fc-fender.name',
                            '\tDescription: actor-fc-fender.description'],
 }
-FORBIDDEN = {'FC.BAFFLE': ['Power:', 'WithShadow:', '\tPalette: effect', 'WithMakeAnimation:'],
-             'FC.FENDER': ['Power:', 'WithShadow:', '\tPalette: effect', 'WithMakeAnimation:', 'BlocksProjectiles:', 'FireWarheadsOnDeath:']}
+FORBIDDEN = {'FC.FENDER': ['Power:', 'WithShadow:', '\tPalette: effect', 'WithMakeAnimation:', 'BlocksProjectiles:', 'FireWarheadsOnDeath:']}
 
 BRACED = '''\tDUEL.SIEGE:
 \t\tInherits: FC.SIEGE

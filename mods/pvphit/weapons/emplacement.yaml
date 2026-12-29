@@ -1,10 +1,11 @@
-# Paired ground-only ballistic salvo. Existing weapon definitions are unchanged.
+# Paired ground-only ballistic salvo.
+# Range and Heavy raised after the owner's playtest (2026-12-29). Existing weapon definitions are unchanged.
 FCGatewatchGun:
 	Inherits: FCScoutGun
 	ReloadDelay: 30
 	Burst: 2
 	BurstDelays: 0
-	Range: 4c0
+	Range: 7c0
 	Warhead@damage: SpreadDamage
 		Damage: 1800
 		Spread: 64
@@ -12,5 +13,5 @@ FCGatewatchGun:
 			None: 100
 			Wood: 35
 			Light: 100
-			Heavy: 20
+			Heavy: 60
 			Concrete: 10

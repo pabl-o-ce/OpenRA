@@ -90,7 +90,7 @@ def main():
     parser.add_argument('--tag',default=datetime.datetime.now().strftime('%Y%m%d-%H%M%S'))
     parser.add_argument('--display',default=':136')
     parser.add_argument('--seconds',type=int,default=180)
-    parser.add_argument('--icon-slot',type=int,default=3,help='Zero-based building sidebar slot')
+    parser.add_argument('--icon-slot',type=int,default=1,help='Zero-based slot in the Defense tab (the Kiln Fender is 0)')
     parser.add_argument('--controls',action='store_true',help='Also test paid repair and manual power UI controls')
     args=parser.parse_args()
     work=MOD/'.work'/('gatewatch-'+args.tag);work.mkdir(parents=True,exist_ok=False)
@@ -131,6 +131,7 @@ def main():
                 if 'GATEWATCH INPUT: place' in line:
                     slot=args.icon_slot
                     subprocess.run(['python3',str(MOD/'tools/yard_input.py'),
+                                    'move,1050,358','click,1','wait,0.4',   # Defense tab
                                     f'move,{1100+(slot%3)*60},{320+(slot//3)*48}','click,1','wait,0.2',
                                     'move,628,488','wait,0.2','click,1','move,950,700'],env=env,check=True,stdout=subprocess.DEVNULL)
                 if 'GATEWATCH INPUT: control-' in line:

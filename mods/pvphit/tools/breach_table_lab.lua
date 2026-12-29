@@ -1,5 +1,5 @@
 -- Private breach table (not shipped). check_breach_table.py prepends UNITS and TIMEOUT. One of every Kiln combat
--- unit attacks one enemy Baffle Wall or Kiln Fender segment; nothing shoots back. Values are never overridden.
+-- unit attacks one enemy Kiln Fender segment; nothing shoots back. Values are never overridden.
 -- Output: "AIRLAB NOTE: BREACH|unit|wall|hits|ticks from first to last hit|HP left|max HP" lines.
 local p, blue
 
@@ -42,9 +42,9 @@ WorldLoaded = function()
     blue = Player.GetPlayer("Blue")
     Camera.Position = Map.CenterOfCell(CPos.New(40, 40))
     Trigger.AfterDelay(25, function()
-        local left, index = #UNITS * 2, 0
+        local left, index = #UNITS, 0
         for _, unit in ipairs(UNITS) do
-            for _, kind in ipairs({ "fc.baffle", "fc.fender" }) do
+            for _, kind in ipairs({ "fc.fender" }) do
                 index = index + 1
                 lane(index, unit, kind, function()
                     left = left - 1

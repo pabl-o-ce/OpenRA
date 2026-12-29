@@ -1,12 +1,13 @@
 # Crucible Spire arc (GitHub #22). Values: owner-accepted step R table (2026-12-24), provisional until
-# playtest. Standalone (no Inherits) like the Cinder/Lance weapons. AttackTesla on FC.SPIRE sets the
+# playtest; range raised from 7 to 8.5 cells after the first playtest (2026-12-29). Standalone (no Inherits)
+# like the Cinder/Lance weapons. AttackTesla on FC.SPIRE sets the
 # cadence (3 charges, ReloadDelay 120); the weapon's own ReloadDelay only spaces the charges, as RA's TeslaZap.
 # Art: fc-spire-arc (TeslaZap bright/dim segments) and fc-spire-impact. Sounds are Kiln placeholders
 # until the audio pass (owner decision G 2026-12-24).
 
 FCSpireArc:
 	ReloadDelay: 3
-	Range: 7c0
+	Range: 8c512
 	Report: pvphit|audio/induction.wav
 	ValidTargets: Ground, GroundActor
 	Projectile: TeslaZap

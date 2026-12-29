@@ -1,4 +1,4 @@
--- Private lab for the Kiln walls (GitHub #23 step G). Values: owner-accepted step R table (2026-12-28).
+-- Private lab for the Kiln Fender (GitHub #23 step G). Values: owner-accepted step R table (2026-12-28).
 -- Runner: tools/check_walls.py, which sets PART to "build" (production, real mouse placement), "looks" (build-up,
 -- damage looks, selling, prerequisites, crushing, shot blocking) or "break" (hits to break, auto-targeting).
 local p, blue
@@ -32,8 +32,8 @@ end
 
 -- == build ==========================================================================
 local VIEW = at(21, 34)              -- the Refit Gantry at 20,30 gives the buildable area
-local SLOT = { ["fc.fender"] = 1, ["fc.baffle"] = 2 }     -- palette: Generator, Fender, Baffle, Processor ...
-local COST = { ["fc.fender"] = 30, ["fc.baffle"] = 200 }
+local SLOT = { ["fc.fender"] = 0 }     -- Defense tab: Fender, Gatewatch, Flak Stack, Spire
+local COST = { ["fc.fender"] = 30 }
 
 local function count(kind) return #p.GetActorsByType(kind) end
 local function has(kind, x, y)
@@ -46,7 +46,7 @@ end
 -- Produce one wall, place it with real clicks and count what appears.
 local function place(kind, x, y, expected, label, nextStep)
     local cash, before = p.Cash, count(kind)
-    check(p.Build({ kind }), "building queue accepts " .. kind .. " for: " .. label)
+    check(p.Build({ kind }), "defense queue accepts " .. kind .. " for: " .. label)
     local waited = 0
     local function ready()
         waited = waited + 1
@@ -57,7 +57,7 @@ local function place(kind, x, y, expected, label, nextStep)
         end
         later(0.6, function()
             local slot = SLOT[kind]
-            print("AIRLAB INPUT: move," .. (1100 + slot % 3 * 60) .. "," .. (320 + math.floor(slot / 3) * 48) ..
+            print("AIRLAB INPUT: move,1050,358 click,1 wait,0.3 move," .. (1100 + slot % 3 * 60) .. "," .. (320 + math.floor(slot / 3) * 48) ..
                 " click,1 wait,0.2 move," .. (640 + (x - VIEW.X) * 24) .. "," .. (500 + (y - VIEW.Y) * 24) ..
                 " wait,0.3 click,1 wait,0.1 move,950,860")
             later(2.5, function()
@@ -86,32 +86,32 @@ local function looks(nextStep)
     local x0, y0 = 40, 40
     look(x0 + 4, y0 + 4)
     local rows = {}
-    for row, kind in ipairs({ "fc.baffle", "fc.fender", "brik" }) do
+    for row, kind in ipairs({ "fc.fender", "brik" }) do
         rows[row] = {}
         for i = 0, 5 do rows[row][i] = wall(kind, p, x0 + i, y0 + row * 2) end
         for j = 1, 1 do rows[row][6] = wall(kind, p, x0 + 7, y0 + row * 2) end
     end
     -- Damaged while still rising: must finish the build-up, then show the damaged look.
-    Trigger.AfterDelay(3, function() rows[1][2].Health = 14000 end)
+    Trigger.AfterDelay(3, function() rows[1][2].Health = 5250 end)
     Trigger.AfterDelay(6, function() capture("walls-rising") end)
     later(2, function()
         capture("walls-finished-one-damaged-early")
-        for row = 1, 3 do
+        for row = 1, 2 do
             rows[row][1].Health = math.floor(rows[row][1].MaxHealth * 0.76)
             rows[row][3].Health = math.floor(rows[row][3].MaxHealth * 0.70)
             rows[row][4].Health = math.floor(rows[row][4].MaxHealth * 0.40)
         end
         later(1, function()
             capture("walls-damage-76-70-40-percent")
-            rows[1][3].Kill(); rows[2][3].Kill()
-            Trigger.AfterDelay(4, function() capture("walls-destroyed-baffle-burst") end)
+            rows[1][3].Kill()
+            Trigger.AfterDelay(4, function() capture("walls-destroyed") end)
             later(2, function()
                 capture("walls-gap-after-destruction")
                 local cash = p.Cash
-                rows[1][6].Sell(); rows[2][6].Sell()
+                rows[1][6].Sell()
                 later(2, function()
-                    check(not rows[1][6].IsInWorld and not rows[2][6].IsInWorld and p.Cash == cash,
-                        "selling both walls removes them and pays 0 (got " .. (p.Cash - cash) .. ")")
+                    check(not rows[1][6].IsInWorld and p.Cash == cash,
+                        "selling a Fender removes it and pays 0 (got " .. (p.Cash - cash) .. ")")
                     nextStep()
                 end)
             end)
@@ -124,14 +124,10 @@ local function prerequisites(nextStep)
     later(2, function()
         -- Build() returns true for locked items too, so look at what is really produced and paid.
         local cash = p.Cash
-        p.Build({ "fc.baffle" })
-        later(2, function()
-            check(not p.IsProducing("fc.baffle") and p.Cash == cash, "without a Generator fc.baffle is not produced")
-            p.Build({ "fc.fender" })
-            later(4, function()
-                check(p.IsProducing("fc.fender") and p.Cash < cash, "without a Generator fc.fender is still produced")
-                nextStep()
-            end)
+        p.Build({ "fc.fender" })
+        later(4, function()
+            check(p.IsProducing("fc.fender") and p.Cash < cash, "without a Generator fc.fender is still produced")
+            nextStep()
         end)
     end)
 end
@@ -141,15 +137,12 @@ local function build()
     later(2, function()
         capture("sidebar")
         chain({
-            function(n) place("fc.baffle", 14, 37, 1, "first Baffle", n) end,
-            function(n) place("fc.baffle", 21, 37, 7, "Baffle 7 cells away fills the line", n) end,
-            function(n) place("fc.baffle", 29, 37, 1, "Baffle 8 cells away stays alone", n) end,
-            function(n) place("fc.baffle", 14, 30, 7, "Baffle corner", n) end,
-            function(n) place("fc.baffle", 17, 33, 6, "Baffle links two ways and makes T junctions", n) end,
-            function(n) capture("baffle-placed"); place("fc.fender", 14, 39, 1, "first Fender", n) end,
-            function(n) place("fc.fender", 21, 39, 7, "Fender 7 cells away fills the line", n) end,
-            function(n) place("fc.fender", 22, 37, 1, "Fender beside a Baffle links to nothing", n) end,
-            function() capture("both-placed"); print("AIRLAB PASSED: suite complete") end
+            function(n) place("fc.fender", 14, 37, 1, "first Fender", n) end,
+            function(n) place("fc.fender", 21, 37, 7, "Fender 7 cells away fills the line", n) end,
+            function(n) place("fc.fender", 29, 37, 1, "Fender 8 cells away stays alone", n) end,
+            function(n) place("fc.fender", 14, 30, 7, "Fender corner", n) end,
+            function(n) place("fc.fender", 17, 33, 6, "Fender links two ways and makes T junctions", n) end,
+            function() capture("fender-placed"); print("AIRLAB PASSED: suite complete") end
         })
     end)
 end
@@ -157,9 +150,8 @@ end
 -- == combat =========================================================================
 -- A unit inside a closed 5x5 ring of enemy walls is told to leave.
 local RINGS = {
-    { "fc.tank", "fc.fender", true }, { "fc.tank", "fc.baffle", false }, { "fc.scout", "fc.fender", false },
-    { "fc.scout", "fc.baffle", false }, { "fc.trooper", "fc.fender", false }, { "fc.trooper", "fc.baffle", false },
-    { "4tnk", "fc.baffle", true }, { "fc.sagger", "fc.fender", true }
+    { "fc.tank", "fc.fender", true }, { "fc.scout", "fc.fender", false }, { "fc.trooper", "fc.fender", false },
+    { "4tnk", "fc.fender", true }, { "fc.sagger", "fc.fender", true }
 }
 
 local function crushing(nextStep)
@@ -206,7 +198,7 @@ local LANES = {
 local function shots(nextStep)
     local all, lanes = {}, {}
     look(40, 30)
-    for column, kind in ipairs({ "fc.baffle", "fc.fender" }) do
+    for column, kind in ipairs({ "fc.fender" }) do
         for i, lane in ipairs(LANES) do
             local x, y = 28 + (column - 1) * 16, 5 + i * 6
             local s = { lane = lane, kind = kind, target = 0, wall = 0 }
@@ -242,7 +234,7 @@ end
 
 -- Hits one attacker needs to break one enemy segment; and nothing shoots at walls by itself.
 local BREAK = {
-    { "duel.siege", "fc.baffle", 5, 3 }, { "fc.lance", "fc.baffle", 4, 5 }, { "fc.tank", "fc.baffle", 3, 15 },
+    { "duel.siege", "fc.fender", 5, 3 }, { "fc.lance", "fc.fender", 4, 3 }, { "fc.breacher", "fc.fender", 3, 5 },
     { "fc.tank", "fc.fender", 3, 5 }
 }
 
@@ -260,7 +252,7 @@ local function breaking(nextStep)
         Trigger.OnKilled(w, function()
             check(hits == b[4], b[1] .. " breaks " .. b[2] .. " in " .. hits .. " hits (expected " .. b[4] .. "), " ..
                 (DateTime.GameTime - first) / 25 .. " s after the first hit")
-            if i == 1 then Trigger.AfterDelay(4, function() capture("baffle-destroyed") end) end
+            if i == 1 then Trigger.AfterDelay(4, function() capture("fender-destroyed") end) end
             done = done + 1
         end)
         later(2, function()
@@ -269,7 +261,7 @@ local function breaking(nextStep)
     end
     -- Idle guns that may fire at will, next to enemy walls.
     local touched = 0
-    for i, kind in ipairs({ "fc.baffle", "fc.fender" }) do
+    for i, kind in ipairs({ "fc.fender" }) do
         for j = 0, 3 do
             local w = wall(kind, blue, 50 + j, 20 + i * 10)
             Trigger.OnDamaged(w, function() touched = touched + 1 end)
@@ -295,7 +287,7 @@ WorldLoaded = function()
     -- Engine quirk, same for RA's walls: walls that a script creates inside WorldLoaded are ticked once before they
     -- join the world and stay unlinked. So everything else here starts one second later.
     if PART == "looks" then
-        for i = 0, 2 do for row, kind in ipairs({ "fc.baffle", "brik" }) do wall(kind, p, 40 + i, 52 + row * 2) end end
+        for i = 0, 2 do for row, kind in ipairs({ "fc.fender", "brik" }) do wall(kind, p, 40 + i, 52 + row * 2) end end
     end
     later(1, function()
         if PART == "build" then build()

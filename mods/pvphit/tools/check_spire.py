@@ -21,15 +21,15 @@ ROOT = MOD.parent.parent
 
 EXPECTED = {
     ('--resolved-rules', 'FC.SPIRE'): [
-        'Buildable:', '\tQueue: Building', '\tBuildPaletteOrder: 50', '\tPrerequisites: fc.factory, ~fc.hq',
+        'Buildable:', '\tQueue: Defense', '\tBuildPaletteOrder: 50', '\tPrerequisites: fc.factory, ~fc.hq',
         '\tDescription: actor-fc-spire.description', 'Valued:', '\tCost: 1200', 'Tooltip:', '\tName: actor-fc-spire.name',
-        'Health:', '\tHP: 40000', 'Armor:', '\tType: Concrete', 'Power:', '\tAmount: -80', 'RevealsShroud:', '\tRange: 8c0',
+        'Health:', '\tHP: 40000', 'Armor:', '\tType: Concrete', 'Power:', '\tAmount: -80', 'RevealsShroud:', '\tRange: 9c512',
         '\tDimensions: 1,1', '\tFootprint: x', 'Armament:', '\tWeapon: FCSpireArc', '\tLocalOffset: 0,0,1110',
         'AttackTesla:', '\tMaxCharges: 3', '\tReloadDelay: 120',
         '\tPauseOnCondition: disabled || build-incomplete || being-demolished', 'WithTeslaChargeAnimation:',
         '\tImage: fc-spire', '\tWeapon: FCVehicleDeath', '\tCategories: Defense'],
     ('--resolved-weapons', 'FCSpireArc'): [
-        'ReloadDelay: 3', 'Range: 7c0', 'Report: pvphit|audio/induction.wav', 'ValidTargets: Ground, GroundActor',
+        'ReloadDelay: 3', 'Range: 8c512', 'Report: pvphit|audio/induction.wav', 'ValidTargets: Ground, GroundActor',
         'Projectile: TeslaZap', '\tImage: fc-spire-arc', '\tSpread: 64', '\tDamage: 8500', '\t\tNone: 40', '\t\tWood: 50',
         '\t\tLight: 90', '\t\tHeavy: 120', '\t\tConcrete: 40', '\tDamageTypes: ElectricityDeath',
         '\tImage: fc-spire-impact', '\tImpactSounds: pvphit|audio/impact.wav'],

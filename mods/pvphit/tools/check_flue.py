@@ -38,7 +38,7 @@ EXPECTED = {
         '\t\tLight: 60', '\t\tHeavy: 10', '\t\tConcrete: 10', '\tImage: fc-flue-burst'],
     ('--resolved-weapons', 'FCFlueDeath'): ['\tImage: fc-flue-death'],
     ('--resolved-weapons', 'FCFlakGun'): [
-        'Burst: 2', 'BurstDelays: 3', 'ReloadDelay: 12', 'Range: 8c0', '\tDamage: 900', '\tImage: fc-flue-burst'],
+        'Burst: 2', 'BurstDelays: 3', 'ReloadDelay: 12', 'Range: 10c0', '\tDamage: 900', '\tImage: fc-flue-burst'],
 }
 FORBIDDEN = {('--resolved-rules', 'FC.FLUE'): ['Armament:'], ('--resolved-rules', 'FC.FLUE.HUSK'): []}
 
