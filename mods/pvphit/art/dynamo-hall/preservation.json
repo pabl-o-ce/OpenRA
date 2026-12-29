@@ -1,0 +1,10 @@
+{
+  "baseline": ".work/dynamo-s-baseline-2026-12-29/baseline.json",
+  "baseline_sha256": "5d8f421c05d82bf2b27f9c7172dfcd34b22f36682cd11e19b0c2d180ec034c35",
+  "baseline_excluded_prefixes": [],
+  "preexisting_files_checked": 13349,
+  "changed_intentional": [
+    "docs/game-asset-roadmap.md"
+  ],
+  "runtime_changed": false
+}

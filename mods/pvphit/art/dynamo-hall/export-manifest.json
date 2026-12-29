@@ -1,0 +1,127 @@
+{
+  "asset": "Dynamo Hall",
+  "actor": "FC.DYNAMO",
+  "image": "fc-dynamo",
+  "issue": 27,
+  "status": "offline static design review only (step S)",
+  "source": "art/source/dynamo-hall/dynamo.blend",
+  "source_sha256": "a13696d7adef28304a489b892eeece5d93346f2068c5658a43bba4009724ba2b",
+  "renderer_scripts": {
+    "army_buildings_visuals.py": "b14721fc8d4693ca9287ccc9ac06d783b398bc9ea229ca2cdb34c08cb613a76e",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "dynamo_visuals.py": "889ca5fb2da79b2824cd06d15593853d9bc907583ae2ae5ffe95e767c05ff8a4",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_dynamo.py": "09ad294f38c4bda45f7a3de6ca75738699d386397a974bac52048d1210f1f371",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "ortho_scale": 9.8,
+    "forward": "-Y",
+    "views": [
+      0
+    ],
+    "hero_frame_size": [
+      640,
+      640
+    ],
+    "intended_footprint": "xxx xxx === (owner decision 2026-12-29)",
+    "rotor": "fc_root='rotor', spins about local Y, repeats every 60 degrees",
+    "glow_parts": "fc_glow winding segments, fc_coil 0-11",
+    "runtime_sequence": null
+  },
+  "frames": {
+    "dynamo/damaged/00.png": {
+      "sha256": "69f01a8b14eaac547ee3a6dd7553521beb062ab30f4b8a2077dc4fe3dc2e9784",
+      "rgba_sha256": "f7612fad395217734d1d38e3ec1b54de85c2b19b7637067436dd6dd91f9bd5c0",
+      "alpha_bounds": [
+        56,
+        64,
+        199,
+        199
+      ]
+    },
+    "dynamo/hero.png": {
+      "sha256": "5e7a8a95b6415ba8b3970c9d478f7777bdb621bec416c19c84afbdaa36178293",
+      "rgba_sha256": "11c67596930f82a29f9864a0d5bb85ba71f6f3ced46469672ae2ebc9f01066ad",
+      "alpha_bounds": [
+        142,
+        162,
+        496,
+        498
+      ]
+    },
+    "dynamo/intact/00.png": {
+      "sha256": "59854788a9707d1f4194e78e97ce3b1b8b4eff19717ef8e657301f41583a381b",
+      "rgba_sha256": "2248c24fdcc32162de4ee90896ebfae3c7ae9f55b6c87ef3f7484bd14f2b7eb8",
+      "alpha_bounds": [
+        56,
+        64,
+        199,
+        199
+      ]
+    }
+  },
+  "boards": {
+    "design-review.png": "26a8029a01ee539be0aea6691bb5f2eb7458bb03903adc848b447c3cce8b7c40",
+    "native-ownership.png": "8857a6d38f66df7acc65863e73d1c69eab3b1af7aa3b5b5cc51ab361d62b0024",
+    "native-damage.png": "dee3e4824e6cc973ba2e073b575dbaa749b6b09f4e353496fc6b911e36cffceb",
+    "family-lineup.png": "b5bc42efe342328709c4b70ef206aa6cea81a1e3f6e057a84597d7dedaeb3ef8"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/core-buildings/generator/idle.png": "1e1c95ad2ef7751892e7ac6b3130c8e52ff89f686b278fd0e8ff634c9b581d63",
+    "art/army-expansion-v2/muster/intact/00.png": "2a172dbe99c0b0d8dd9e574b1af459d28f98672c3961782b489f41da8e5f8a2f",
+    "art/directorate-expansion-v2/laboratory/intact/00.png": "c778c5c1331ae4c7bc2209093c7886c62f7c4414a6986fa967c25ee20c930221",
+    "art/core-buildings/processor/idle.png": "c6961362da1283d4e2e290ee20b3585e7babf1a14aa88211bb89d6e938abd787"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "damage_state_differs": true,
+    "winding_glow_pixels": {
+      "intact": 515,
+      "damaged": 339
+    },
+    "mask_only_recoloring": true,
+    "mask_pixel_counts": {
+      "dynamo/intact/00.png": 667,
+      "dynamo/damaged/00.png": 615
+    },
+    "saved_scene": {
+      "roots": [
+        "ground",
+        "rotor"
+      ],
+      "wheel_parts": 21,
+      "wheel_repeats_every_60_degrees": true,
+      "wheel_untouched_by_damage": true,
+      "glow_segments": 12,
+      "tall_parts_in_front_row": {}
+    },
+    "saved_source_rgba_matches": [
+      "dynamo/intact/00.png",
+      "dynamo/damaged/00.png"
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "limitations": [
+    "No in-game evidence or engine palette acceptance",
+    "Ownership boards use illustrative HSV recoloring, not engine PlayerColorShift",
+    "No animation, construction or death; no runtime packing",
+    "No gameplay or release acceptance"
+  ]
+}

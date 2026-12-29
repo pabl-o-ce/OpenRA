@@ -1,0 +1,23 @@
+{
+  "scripts": {
+    "dynamo_visuals.py": "889ca5fb2da79b2824cd06d15593853d9bc907583ae2ae5ffe95e767c05ff8a4",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d"
+  },
+  "host_renderer": "army_buildings_visuals.py",
+  "host_renderer_sha256": "b14721fc8d4693ca9287ccc9ac06d783b398bc9ea229ca2cdb34c08cb613a76e",
+  "render_status_sha256": "378e8173da8ccfb39f1585de1fc74ea77c2a29a9db1b8d1c47093a3db18fb6f9",
+  "sources": {
+    "dynamo": "a13696d7adef28304a489b892eeece5d93346f2068c5658a43bba4009724ba2b"
+  },
+  "scene_checks": {
+    "roots": [
+      "ground",
+      "rotor"
+    ],
+    "wheel_parts": 21,
+    "wheel_repeats_every_60_degrees": true,
+    "wheel_untouched_by_damage": true,
+    "glow_segments": 12,
+    "tall_parts_in_front_row": {}
+  }
+}
