@@ -1,0 +1,33 @@
+# Dynamo Hall, the advanced generator (GitHub #27). Owner-accepted step R values, 2026-12-29.
+# It also counts as fc.generator, so it can stand in for the Pressure Generator in the build tree.
+# Power stays at 200 while damaged (no ScalePowerWithHealth), like the Pressure Generator.
+# The Factory prerequisite is temporary: the radar tower (#29) replaces it when that reaches step G.
+# Art: tools/pack_dynamo.py into sequences/dynamo-hall.yaml.
+
+FC.DYNAMO:
+	Inherits: ^FCBUILDING
+	Inherits@shape: ^3x2Shape
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 40
+		Prerequisites: fc.factory, ~fc.hq
+		Description: actor-fc-dynamo.description
+		IconPalette: furnace-player
+		IconPaletteIsPlayerPalette: true
+	Valued:
+		Cost: 800
+	Tooltip:
+		Name: actor-fc-dynamo.name
+	Health:
+		HP: 100000
+	Building:
+		Dimensions: 3,3
+		Footprint: xxx xxx ===
+	ProvidesPrerequisite@generator:
+		Prerequisite: fc.generator
+	Power:
+		Amount: 200
+	RenderSprites:
+		Image: fc-dynamo
+	Selectable:
+		Bounds: 3072,2800,0,-400

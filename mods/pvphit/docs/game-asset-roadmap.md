@@ -127,7 +127,7 @@ Goal: the faction has every answer a Red Alert side has in a normal match.
 
 | Asset | Role | R | S | A | P | G |
 |---|---|---|---|---|---|---|
-| Advanced generator | Higher power output | | | | | |
+| Advanced generator — Dynamo Hall (FC.DYNAMO) | Higher power output: +200, cheaper per power than the Pressure Generator | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Storage silo | Extra slag storage | | | | | |
 | Radar / survey tower | Minimap, unlocks mid-tier | | | | | |
 

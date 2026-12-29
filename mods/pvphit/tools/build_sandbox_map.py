@@ -22,8 +22,8 @@ DEFAULT = Path(os.environ.get('XDG_CONFIG_HOME', Path.home()/'.config'))/'openra
 ENEMY_BASE = [  # (actor, x, y) top-left cells; footprints checked by hand to not overlap
     ('fc.hq', 82, 46), ('fc.processor', 82, 41), ('fc.factory', 82, 51), ('fc.muster', 77, 51),
     ('fc.liftdeck', 87, 52), ('fc.refit', 87, 56), ('fc.lab', 82, 56),
-    ('fc.generator', 87, 42), ('fc.generator', 87, 45), ('fc.generator', 87, 48), ('fc.generator', 90, 45),
-    ('fc.generator', 90, 48),  # 5th generator so the base stays powered with the Spires (520 vs 490)
+    ('fc.generator', 87, 42), ('fc.generator', 87, 45), ('fc.generator', 87, 48),
+    ('fc.dynamo', 90, 45),  # Dynamo Hall (#27 step G) in place of two generators; same power (520 vs 490)
     ('fc.flak', 78, 44), ('fc.flak', 78, 48), ('fc.flak', 80, 58),
     ('fc.spire', 79, 46), ('fc.spire', 80, 55),  # Crucible Spire (#22 step G)
 ]
@@ -72,7 +72,7 @@ local WAVES = {
 local ENTRY = { CPos.New(94, 44), CPos.New(94, 48), CPos.New(94, 52) }
 local PLAYER_START = CPos.New(14, 48)
 local BUILDINGS = { "fc.hq", "fc.generator", "fc.processor", "fc.factory", "fc.muster", "fc.liftdeck", "fc.refit",
-    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire" }
+    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire", "fc.dynamo" }
 
 -- A point 6 cells short of the human player's nearest building, on the line toward the transport.
 local function dropPoint(from)

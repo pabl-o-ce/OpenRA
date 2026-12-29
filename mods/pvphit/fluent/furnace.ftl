@@ -91,3 +91,8 @@ actor-fc-fender =
     .description =
         Light barrier. Stops infantry and wheeled vehicles.
         Tracked vehicles can crush it. Does not stop shots.
+actor-fc-dynamo =
+    .name = Dynamo Hall
+    .description =
+        Supplies 200 power to the foundry.
+        Also counts as a Pressure Generator for construction.
