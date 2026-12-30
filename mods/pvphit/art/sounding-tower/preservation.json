@@ -1,0 +1,7 @@
+{
+  "baseline": ".work/sounder-s-baseline-2026-12-29/baseline.json",
+  "baseline_sha256": "a62e3d33f41c8368493b8bb7e32d72ef67c6bccbebd5281828bb8476a9c730d4",
+  "preexisting_files_checked": 13529,
+  "changed_intentional": [],
+  "runtime_changed": false
+}

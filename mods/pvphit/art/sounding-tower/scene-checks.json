@@ -1,0 +1,13 @@
+{
+  "source_sha256": "dbe83875b52e95f8eb39d8fd0ddaa5fc059a0357aa4db23dc26a15e85b362847",
+  "checks": {
+    "footprint": "xx xx",
+    "head_parts": 52,
+    "layers_match_parents": true,
+    "anchors_untouched_by_damage": true,
+    "cyan_materials": [],
+    "jaws_clear_the_crown": 0.348,
+    "head_reach": 1.133,
+    "fixed_half_width": 1.76
+  }
+}

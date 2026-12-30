@@ -1,0 +1,305 @@
+{
+  "asset": "Sounding Tower",
+  "actor": "FC.SOUNDER",
+  "image": "fc-sounder",
+  "issue": 29,
+  "status": "offline static design review only (step S)",
+  "source": "art/source/sounding-tower/sounder.blend",
+  "source_sha256": "dbe83875b52e95f8eb39d8fd0ddaa5fc059a0357aa4db23dc26a15e85b362847",
+  "renderer_scripts": {
+    "flak_visuals.py": "f0f85dae750baf820237371472673ecb8452713c5c0064a5fa40f31258e95a26",
+    "directorate_expansion_visuals.py": "811fb099da48ffb160907b7c9636b54339262688f532ee64de376071114718e8",
+    "refine_visuals.py": "d51459bd11c40476a7dd01ecb9b419ee70d8261cf1552c0db037d2c7d9114c96",
+    "emplacement_visuals.py": "43519f9b613acf9250f1ca82ac8140f8e5d5a57fa7ea708d8ed9d73c901e062e",
+    "sounder_visuals.py": "21a62efd18fa98bf313e993472c0faba82bddaf6a8f6e9f13bd8c931c9593cfa",
+    "army_gothic_parts.py": "af0fdb7c5b2083a8a1ea6da4281dcd93608df624e27c35ef5ab9f030f7afaa2d"
+  },
+  "blender": "5.3.1",
+  "review_scripts": {
+    "review_sounder.py": "1630b8be07c99642d28091f0f311f6ba4ead612cab69cbbe134256e243cdd9a8",
+    "review_emplacement.py": "8a1a545ab292ef8ee884380a08449ef8146c1f024a7e67a2e3325e9256a0ae97",
+    "provenance.py": "432c2f2724673b9d82f9ad87f7be949f6832cb8ae60d5ca17dd35e8d1233662c"
+  },
+  "renderer": {
+    "engine": "Cycles CPU",
+    "samples": 24,
+    "seed": 91
+  },
+  "contract": {
+    "frame_size": [
+      256,
+      256
+    ],
+    "scale": 0.5,
+    "offset": [
+      0,
+      -14
+    ],
+    "ortho_scale": 9.8,
+    "forward": "-Y",
+    "turret": "fc_root='turret' about its vertical axis",
+    "frames": "head facings 0-28 of 32, 11.25 degrees each",
+    "hero_frame_size": [
+      768,
+      768
+    ],
+    "hero_ortho_scale": 6.6,
+    "intended_footprint": "xx xx (2x2, tall sprite; owner decision 2026-12-29)",
+    "layers": "fc_layer_part turret (head) / base (everything else)",
+    "runtime_sequence": null
+  },
+  "frames": {
+    "frames/damaged/00.png": {
+      "sha256": "eb5c1e7a5244eda62ca98767faba5d9ab4f962aeff3479f484e667e6259876f7",
+      "rgba_sha256": "4a49c3518c69a34b9dbfdd6566098ebb7375088e0ae13d2815fbb70c5b95a438",
+      "alpha_bounds": [
+        81,
+        50,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/04.png": {
+      "sha256": "c640dfb1a50fa8ee30d4e3dc465d09e3b0cbe510b0f82b8582c5322416c847b2",
+      "rgba_sha256": "c4cdd0792cceea1da5c9220053c526fa0f37e4c63a784620cad9883a3e4fa38d",
+      "alpha_bounds": [
+        81,
+        49,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/08.png": {
+      "sha256": "b1c321f1320095174e10a250a9ae412635ef1bc761f77dc0cb90e5f9c5861134",
+      "rgba_sha256": "8cefe150510e158626725b98b2c675f6965a2cc1052fb2a2e46267cb34c73a84",
+      "alpha_bounds": [
+        81,
+        48,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/12.png": {
+      "sha256": "e3b2671fb1eed0a2ab8c1a17cbe2eb6c085a9781c837ade95004df8be4722549",
+      "rgba_sha256": "67df8a9c1dbc680a77a68a4458a93723b55c3ede99615d32190d27e74d520776",
+      "alpha_bounds": [
+        81,
+        51,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/16.png": {
+      "sha256": "b6cbd5ef3b3db673cd473908a592fb25391fabde646182de7afcfbfb35cce070",
+      "rgba_sha256": "dc896f281bdc425c8c4ca200816fe9316b0e0ca5abe06c841dc27b6875dca31b",
+      "alpha_bounds": [
+        81,
+        51,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/20.png": {
+      "sha256": "0c8bca9c5036367c9a5d0017b385d78d1ad77f9ec81335c2cdc0d331a25c3ccd",
+      "rgba_sha256": "f550452eefb7e4d1e1488828f7f91b1a1d847c87957c05f0aa07c589bb183bcc",
+      "alpha_bounds": [
+        81,
+        51,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/24.png": {
+      "sha256": "34a2c7886177572c5e9340eb5f869e4543c202efb2d4e8c435d179e87d9e4387",
+      "rgba_sha256": "466516eb822e0417f1a2e12d9103b1a7af2b34e9478ebd891d35d6616c150435",
+      "alpha_bounds": [
+        81,
+        48,
+        174,
+        186
+      ]
+    },
+    "frames/damaged/28.png": {
+      "sha256": "862ce5da07054c67d9dfe3efbc1a5f926e18e92406daeb240b3c9bf147383ef4",
+      "rgba_sha256": "72b8a507ed520e44e92564ece343835a4ae50f9b8e93aa52fdc08d0b473e4c8a",
+      "alpha_bounds": [
+        81,
+        50,
+        174,
+        186
+      ]
+    },
+    "frames/intact/00.png": {
+      "sha256": "a8d3a3c3a7cb78dc9b4a16a4088d45ac047ce3f0ae7132e474fbdc13ffd3f95d",
+      "rgba_sha256": "aed7169a9a74c21c8ac06d722c154f942f8025605aab392feb8da58cad4c6f2a",
+      "alpha_bounds": [
+        81,
+        50,
+        174,
+        186
+      ]
+    },
+    "frames/intact/04.png": {
+      "sha256": "39058c1068dc65ae1bb3819fc0a5a8ff3d9eb9db66f7fc2ec1af53dc2ff67514",
+      "rgba_sha256": "501f4f55c19c49766d1f4a8c86e386c44c85ce98c8c39fdefc6fcf924cc94789",
+      "alpha_bounds": [
+        81,
+        49,
+        174,
+        186
+      ]
+    },
+    "frames/intact/08.png": {
+      "sha256": "6a93fd86bd9d5aec5617f1ea5807490a5e9169f210ca353d49a88bb0c9baccb6",
+      "rgba_sha256": "8d0b720acf603c1424fe25be62380424b1f082863af242326bffae80a093ea55",
+      "alpha_bounds": [
+        81,
+        48,
+        174,
+        186
+      ]
+    },
+    "frames/intact/12.png": {
+      "sha256": "e20fae5d0401005cc36aea78fc5cf3062c5d979a7d867c04b069cd5888186ff4",
+      "rgba_sha256": "21f3908c3b1c6a2c52854777d3ffaffb7e9b61288bc817e6a0980d2d2308681b",
+      "alpha_bounds": [
+        81,
+        51,
+        174,
+        186
+      ]
+    },
+    "frames/intact/16.png": {
+      "sha256": "49556a82730b8a907cb62c756a4f8c335a61d1747b5cf5d918d73e426f92c55d",
+      "rgba_sha256": "66e368523cc357697714b76425243c58ccef97d5bb7de287396f65eee9d1782c",
+      "alpha_bounds": [
+        81,
+        51,
+        174,
+        186
+      ]
+    },
+    "frames/intact/20.png": {
+      "sha256": "28a1f479d6c3d3b3c68b6e48d7a385ff10123883dac8a24409ee9c10834aa85f",
+      "rgba_sha256": "8e393fd8f956dd1cfdbe23a615430be90a2c3f93e4f463f2ade2524d8f878da9",
+      "alpha_bounds": [
+        81,
+        51,
+        174,
+        186
+      ]
+    },
+    "frames/intact/24.png": {
+      "sha256": "be5f48708aef6ec66378f87deaf9375668b78629c3837443e0a62b503eb3e79b",
+      "rgba_sha256": "d6560c10070224d721410f65f2915ccb31b7e4c4504b23898960b91facddca7f",
+      "alpha_bounds": [
+        81,
+        48,
+        174,
+        186
+      ]
+    },
+    "frames/intact/28.png": {
+      "sha256": "604fc7efc01233f2ee2252d5206eabbbd4d5a7ddba817d47777adad905ba9dab",
+      "rgba_sha256": "b784e1f586be5c16ea3cd42bd698cac2215605022923609b124c6a478312c05c",
+      "alpha_bounds": [
+        81,
+        50,
+        174,
+        186
+      ]
+    },
+    "heroes/damaged/28.png": {
+      "sha256": "5121fb3bda31dcfe57382b9c43f7f1290fc1cde26a999d1ff4dc81321a554c46",
+      "rgba_sha256": "d7a777471314804ef871ba5771e9df9c10df972c2639daa4722a5b21c4f9ed45",
+      "alpha_bounds": [
+        179,
+        37,
+        588,
+        642
+      ]
+    },
+    "heroes/intact/28.png": {
+      "sha256": "a920e4fffd2f6d6aa50b81558fa77d6147b048c046fc81c62264ac5a2d895cf8",
+      "rgba_sha256": "aa03c061c0e0e69838b213acebb22a1cf0869ed5ee9670c7d00643e3a0e3a93d",
+      "alpha_bounds": [
+        179,
+        37,
+        588,
+        642
+      ]
+    }
+  },
+  "boards": {
+    "design-review.png": "2be996897d8879c0a19982ba22fb713b7469d15dd4727ef36eddad7bf906650e",
+    "native-head.png": "182c05944830af7b0a9a392fa82bb70523f47eaa37175f576f52d92296aa1d58",
+    "native-ownership.png": "9fe0e545c2069cdde0aa48ebcd08e5ec1076166b7e5137b1625dcb617db717c1",
+    "native-damage.png": "9bf7d94ca5c582912925d376c2a0bd465e6f9e5c3f69afe8ebb3bdc2d683ebf5",
+    "family-lineup.png": "ba51cc32ce39abca03c1293a688753099832709deb0201bd7e45276238126f58"
+  },
+  "reference_assets": {
+    "art/environment/ground.png": "17afe39545dc360609a491f489b0975d441222706e87d44ebb7e6061ce887f19",
+    "art/army-expansion-v2/flak/frames/intact/04.png": "ab4eae62e04c74fb65ebf53a6615f7f50cc58c344c96e139f430ff4da48f4118",
+    "art/crucible-spire/frames/intact/00.png": "00e4a038c5b21381fdd3df478006dd4a083fa1a806cb270b6248a74b9f8d4f20",
+    "art/slag-silo/frames/intact/05.png": "179708061c0c54b5ca04e5e6fbc6e7ec069d96a728caed0be3afa5aaee5a64f1",
+    "art/core-buildings/generator/idle.png": "1e1c95ad2ef7751892e7ac6b3130c8e52ff89f686b278fd0e8ff634c9b581d63",
+    "art/army-expansion-v2/liftdeck/intact/00.png": "678ed10c0896256e2488fd35abd1e5a02830af6ff6f9972a27c93cb91bc8d0d2",
+    "art/dynamo-hall/dynamo/intact/00.png": "59854788a9707d1f4194e78e97ce3b1b8b4eff19717ef8e657301f41583a381b"
+  },
+  "checks": {
+    "full_canvas_alpha_margin": true,
+    "damage_state_differs_at_every_facing": true,
+    "cyan_pixels": 0,
+    "fewest_native_pixels_changed_between_facings": {
+      "intact": 324,
+      "damaged": 273
+    },
+    "largest_change_below_crown": {
+      "intact": 2.0,
+      "damaged": 2.0
+    },
+    "saved_scene": {
+      "footprint": "xx xx",
+      "head_parts": 52,
+      "layers_match_parents": true,
+      "anchors_untouched_by_damage": true,
+      "cyan_materials": [],
+      "jaws_clear_the_crown": 0.348,
+      "head_reach": 1.133,
+      "fixed_half_width": 1.76
+    },
+    "mask_only_recoloring": true,
+    "mask_pixel_counts": {
+      "frames/damaged/00.png": 467,
+      "frames/damaged/04.png": 485,
+      "frames/damaged/08.png": 556,
+      "frames/damaged/12.png": 643,
+      "frames/damaged/16.png": 646,
+      "frames/damaged/20.png": 599,
+      "frames/damaged/24.png": 521,
+      "frames/damaged/28.png": 479,
+      "frames/intact/00.png": 649,
+      "frames/intact/04.png": 661,
+      "frames/intact/08.png": 733,
+      "frames/intact/12.png": 818,
+      "frames/intact/16.png": 844,
+      "frames/intact/20.png": 816,
+      "frames/intact/24.png": 733,
+      "frames/intact/28.png": 663
+    },
+    "saved_source_rgba_matches_facings": [
+      0,
+      8,
+      16
+    ]
+  },
+  "runtime_changed": false,
+  "in_game_verified": false,
+  "balance_values_defined": true,
+  "limitations": [
+    "No in-game evidence or engine palette acceptance",
+    "Ownership boards use illustrative HSV recoloring, not engine PlayerColorShift",
+    "No construction or death animation; no runtime packing",
+    "No gameplay, balance or release acceptance"
+  ]
+}
