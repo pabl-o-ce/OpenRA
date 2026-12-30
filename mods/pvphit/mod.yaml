@@ -151,6 +151,7 @@ Sequences:
 	pvphit|sequences/walls.yaml
 	pvphit|sequences/dynamo-hall.yaml
 	pvphit|sequences/slag-silo.yaml
+	pvphit|sequences/sounding-tower.yaml
 
 TileSets:
 	ra|tilesets/snow.yaml
