@@ -15,29 +15,28 @@ local function later(s, f) Trigger.AfterDelay(DateTime.Seconds(s), function() if
 local function look(cell) Camera.Position = Map.CenterOfCell(cell) end
 
 local HOME = CPos.New(40, 36)
-local FACTORY = CPos.New(10, 16)
+local TOWER = CPos.New(14, 18)
 local DEPENDENTS = { "fc.processor", "fc.muster", "fc.gatewatch", "fc.flak" }  -- need fc.generator (static check)
 
--- 1. Without a Factory the queue refuses it; with one it is accepted and costs exactly 800.
+-- 1. Without a Sounding Tower the queue refuses it; with one it is accepted and costs exactly 800.
 local function produce(nextStep)
-    Factory.Destroy()
     later(1, function()
-        check(not p.HasPrerequisites({ "fc.factory" }), "the Factory is gone")
+        check(p.HasPrerequisites({ "fc.factory" }) and not p.HasPrerequisites({ "fc.sounder" }), "a Factory but no Sounding Tower")
         p.Build({ "fc.dynamo" })
         later(1, function()
-            check(not p.IsProducing("fc.dynamo"), "building queue refuses fc.dynamo without a Factory")
-            local factory = Actor.Create("fc.factory", true, { Owner = p, Location = FACTORY })
+            check(not p.IsProducing("fc.dynamo"), "building queue refuses fc.dynamo without a Sounding Tower")
+            local tower = Actor.Create("fc.sounder", true, { Owner = p, Location = TOWER })
             later(5, function()
                 local cash = p.Cash
                 p.Build({ "fc.dynamo" })
-                later(1, function() check(p.IsProducing("fc.dynamo"), "building queue accepts fc.dynamo with Factory and HQ") end)
+                later(1, function() check(p.IsProducing("fc.dynamo"), "building queue accepts fc.dynamo with Sounding Tower and HQ") end)
                 local waited = 0
                 local function poll()
                     if cash - p.Cash >= 800 then
                         later(2, function()
                             check(cash - p.Cash == 800, "fc.dynamo production spends exactly 800 (spent " .. (cash - p.Cash) .. ")")
                             capture("dynamo-sidebar")
-                            later(1, function() nextStep(factory) end)
+                            later(1, function() nextStep(tower) end)
                         end)
                         return
                     end
@@ -52,8 +51,8 @@ local function produce(nextStep)
 end
 
 -- 2. With no generator fc.generator is missing; a Dynamo Hall alone provides it and the queues accept dependents.
-local function standIn(factory, nextStep)
-    factory.Destroy()
+local function standIn(tower, nextStep)
+    tower.Destroy()
     for _, gen in ipairs({ Gen1, Gen2, Gen3 }) do gen.Destroy() end
     later(1, function()
         check(#p.GetActorsByTypes({ "fc.generator", "fc.dynamo" }) == 0 and not p.HasPrerequisites({ "fc.generator" }),
@@ -166,8 +165,8 @@ WorldLoaded = function()
     p.Cash = 20000
     look(CPos.New(HOME.X + 1, HOME.Y + 1))
     later(1, function()
-        produce(function(factory)
-            standIn(factory, function(dynamo, before)
+        produce(function(tower)
+            standIn(tower, function(dynamo, before)
                 power(dynamo, before, function() drive(function() lose(dynamo, before) end) end)
             end)
         end)

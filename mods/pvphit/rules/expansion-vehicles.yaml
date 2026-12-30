@@ -51,7 +51,7 @@ FC.LANCE:
 	Inherits: FC.TANK
 	Buildable:
 		BuildPaletteOrder: 60
-		Prerequisites: ~fc.vehicles
+		Prerequisites: fc.sounder, ~fc.vehicles
 		Description: actor-fc-lance.description
 	Valued:
 		Cost: 1600

@@ -1,7 +1,7 @@
 """Build the private "Kiln Sandbox" playtest map in the user map folder (not shipped, maps/ is untouched).
 
 Copies maps/pressure-station-nine and changes it into a one-player sandbox:
-- you spawn west (HQ only), 20000 cash, debug menu on by default (instant build, give cash, etc.);
+- you spawn west (HQ only, so no minimap until you build a Sounding Tower), 20000 cash, debug menu on by default (instant build, give cash, etc.);
 - an "Enemy" Kiln base in the east with every building, three Flak Stacks, two Crucible Spires and a defending army;
   a Kiln Fender line with gaps runs in front of the army;
 - optional attack waves (lobby dropdown "Enemy waves": off / light / heavy) that rotate through every
@@ -25,6 +25,7 @@ ENEMY_BASE = [  # (actor, x, y) top-left cells; footprints checked by hand to no
     ('fc.generator', 87, 42), ('fc.generator', 87, 45), ('fc.generator', 87, 48),
     ('fc.dynamo', 90, 45),  # Dynamo Hall (#27 step G) in place of two generators; same power (520 vs 490)
     ('fc.silo', 85, 41),    # Slag Silo (#28 step G) beside the processor; base power 520 vs 500
+    ('fc.sounder', 90, 42), ('fc.generator', 90, 49),  # Sounding Tower (#29 step G); base power 620 vs 540
     ('fc.flak', 78, 44), ('fc.flak', 78, 48), ('fc.flak', 80, 58),
     ('fc.spire', 79, 46), ('fc.spire', 80, 55),  # Crucible Spire (#22 step G)
 ]
@@ -73,7 +74,7 @@ local WAVES = {
 local ENTRY = { CPos.New(94, 44), CPos.New(94, 48), CPos.New(94, 52) }
 local PLAYER_START = CPos.New(14, 48)
 local BUILDINGS = { "fc.hq", "fc.generator", "fc.processor", "fc.factory", "fc.muster", "fc.liftdeck", "fc.refit",
-    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire", "fc.dynamo", "fc.silo" }
+    "fc.lab", "fc.flak", "fc.gatewatch", "fc.spire", "fc.dynamo", "fc.silo", "fc.sounder" }
 
 -- A point 6 cells short of the human player's nearest building, on the line toward the transport.
 local function dropPoint(from)

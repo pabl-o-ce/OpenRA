@@ -40,6 +40,8 @@ def fixture(path):
     add('HQ', 'fc.hq', 4, 40)
     add('Generator', 'fc.generator', 8, 40)
     add('Factory', 'fc.factory', 14, 40)
+    add('Tower', 'fc.sounder', 11, 40)          # the Lance needs it (#29)
+    add('Generator2', 'fc.generator', 4, 45)
     rules = '''
 Rules: pvphit|rules/slice.yaml
 \tEXPVEH.CINDER:

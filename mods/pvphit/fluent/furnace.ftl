@@ -101,3 +101,8 @@ actor-fc-silo =
     .description =
         Stores 3000 extra slag. The gauge shows how full your total storage is.
         Uses 10 power. Stored slag is lost if the silo is destroyed.
+actor-fc-sounder =
+    .name = Sounding Tower
+    .description =
+        Provides the minimap and sees far. Unlocks advanced vehicles and buildings.
+        Requires 40 power. No minimap without power.

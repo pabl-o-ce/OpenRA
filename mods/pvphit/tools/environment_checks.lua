@@ -55,6 +55,7 @@ local function startGroups()
         Actor.Create("fc.generator",true,{Owner=players[side],Location=CPos.New(side==1 and 17 or 79,45)})
         Actor.Create("fc.processor",true,{Owner=players[side],Location=CPos.New(side==1 and 20 or 75,42)})
         Actor.Create("fc.factory",true,{Owner=players[side],Location=CPos.New(side==1 and 13 or 82,51)})
+        Actor.Create("fc.sounder",true,{Owner=players[side],Location=CPos.New(side==1 and 9 or 87,47)})
     end
     Trigger.AfterDelay(DateTime.Seconds(3),function()
         for side=1,2 do

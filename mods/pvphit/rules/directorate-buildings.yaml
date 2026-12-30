@@ -1,5 +1,5 @@
 # Refit Gantry and Induction Laboratory: owner-accepted values (2026-12-03; Lab prerequisites
-# Factory + Lift Deck + HQ confirmed 2026-12-15). Art: v2 gothic detail, packed by
+# Factory + Lift Deck + HQ confirmed 2026-12-15; Sounding Tower added with #29, 2026-12-29). Art: v2 gothic detail, packed by
 # tools/pack_directorate_buildings.py into sequences/directorate-buildings.yaml.
 
 FC.REFIT:
@@ -54,7 +54,7 @@ FC.LAB:
 	Buildable:
 		Queue: Building
 		BuildPaletteOrder: 65
-		Prerequisites: fc.factory, fc.liftdeck, ~fc.hq
+		Prerequisites: fc.factory, fc.liftdeck, fc.sounder, ~fc.hq
 		Description: actor-fc-lab.description
 		IconPalette: furnace-player
 		IconPaletteIsPlayerPalette: true

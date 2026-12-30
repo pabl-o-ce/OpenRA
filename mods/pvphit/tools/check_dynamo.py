@@ -1,8 +1,9 @@
 """Private lab for the Dynamo Hall (GitHub #27 step G).
 
-Static: the resolved FC.DYNAMO equals the owner-accepted step R table (2026-12-29), and the four buildings that
+Static: the resolved FC.DYNAMO equals the owner-accepted step R table (2026-12-29; Sounding Tower
+instead of the Factory since #29), and the four buildings that
 need fc.generator still ask for it.
-Live (tools/dynamo_lab.lua): refused without a Factory, production spends exactly 800, stands in for the Pressure
+Live (tools/dynamo_lab.lua): refused without a Sounding Tower, production spends exactly 800, stands in for the Pressure
 Generator, +200 power at full and at 40% health, power is lost with the building, front row passable and back rows
 blocked, make/idle/selected/damaged/destroyed pictures. Only ignored .work fixtures are generated.
 Pattern and runner: tools/check_spire.py, tools/check_aircraft_lab.py run().
@@ -22,7 +23,7 @@ ROOT = MOD.parent.parent
 NEEDS_GENERATOR = ['\tPrerequisites: fc.generator, ~fc.hq']
 EXPECTED = {
     'FC.DYNAMO': [
-        'Buildable:', '\tQueue: Building', '\tBuildPaletteOrder: 40', '\tPrerequisites: fc.factory, ~fc.hq',
+        'Buildable:', '\tQueue: Building', '\tBuildPaletteOrder: 40', '\tPrerequisites: fc.sounder, ~fc.hq',
         '\tDescription: actor-fc-dynamo.description', '\tIconPalette: furnace-player',
         '\tIconPaletteIsPlayerPalette: true', 'Valued:', '\tCost: 800', 'Tooltip:', '\tName: actor-fc-dynamo.name',
         'Health:', '\tHP: 100000', 'Armor:', '\tType: Wood', 'Power:', '\tAmount: 200', 'RevealsShroud:',

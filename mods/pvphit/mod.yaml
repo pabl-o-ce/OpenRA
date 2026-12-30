@@ -113,6 +113,7 @@ Rules:
 	pvphit|rules/fc-walls.yaml
 	pvphit|rules/fc-dynamo.yaml
 	pvphit|rules/fc-silo.yaml
+	pvphit|rules/fc-sounder.yaml
 
 Sequences:
 	ra|sequences/ships.yaml

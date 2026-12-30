@@ -178,6 +178,7 @@ FC.SIEGE:
 	Inherits: FC.TANK
 	Buildable:
 		BuildPaletteOrder: 40
+		Prerequisites: fc.sounder, ~fc.vehicles
 		Description: actor-fc-siege.description
 	Valued:
 		Cost: 1400
@@ -267,7 +268,6 @@ FC.HQ:
 		PauseOnCondition: build-incomplete || being-captured || being-demolished
 	Power:
 		Amount: 20
-	ProvidesRadar:
 	RenderSprites:
 		Image: fc-hq
 	Selectable:
